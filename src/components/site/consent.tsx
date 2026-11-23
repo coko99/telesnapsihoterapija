@@ -99,7 +99,7 @@ export function ConsentProvider({
     <ConsentContext.Provider value={{ choice, embedsAllowed, needed, setOpen }}>
       {children}
       {needed && choice === null ? (
-        <div className="glass fixed inset-x-4 bottom-4 z-50 mx-auto max-w-3xl rounded-3xl p-5 sm:inset-x-auto sm:right-6 sm:left-auto">
+        <div className="glass fixed inset-x-3 bottom-3 z-40 mx-auto max-w-3xl rounded-3xl p-4 sm:inset-x-auto sm:right-6 sm:left-auto sm:p-5">
           <p className="font-heading text-2xl text-[#241f1c]">{text.cookiesTitle}</p>
           <p className="mt-2 max-w-xl text-sm leading-6 text-[#4e4842]">{text.cookiesBody}</p>
           <div className="mt-4 flex flex-wrap gap-2">

@@ -1,6 +1,7 @@
 import { Blocks } from "@/components/site/blocks";
 import { ContactForm } from "@/components/site/contact-form";
 import { MapPanel } from "@/components/site/map-panel";
+import { PhotoField, sceneAlt, sceneFor, scenes } from "@/components/site/scenes";
 import { findNavItem } from "@/lib/content/nav";
 import { publicPath, safeHref } from "@/lib/content/paths";
 import { copy } from "@/lib/i18n";
@@ -23,9 +24,11 @@ export function PageView({
 }) {
   const text = copy(page.locale);
   return (
-    <article className="mx-auto w-full max-w-6xl px-4 pt-10 sm:px-6 sm:pt-16">
+    <article>
       {preview ? (
-        <p className="mb-6 rounded-2xl bg-[#efeaf6] px-4 py-3 text-sm text-[#2c2833]">{text.draftBanner}</p>
+        <p className="relative z-10 mx-auto mt-24 max-w-6xl px-4 text-sm text-[#2c2833] sm:px-6">
+          <span className="inline-block rounded-2xl bg-[#efeaf6] px-4 py-3">{text.draftBanner}</span>
+        </p>
       ) : null}
       {page.template === "home" ? <Home page={page} site={site} nav={nav} /> : null}
       {page.template === "index" ? <Index page={page} site={site} nav={nav} /> : null}
@@ -49,25 +52,31 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
   const profile = site.settings.therapist;
 
   return (
-    <div className="space-y-16">
-      <section className="grid items-center gap-10 lg:grid-cols-[1.15fr_0.85fr]">
-        <div>
-          <p className="text-xs tracking-[0.22em] text-[#5c564f] uppercase">{site.settings.locationLabel}</p>
-          <h1 className="mt-4 max-w-xl font-heading text-5xl leading-[1.05] text-[#241f1c] sm:text-7xl">{page.title}</h1>
-          {heroText && heroText.type === "text" ? <p className="mt-6 max-w-xl text-lg leading-8 text-[#3f3934]">{heroText.markdown}</p> : null}
-          {heroButton && heroButton.type === "button" && href ? (
-            <a href={href} className="mt-8 inline-flex h-12 items-center rounded-full bg-[#2f4a38] px-6 text-[#f7f4ee]">
-              {heroButton.label}
-            </a>
-          ) : null}
-        </div>
-        {heroImage && heroImage.type === "image" ? (
-          <div className="relative mx-auto size-72 overflow-hidden rounded-full border border-[#241f1c]/10 bg-[#f3ecdf] shadow-[0_20px_50px_rgb(47_74_56_/_0.12)] sm:size-80">
-            <img src={heroImage.src} alt={heroImage.alt} className="size-full scale-[1.58] object-cover object-center" />
+    <div>
+      <PhotoField src={scenes.svetlost} blur veil="soft" className="min-h-svh">
+        <div className="mx-auto flex min-h-svh max-w-6xl items-start px-4 pt-24 sm:px-6 sm:pt-36">
+          <div className="max-w-2xl">
+            <div className="flex items-center gap-4">
+              {heroImage && heroImage.type === "image" ? (
+                <div className="size-16 shrink-0 overflow-hidden rounded-full border border-white/80 shadow-[0_10px_28px_rgba(20,16,12,0.28)] sm:size-20">
+                  <img src={heroImage.src} alt={heroImage.alt} className="size-full scale-[1.58] object-cover object-center" />
+                </div>
+              ) : null}
+              <p className="text-xs tracking-[0.22em] text-[#f6f1e8] uppercase">{site.settings.locationLabel}</p>
+            </div>
+            <h1 className="mt-4 font-heading text-4xl leading-[1.02] text-[#f7f4ee] drop-shadow-[0_8px_28px_rgba(20,16,12,0.45)] sm:text-7xl">{page.title}</h1>
+            {heroText && heroText.type === "text" ? (
+              <p className="glass mt-6 max-w-xl rounded-3xl p-5 text-lg leading-8 text-[#241f1c]">{heroText.markdown}</p>
+            ) : null}
+            {heroButton && heroButton.type === "button" && href ? (
+              <a href={href} className="mt-6 inline-flex h-12 items-center rounded-full bg-[#f6f1e8] px-6 text-[#241f1c]">
+                {heroButton.label}
+              </a>
+            ) : null}
           </div>
-        ) : null}
-      </section>
-      <div className="space-y-4">
+        </div>
+      </PhotoField>
+      <div className="mx-auto max-w-6xl space-y-4 px-4 py-16 sm:px-6">
         {sections.map((section) => (
           <section key={section.title ?? section.blocks[0]?.id} className="glass rounded-[2rem] p-6 sm:p-8">
             {section.title ? <h2 className="font-heading text-3xl sm:text-4xl">{section.title}</h2> : null}
@@ -77,8 +86,13 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
           </section>
         ))}
       </div>
+      <PhotoField src={scenes.dvoriste} alt={sceneAlt(page.locale, scenes.dvoriste)} veil="edge" className="min-h-svh">
+        <div className="flex min-h-svh items-end px-4 py-10 sm:px-10">
+          <p className="glass rounded-full px-4 py-2 text-sm text-[#241f1c]">{site.settings.locationLabel}</p>
+        </div>
+      </PhotoField>
       {therapy ? (
-        <section>
+        <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
           <h2 className="font-heading text-4xl">{text.topicsTitle}</h2>
           <ol className="mt-6 divide-y divide-[#241f1c]/10">
             {therapy.children.map((child, index) => {
@@ -96,29 +110,50 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
           </ol>
         </section>
       ) : null}
-      <section className="glass grid gap-6 rounded-[2rem] p-6 sm:grid-cols-[auto_1fr] sm:p-8">
-        {profile.portrait ? (
-          <img src={profile.portrait} alt={profile.portraitAlt || profile.name || text.therapistTitle} className="size-28 rounded-full object-cover" />
-        ) : null}
-        <div>
-          <h2 className="font-heading text-4xl">{profile.name || text.therapistTitle}</h2>
-          <p className="mt-3 max-w-2xl leading-8 text-[#3f3934]">{profile.bio || text.therapistEmpty}</p>
-          {therapistPage ? (
-            <a className="mt-4 inline-block text-[#2f4a38] underline underline-offset-4" href={publicPath(therapistPage)}>
-              {text.therapistMore}
-            </a>
-          ) : null}
+      <PhotoField src={scenes.ruke} blur veil="soft" className="min-h-[78vh]">
+        <div className="mx-auto flex min-h-[78vh] max-w-6xl items-end px-4 py-16 sm:px-6">
+          <div className="glass grid max-w-3xl gap-6 rounded-[2rem] p-6 text-[#241f1c] sm:grid-cols-[auto_1fr] sm:p-8">
+            {profile.portrait ? (
+              <img src={profile.portrait} alt={profile.portraitAlt || profile.name || text.therapistTitle} className="size-28 rounded-full object-cover" />
+            ) : null}
+            <div>
+              <h2 className="font-heading text-4xl">{profile.name || text.therapistTitle}</h2>
+              <p className="mt-3 max-w-2xl leading-8">{profile.bio || text.therapistEmpty}</p>
+              {therapistPage ? (
+                <a className="mt-4 inline-block text-[#2f4a38] underline underline-offset-4" href={publicPath(therapistPage)}>
+                  {text.therapistMore}
+                </a>
+              ) : null}
+            </div>
+          </div>
         </div>
-      </section>
-      <section className="rounded-[2rem] bg-[#2f4a38] px-6 py-10 text-[#f7f4ee] sm:px-10">
-        <h2 className="max-w-xl font-heading text-4xl">{text.contactBand}</h2>
-        {contactPage ? (
-          <a href={publicPath(contactPage)} className="mt-6 inline-flex h-12 items-center rounded-full bg-[#f6f1e8] px-6 text-[#241f1c]">
-            {text.contactCta}
-          </a>
-        ) : null}
-      </section>
+      </PhotoField>
+      <PhotoField src={scenes.lisce} blur veil="soft" className="min-h-[70vh]">
+        <div className="mx-auto flex min-h-[70vh] max-w-6xl items-end px-4 py-16 sm:px-6">
+          <div>
+            <h2 className="max-w-xl font-heading text-4xl text-[#f7f4ee] drop-shadow-[0_8px_24px_rgba(20,16,12,0.45)] sm:text-5xl">{text.contactBand}</h2>
+            {contactPage ? (
+              <a href={publicPath(contactPage)} className="mt-6 inline-flex h-12 items-center rounded-full bg-[#f6f1e8] px-6 text-[#241f1c]">
+                {text.contactCta}
+              </a>
+            ) : null}
+          </div>
+        </div>
+      </PhotoField>
     </div>
+  );
+}
+
+function PageBanner({ page, title }: { page: Page; title?: string }) {
+  const src = sceneFor(page.translationKey);
+  return (
+    <PhotoField src={src} blur veil="soft" className="min-h-[72vh]">
+      <div className="mx-auto flex min-h-[72vh] max-w-6xl items-end px-4 pt-28 pb-12 sm:px-6">
+        <h1 className="max-w-3xl font-heading text-5xl leading-[1.05] text-[#f7f4ee] drop-shadow-[0_8px_28px_rgba(20,16,12,0.45)] sm:text-7xl">
+          {title || page.title}
+        </h1>
+      </div>
+    </PhotoField>
   );
 }
 
@@ -126,8 +161,9 @@ function Index({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) 
   const item = findNavItem(nav, page.id);
   return (
     <div>
-      <h1 className="font-heading text-5xl sm:text-6xl">{page.title}</h1>
-      <div className="mt-8 max-w-3xl">
+      <PageBanner page={page} />
+      <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <div className="max-w-3xl">
         <Blocks blocks={visible(page.blocks)} locale={page.locale} />
       </div>
       <ol className="mt-10 divide-y divide-[#241f1c]/10">
@@ -146,6 +182,7 @@ function Index({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) 
           );
         })}
       </ol>
+      </div>
     </div>
   );
 }
@@ -160,15 +197,18 @@ function Therapist({ page, site }: { page: Page; site: Site }) {
     [text.memberships, profile.memberships],
   ].filter(([, value]) => value.trim());
   return (
-    <div className="grid gap-10 lg:grid-cols-[16rem_1fr]">
+    <div>
+      <PageBanner page={page} title={profile.name || page.title} />
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-[16rem_1fr]">
       <div>
         {profile.portrait ? (
           <img src={profile.portrait} alt={profile.portraitAlt || profile.name} className="aspect-[4/5] w-full rounded-[2rem] object-cover" />
-        ) : null}
+        ) : (
+          <PhotoField src={scenes.prozor} alt={sceneAlt(page.locale, scenes.prozor)} className="aspect-[4/5] rounded-[2rem]" />
+        )}
       </div>
       <div>
-        <h1 className="font-heading text-5xl">{profile.name || page.title}</h1>
-        {profile.bio ? <p className="mt-6 max-w-2xl text-lg leading-8">{profile.bio}</p> : null}
+        {profile.bio ? <p className="max-w-2xl text-lg leading-8">{profile.bio}</p> : null}
         <div className="mt-8 space-y-6">
           {fields.map(([label, value]) => (
             <section key={label}>
@@ -181,6 +221,7 @@ function Therapist({ page, site }: { page: Page; site: Site }) {
           <Blocks blocks={visible(page.blocks)} locale={page.locale} />
         </div>
       </div>
+      </div>
     </div>
   );
 }
@@ -188,13 +229,14 @@ function Therapist({ page, site }: { page: Page; site: Site }) {
 function Contact({ page, site }: { page: Page; site: Site }) {
   const text = copy(page.locale);
   return (
-    <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
-      <div>
-        <h1 className="font-heading text-5xl">{page.title}</h1>
-        <div className="mt-6">
+    <PhotoField src={scenes.dvoriste} blur veil="soft" className="min-h-svh">
+    <div className="mx-auto grid min-h-svh max-w-6xl items-end gap-8 px-4 pt-28 pb-12 sm:px-6 lg:grid-cols-[0.9fr_1.1fr]">
+      <div className="text-[#f7f4ee]">
+        <h1 className="font-heading text-5xl drop-shadow-[0_8px_24px_rgba(20,16,12,0.45)] sm:text-6xl">{page.title}</h1>
+        <div className="glass mt-6 rounded-3xl p-5 text-[#241f1c]">
           <Blocks blocks={visible(page.blocks)} locale={page.locale} />
         </div>
-        <dl className="mt-8 space-y-3 text-[#3f3934]">
+        <dl className="mt-6 space-y-3">
           <div>
             <dt className="text-xs tracking-[0.16em] uppercase">{text.emailLabel}</dt>
             <dd>
@@ -222,14 +264,15 @@ function Contact({ page, site }: { page: Page; site: Site }) {
       </div>
       <ContactForm locale={page.locale} notice={site.settings.privacyNoticeApproved ? site.settings.privacyNotice : ""} />
     </div>
+    </PhotoField>
   );
 }
 
 function Article({ page }: { page: Page }) {
   return (
-    <div className="max-w-3xl">
-      <h1 className="font-heading text-5xl sm:text-6xl">{page.title}</h1>
-      <div className="mt-8">
+    <div>
+      <PageBanner page={page} />
+      <div className="mx-auto max-w-3xl px-4 py-14 sm:px-6">
         <Blocks blocks={visible(page.blocks)} locale={page.locale} />
       </div>
     </div>

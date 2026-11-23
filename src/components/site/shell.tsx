@@ -38,7 +38,7 @@ export function PublicShell({
       analyticsDomain={site.settings.integrations.analyticsDomain}
     >
       <script dangerouslySetInnerHTML={{ __html: `document.documentElement.lang=${JSON.stringify(locale)}` }} />
-      <a href="#sadrzaj" className="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-white focus:px-4 focus:py-2">
+      <a href="#sadrzaj" className="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-[80] focus:rounded-full focus:bg-white focus:px-4 focus:py-2">
         {locale === "sr" ? "Preskoči na sadržaj" : "Skip to content"}
       </a>
       <Suspense fallback={<div className="h-20" />}>

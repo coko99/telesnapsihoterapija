@@ -100,7 +100,7 @@ export function Header({
   }
 
   return (
-    <header className="sticky top-0 z-[60] px-3 pt-3 sm:px-5">
+    <header className="fixed inset-x-0 top-0 z-[60] px-3 pt-3 sm:px-5">
       <div className="glass mx-auto flex max-w-6xl items-center justify-between gap-3 rounded-full px-3 py-2 sm:px-4">
         <a href={locale === "en" ? "/en" : "/"} className="flex min-w-0 items-center gap-3 rounded-full pr-2">
           {logo ? (
