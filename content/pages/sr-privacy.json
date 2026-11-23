@@ -1,0 +1,86 @@
+{
+  "status": "draft",
+  "seoTitle": "Politika privatnosti",
+  "seoDescription": "Radni nacrt politike privatnosti. Čeka potvrdu pre objave.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-sr-privacy-0",
+      "type": "text",
+      "markdown": "Ovo je radni nacrt za potvrdu terapeuta i pravnog savetnika pre javnog objavljivanja. Nije pravni savet.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-privacy-1",
+      "type": "heading",
+      "level": 2,
+      "text": "Ko obrađuje podatke",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-privacy-1t",
+      "type": "text",
+      "markdown": "Sajt telesna-psihoterapija.rs vodi praksa telesne psihoterapije u Beogradu. Ime, pravni oblik i adresa rukovaoca biće dopisani pre objave.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-privacy-2",
+      "type": "heading",
+      "level": 2,
+      "text": "Koji podaci i zbog čega",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-privacy-2t",
+      "type": "text",
+      "markdown": "Forma traži ime, e-poštu, opcioni telefon, izbor konsultacija ili termina i opcionu kratku poruku. Svrha je da terapeut odgovori i dogovori razgovor. Forma ne služi za zdravstveni karton i ne treba u nju unositi osetljive podatke.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-privacy-3",
+      "type": "heading",
+      "level": 2,
+      "text": "Gde podaci odlaze",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-privacy-3t",
+      "type": "text",
+      "markdown": "Upit se šalje e-poštom na kontakt@telesna-psihoterapija.rs preko servisa za poštu. Sajt nema bazu u koju se upiti upisuju i ne šalje sadržaj forme analitici. Rok čuvanja u poštanskom sandučetu treba da odredi terapeut pre objave.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-privacy-4",
+      "type": "heading",
+      "level": 2,
+      "text": "Kolačići",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-privacy-4t",
+      "type": "text",
+      "markdown": "Javni sajt ne postavlja kolačić samo zato što je stranica otvorena. Administracija koristi neophodan kolačić sesije. Mapa, ugrađeni video i eventualna analitika učitavaju se tek posle pristanka, i samo ako su uključeni u podešavanjima.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-privacy-5",
+      "type": "heading",
+      "level": 2,
+      "text": "Prava",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-privacy-5t",
+      "type": "text",
+      "markdown": "Možete tražiti pristup, ispravku ili brisanje podataka iz prepiske, kao i da uložite prigovor. Zahtev šaljete na kontakt@telesna-psihoterapija.rs. Pravo na pritužbu Povereniku za informacije od javnog značaja i zaštitu podataka o ličnosti ostaje. Ovaj odeljak treba pravno proveriti pre objave.",
+      "slot": "body"
+    }
+  ],
+  "id": "sr-privacy",
+  "locale": "sr",
+  "slug": "politika-privatnosti",
+  "title": "Politika privatnosti",
+  "template": "legal",
+  "translationKey": "privacy"
+}

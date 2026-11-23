@@ -1,0 +1,74 @@
+{
+  "status": "published",
+  "seoTitle": "Telesna psihoterapija u Beogradu",
+  "seoDescription": "Praksa telesne psihoterapije na Vračaru. Razgovor u kome ima mesta i za ono što telo nosi. Upit za konsultacije ili termin.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-sr-home-lede",
+      "type": "text",
+      "markdown": "Telesna psihoterapija je razgovor u kome se, pored reči, ostavlja prostor i za dah, držanje, tempo i osećaj. Praksa je u Beogradu, na Vračaru.",
+      "slot": "hero-text"
+    },
+    {
+      "id": "b-sr-home-photo",
+      "type": "image",
+      "src": "/media/tiana-znak.jpg",
+      "alt": "Okrugli znak sa linijskim crtežom figure, srcem, grančicama i natpisom Tiana.",
+      "slot": "hero-image"
+    },
+    {
+      "id": "b-sr-home-cta",
+      "type": "button",
+      "label": "Zakažite konsultacije ili termin",
+      "href": "/kontakt",
+      "slot": "hero-button"
+    },
+    {
+      "id": "b-sr-home-q1",
+      "type": "heading",
+      "level": 2,
+      "text": "Šta je telesna psihoterapija?",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-home-a1",
+      "type": "text",
+      "markdown": "Telesna psihoterapija polazi od toga da iskustvo nije samo u mislima. Ono što je teško reći ponekad se prvo javi kao napetost, umor, plitak dah ili osećaj bez spremne rečenice. U razgovoru se te pojave ne tumače umesto osobe. Prilazi im se pažljivo, tempom koji joj odgovara.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-home-q2",
+      "type": "heading",
+      "level": 2,
+      "text": "Kada ljudi razmatraju ovaj oblik terapije?",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-home-a2",
+      "type": "text",
+      "markdown": "Ljudi se javljaju iz različitih razloga: kada je telo dugo pod napetošću, kada reči ne stižu do onoga što osećaju, ili kada žele prostor u kome se ne mora odmah sve objasniti. Da li je ovaj oblik rada odgovarajuć, ne odlučuje se sa sajta. To je pitanje za prvi razgovor.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-home-q3",
+      "type": "heading",
+      "level": 2,
+      "text": "Kako izgleda prvi razgovor?",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-home-a3",
+      "type": "text",
+      "markdown": "Prvi korak je upit. U formi ostavljate ime, način kontakta i da li vas zanimaju konsultacije ili termin. Kratka poruka služi dogovoru. Zdravstvene i druge osetljive podatke nemojte unositi u formu. Terapeut se javlja radi dogovora. Slanje forme ne zakazuje termin samo od sebe.",
+      "slot": "body"
+    }
+  ],
+  "id": "sr-home",
+  "locale": "sr",
+  "slug": "",
+  "title": "Telesna psihoterapija",
+  "template": "home",
+  "translationKey": "home"
+}

@@ -1,0 +1,42 @@
+{
+  "status": "published",
+  "seoTitle": "Metod rada",
+  "seoDescription": "Opšti opis susreta u telesnoj psihoterapiji. Konkretan metod ove prakse čeka potvrdu.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-sr-method-1",
+      "type": "text",
+      "markdown": "Susret, kada se dogovori, obično ima okvir razgovora. U telesnoj psihoterapiji taj razgovor može da uključi i pažnju na dah, držanje, pokret ili osećaj u telu. Šta će od toga biti deo rada, dogovara se. Nema unapred zadatog redosleda koji važi za svaku osobu.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-method-2",
+      "type": "text",
+      "markdown": "Konkretan metod ove prakse, naziv škole i trajanje susreta nisu objavljeni dok terapeut to ne potvrdi. Do tada, stranica ostaje na ovom opštem opisu.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-method-h",
+      "type": "heading",
+      "level": 3,
+      "text": "Metod ove prakse",
+      "slot": "body",
+      "hidden": true
+    },
+    {
+      "id": "b-sr-method-hidden",
+      "type": "text",
+      "markdown": "Unesite potvrđen opis metoda, trajanja i okvira susreta. Ovaj blok je skriven dok ga ne prikažete.",
+      "slot": "body",
+      "hidden": true
+    }
+  ],
+  "id": "sr-method",
+  "locale": "sr",
+  "slug": "o-terapiji/metod-rada",
+  "title": "Metod rada",
+  "template": "article",
+  "translationKey": "method"
+}

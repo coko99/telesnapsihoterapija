@@ -1,0 +1,33 @@
+{
+  "status": "published",
+  "seoTitle": "What is body psychotherapy",
+  "seoDescription": "Body psychotherapy is a conversation in which the body is part of the experience, with consent and without a fixed procedure.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-en-what-1",
+      "type": "text",
+      "markdown": "Body psychotherapy is a group of psychotherapeutic approaches in which the body is part of the conversation, not an obstacle to it. The person and the therapist talk, and they may also notice what happens in the body while something is being said.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-what-2",
+      "type": "text",
+      "markdown": "It is not massage, and it is not an exercise in which someone else directs the body. Touch, movement or work with the breath, when they are used at all, belong to an agreed frame. Nothing is done without consent.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-what-3",
+      "type": "text",
+      "markdown": "This page explains the field. It does not make a diagnosis and it does not describe the personal method of this practice. That description will be added when the therapist confirms their training and way of working.",
+      "slot": "body"
+    }
+  ],
+  "id": "en-what",
+  "locale": "en",
+  "slug": "about-therapy/what-is-body-psychotherapy",
+  "title": "What is body psychotherapy",
+  "template": "article",
+  "translationKey": "what"
+}

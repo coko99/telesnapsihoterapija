@@ -1,0 +1,33 @@
+{
+  "status": "published",
+  "seoTitle": "Šta je telesna psihoterapija",
+  "seoDescription": "Telesna psihoterapija je razgovor u kome je telo deo iskustva, uz pristanak i bez unapred zadatog postupka.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-sr-what-1",
+      "type": "text",
+      "markdown": "Telesna psihoterapija je skup psihoterapijskih pristupa u kojima je telo deo razgovora, a ne prepreka razgovoru. Osoba i terapeut govore, i uz to mogu da obrate pažnju na ono što se u telu dešava dok se o nečemu priča.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-what-2",
+      "type": "text",
+      "markdown": "To nije masaža, niti vežba u kojoj neko drugi vodi telo. Dodir, pokret ili rad sa dahom, kada se uopšte koriste, pripadaju dogovorenom okviru. Ništa se ne radi bez pristanka.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-what-3",
+      "type": "text",
+      "markdown": "Ova stranica objašnjava pravac. Ne postavlja dijagnozu i ne opisuje lični metod ove prakse. Taj opis biće dodat kada terapeut potvrdi obrazovanje i način rada.",
+      "slot": "body"
+    }
+  ],
+  "id": "sr-what",
+  "locale": "sr",
+  "slug": "o-terapiji/sta-je-telesna-psihoterapija",
+  "title": "Šta je telesna psihoterapija",
+  "template": "article",
+  "translationKey": "what"
+}

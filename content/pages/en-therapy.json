@@ -1,0 +1,21 @@
+{
+  "status": "published",
+  "seoTitle": "About therapy",
+  "seoDescription": "An introduction to body psychotherapy: meaning, use, approach, method, history, and a place for sources on effectiveness.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-en-therapy-intro",
+      "type": "text",
+      "markdown": "These pages introduce body psychotherapy and how it can be thought about. The writing is introductory. Clinical claims, and the concrete method of this practice, are published only after the therapist confirms them.",
+      "slot": "body"
+    }
+  ],
+  "id": "en-therapy",
+  "locale": "en",
+  "slug": "about-therapy",
+  "title": "About therapy",
+  "template": "index",
+  "translationKey": "therapy"
+}

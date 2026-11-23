@@ -1,0 +1,33 @@
+{
+  "status": "published",
+  "seoTitle": "Istorijat telesne psihoterapije",
+  "seoDescription": "Kratak istorijski uvod u telesnu psihoterapiju, bez navođenja nepotvrđenog članstva terapeuta.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-sr-history-1",
+      "type": "text",
+      "markdown": "Telesna psihoterapija ima više korena u dvadesetom veku. Kao istorijski početak često se pominje rad Vilhelma Rajha i vegetoterapija, u kojoj je telesna napetost posmatrana kao deo psihološkog iskustva. Kasnije su nastajale zasebne škole. Među poznatijima su bioenergetika Aleksandra Lovena i biodinamička psihologija Gerde Bojesen.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-history-2",
+      "type": "text",
+      "markdown": "Danas je polje šire od jedne škole. U Evropi postoji i strukovno udruženje, European Association for Body Psychotherapy, koje okuplja praktičare i edukativne institute. Članstvo u tom ili bilo kom drugom udruženju ovde nije navedeno, jer nije potvrđeno.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-history-3",
+      "type": "text",
+      "markdown": "Istorijat konkretne edukacije biće dodat uz biografiju, kada terapeut dostavi podatke.",
+      "slot": "body"
+    }
+  ],
+  "id": "sr-history",
+  "locale": "sr",
+  "slug": "o-terapiji/istorijat",
+  "title": "Istorijat telesne psihoterapije",
+  "template": "article",
+  "translationKey": "history"
+}

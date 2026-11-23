@@ -1,0 +1,21 @@
+{
+  "status": "published",
+  "seoTitle": "O terapiji",
+  "seoDescription": "Uvod u telesnu psihoterapiju: značenje, primena, pristup, metod, istorijat i mesto za izvore o efikasnosti.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-sr-therapy-intro",
+      "type": "text",
+      "markdown": "Ovde su teme o tome šta je telesna psihoterapija i kako se o njoj može razmišljati. Tekst je uvodan. Stručne tvrdnje i opis konkretnog metoda ove prakse ulaze na sajt tek kada ih terapeut potvrdi.",
+      "slot": "body"
+    }
+  ],
+  "id": "sr-therapy",
+  "locale": "sr",
+  "slug": "o-terapiji",
+  "title": "O terapiji",
+  "template": "index",
+  "translationKey": "therapy"
+}

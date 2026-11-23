@@ -1,0 +1,21 @@
+{
+  "status": "published",
+  "seoTitle": "Kontakt",
+  "seoDescription": "Upit za konsultacije ili termin. Beograd, Vračar. Orijentir je Đeram pijaca.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-sr-contact-1",
+      "type": "text",
+      "markdown": "Za konsultacije ili termin pošaljite upit. Javićemo vam se radi dogovora. U poruku ne unosite zdravstvene podatke.",
+      "slot": "body"
+    }
+  ],
+  "id": "sr-contact",
+  "locale": "sr",
+  "slug": "kontakt",
+  "title": "Kontakt",
+  "template": "contact",
+  "translationKey": "contact"
+}

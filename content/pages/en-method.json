@@ -1,0 +1,42 @@
+{
+  "status": "published",
+  "seoTitle": "Method",
+  "seoDescription": "A general description of a body psychotherapy meeting. The method of this practice is waiting for confirmation.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-en-method-1",
+      "type": "text",
+      "markdown": "A meeting, once arranged, usually has the frame of a conversation. In body psychotherapy that conversation may also include attention to breath, posture, movement or sensation. What becomes part of the work is agreed. There is no sequence that applies to every person in advance.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-method-2",
+      "type": "text",
+      "markdown": "The concrete method of this practice, the name of a school, and the length of a meeting are not published until the therapist confirms them. Until then, the page stays with this general description.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-method-h",
+      "type": "heading",
+      "level": 3,
+      "text": "The method of this practice",
+      "slot": "body",
+      "hidden": true
+    },
+    {
+      "id": "b-en-method-hidden",
+      "type": "text",
+      "markdown": "Enter a confirmed description of the method, the length, and the frame of a meeting. This block stays hidden until you show it.",
+      "slot": "body",
+      "hidden": true
+    }
+  ],
+  "id": "en-method",
+  "locale": "en",
+  "slug": "about-therapy/method",
+  "title": "Method",
+  "template": "article",
+  "translationKey": "method"
+}

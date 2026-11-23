@@ -1,0 +1,176 @@
+{
+  "sr": [
+    {
+      "id": "nav-sr-home",
+      "label": "Početna",
+      "pageId": "sr-home",
+      "href": null,
+      "children": []
+    },
+    {
+      "id": "nav-sr-therapy",
+      "label": "O terapiji",
+      "pageId": "sr-therapy",
+      "href": null,
+      "children": [
+        {
+          "id": "nav-sr-what",
+          "label": "Šta je telesna psihoterapija",
+          "pageId": "sr-what",
+          "href": null,
+          "children": []
+        },
+        {
+          "id": "nav-sr-use",
+          "label": "Primena telesne psihoterapije",
+          "pageId": "sr-use",
+          "href": null,
+          "children": []
+        },
+        {
+          "id": "nav-sr-benefits",
+          "label": "Prednosti",
+          "pageId": "sr-benefits",
+          "href": null,
+          "children": []
+        },
+        {
+          "id": "nav-sr-approach",
+          "label": "Pristup",
+          "pageId": "sr-approach",
+          "href": null,
+          "children": []
+        },
+        {
+          "id": "nav-sr-method",
+          "label": "Metod rada",
+          "pageId": "sr-method",
+          "href": null,
+          "children": []
+        },
+        {
+          "id": "nav-sr-history",
+          "label": "Istorijat telesne psihoterapije",
+          "pageId": "sr-history",
+          "href": null,
+          "children": []
+        },
+        {
+          "id": "nav-sr-efficacy",
+          "label": "Efikasnost primene telesne psihoterapije",
+          "pageId": "sr-efficacy",
+          "href": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "nav-sr-therapist",
+      "label": "O terapeutu",
+      "pageId": "sr-therapist",
+      "href": null,
+      "children": []
+    },
+    {
+      "id": "nav-sr-work",
+      "label": "Oblast i način rada",
+      "pageId": "sr-work",
+      "href": null,
+      "children": []
+    },
+    {
+      "id": "nav-sr-contact",
+      "label": "Kontakt",
+      "pageId": "sr-contact",
+      "href": null,
+      "children": []
+    }
+  ],
+  "en": [
+    {
+      "id": "nav-en-home",
+      "label": "Home",
+      "pageId": "en-home",
+      "href": null,
+      "children": []
+    },
+    {
+      "id": "nav-en-therapy",
+      "label": "About therapy",
+      "pageId": "en-therapy",
+      "href": null,
+      "children": [
+        {
+          "id": "nav-en-what",
+          "label": "What is body psychotherapy",
+          "pageId": "en-what",
+          "href": null,
+          "children": []
+        },
+        {
+          "id": "nav-en-use",
+          "label": "Applications",
+          "pageId": "en-use",
+          "href": null,
+          "children": []
+        },
+        {
+          "id": "nav-en-benefits",
+          "label": "Benefits",
+          "pageId": "en-benefits",
+          "href": null,
+          "children": []
+        },
+        {
+          "id": "nav-en-approach",
+          "label": "Approach",
+          "pageId": "en-approach",
+          "href": null,
+          "children": []
+        },
+        {
+          "id": "nav-en-method",
+          "label": "Method",
+          "pageId": "en-method",
+          "href": null,
+          "children": []
+        },
+        {
+          "id": "nav-en-history",
+          "label": "History",
+          "pageId": "en-history",
+          "href": null,
+          "children": []
+        },
+        {
+          "id": "nav-en-efficacy",
+          "label": "Effectiveness",
+          "pageId": "en-efficacy",
+          "href": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "nav-en-therapist",
+      "label": "The therapist",
+      "pageId": "en-therapist",
+      "href": null,
+      "children": []
+    },
+    {
+      "id": "nav-en-work",
+      "label": "How we work",
+      "pageId": "en-work",
+      "href": null,
+      "children": []
+    },
+    {
+      "id": "nav-en-contact",
+      "label": "Contact",
+      "pageId": "en-contact",
+      "href": null,
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "siteName": "Telesna psihoterapija",
+  "logo": "",
+  "logoAlt": "Telesna psihoterapija",
+  "phone": "",
+  "email": "kontakt@telesna-psihoterapija.rs",
+  "locationLabel": "Beograd, Vračar",
+  "landmarkLabel": "Đeram pijaca · orijentir",
+  "landmarkLat": 44.80133,
+  "landmarkLng": 20.48723,
+  "mapLink": "https://www.openstreetmap.org/?mlat=44.80133&mlon=20.48723#map=17/44.80133/20.48723",
+  "instagram": "https://www.instagram.com/tiana_body_soul_mind/",
+  "facebook": "",
+  "footerNote": "Razgovor se dogovara nakon upita. Tačna adresa ordinacije nije objavljena.",
+  "partners": [],
+  "cardLogos": [],
+  "therapist": {
+    "name": "",
+    "portrait": "",
+    "portraitAlt": "",
+    "bio": "",
+    "education": "",
+    "qualifications": "",
+    "experience": "",
+    "memberships": ""
+  },
+  "privacyNotice": "Radni nacrt, čeka potvrdu: podaci iz forme (ime, e-pošta, opcioni telefon, vrsta upita i opcioni tekst) šalju se e-poštom na kontakt@telesna-psihoterapija.rs radi dogovora razgovora. Ne čuvaju se u bazi sajta. Ne unosite zdravstvene podatke.",
+  "privacyNoticeApproved": false,
+  "integrations": {
+    "mapEmbed": true,
+    "analyticsProvider": "none",
+    "analyticsDomain": ""
+  }
+}

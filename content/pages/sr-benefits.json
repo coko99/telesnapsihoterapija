@@ -1,0 +1,33 @@
+{
+  "status": "published",
+  "seoTitle": "Prednosti",
+  "seoDescription": "Šta okvir telesne psihoterapije može da ponudi kao način rada, bez obećanja o ishodu.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-sr-benefits-1",
+      "type": "text",
+      "markdown": "Nije korektno obećati ishod. Ono što ovaj okvir može da ponudi jeste način rada: sporiji tempo, pažnja na telo i dogovor o tome šta je prijatno, a šta nije.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-benefits-2",
+      "type": "text",
+      "markdown": "Neki ljudi traže baš to, da se ne mora sve odmah pretvoriti u objašnjenje. Da li će im takav rad odgovarati, vidi se u odnosu, ne u listi prednosti.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-benefits-3",
+      "type": "text",
+      "markdown": "Tvrdnje o učinku nisu na ovoj stranici. Ako budu objavljene, stoje uz izvore na stranici o efikasnosti, i to tek posle potvrde terapeuta.",
+      "slot": "body"
+    }
+  ],
+  "id": "sr-benefits",
+  "locale": "sr",
+  "slug": "o-terapiji/prednosti",
+  "title": "Prednosti",
+  "template": "article",
+  "translationKey": "benefits"
+}

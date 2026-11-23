@@ -1,0 +1,21 @@
+{
+  "status": "published",
+  "seoTitle": "O terapeutu",
+  "seoDescription": "Mesto za portret, ime, biografiju i obrazovanje terapeuta. Nepotvrđeni podaci se ne prikazuju.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-sr-therapist-1",
+      "type": "text",
+      "markdown": "Ime, portret, biografija, edukacija, kvalifikacije, iskustvo i članstva biće objavljeni kada terapeut potvrdi podatke. Prazna polja u administraciji se na sajtu ne prikazuju.",
+      "slot": "body"
+    }
+  ],
+  "id": "sr-therapist",
+  "locale": "sr",
+  "slug": "o-terapeutu",
+  "title": "O terapeutu",
+  "template": "therapist",
+  "translationKey": "therapist"
+}

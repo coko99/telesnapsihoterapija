@@ -1,0 +1,33 @@
+{
+  "status": "published",
+  "seoTitle": "Approach",
+  "seoDescription": "A working description of the approach: collaboration, the person's pace, and consent before any work with the body.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-en-approach-1",
+      "type": "text",
+      "markdown": "The approach described here starts from collaboration. The person knows their pace. The therapist does not interpret a feeling for them and does not bring the body into the work without clear consent.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-approach-2",
+      "type": "text",
+      "markdown": "Confidentiality also has a practical limit on the website: email is not the place for a health history. Sensitive subjects stay in the conversation, once it is clear how and where that conversation happens.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-approach-3",
+      "type": "text",
+      "markdown": "This is a working description. The therapist can narrow or extend it from the admin, in their own words.",
+      "slot": "body"
+    }
+  ],
+  "id": "en-approach",
+  "locale": "en",
+  "slug": "about-therapy/approach",
+  "title": "Approach",
+  "template": "article",
+  "translationKey": "approach"
+}

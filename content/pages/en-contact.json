@@ -1,0 +1,21 @@
+{
+  "status": "published",
+  "seoTitle": "Contact",
+  "seoDescription": "An inquiry for a consultation or an appointment. Belgrade, Vračar. The landmark is Đeram market.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-en-contact-1",
+      "type": "text",
+      "markdown": "For a consultation or an appointment, send an inquiry. We will reply to arrange the next step. Please do not put health information in the message.",
+      "slot": "body"
+    }
+  ],
+  "id": "en-contact",
+  "locale": "en",
+  "slug": "contact",
+  "title": "Contact",
+  "template": "contact",
+  "translationKey": "contact"
+}

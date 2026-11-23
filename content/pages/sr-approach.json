@@ -1,0 +1,33 @@
+{
+  "status": "published",
+  "seoTitle": "Pristup",
+  "seoDescription": "Radni opis pristupa: saradnja, tempo osobe i pristanak pre bilo kakvog rada sa telom.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-sr-approach-1",
+      "type": "text",
+      "markdown": "Pristup koji je ovde opisan polazi od saradnje. Osoba zna svoj tempo. Terapeut ne tumači osećaj umesto nje i ne uvodi telo u rad bez jasnog pristanka.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-approach-2",
+      "type": "text",
+      "markdown": "Poverljivost ima i praktičnu granicu na sajtu: e-pošta nije mesto za zdravstvenu istoriju. Osetljive teme ostaju za razgovor, kada se dogovori kako i gde se on odvija.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-approach-3",
+      "type": "text",
+      "markdown": "Ovo je radni opis. Terapeut ga može suziti ili dopuniti iz administracije, svojim rečima.",
+      "slot": "body"
+    }
+  ],
+  "id": "sr-approach",
+  "locale": "sr",
+  "slug": "o-terapiji/pristup",
+  "title": "Pristup",
+  "template": "article",
+  "translationKey": "approach"
+}

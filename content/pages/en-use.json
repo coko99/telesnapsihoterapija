@@ -1,0 +1,42 @@
+{
+  "status": "published",
+  "seoTitle": "Applications of body psychotherapy",
+  "seoDescription": "General reasons people consider body psychotherapy, without a list of this practice's indications.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-en-use-1",
+      "type": "text",
+      "markdown": "People consider body psychotherapy when an experience seems to stay in the body, when it is hard to settle, or when words alone are not enough. Sometimes the reason is long-lasting tension, a sense of distance from one's own body, or a wish for a slower conversation.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-use-2",
+      "type": "text",
+      "markdown": "These are not the indications of this practice. A list of areas of work will be published only after the therapist confirms it. Until then, the inquiry is the place to say briefly what brings you, without health details in the message.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-use-h",
+      "type": "heading",
+      "level": 3,
+      "text": "Areas of work in this practice",
+      "slot": "body",
+      "hidden": true
+    },
+    {
+      "id": "b-en-use-hidden",
+      "type": "text",
+      "markdown": "Enter only the areas you want to state publicly.",
+      "slot": "body",
+      "hidden": true
+    }
+  ],
+  "id": "en-use",
+  "locale": "en",
+  "slug": "about-therapy/applications",
+  "title": "Applications of body psychotherapy",
+  "template": "article",
+  "translationKey": "use"
+}

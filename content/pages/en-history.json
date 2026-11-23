@@ -1,0 +1,33 @@
+{
+  "status": "published",
+  "seoTitle": "A short history of body psychotherapy",
+  "seoDescription": "A short historical introduction to body psychotherapy, without stating an unconfirmed membership.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-en-history-1",
+      "type": "text",
+      "markdown": "Body psychotherapy has several roots in the twentieth century. A historical starting point often mentioned is the work of Wilhelm Reich and vegetotherapy, in which bodily tension was treated as part of psychological experience. Later schools developed separately. Among the better known are Alexander Lowen's bioenergetics and Gerda Boyesen's biodynamic psychology.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-history-2",
+      "type": "text",
+      "markdown": "The field today is wider than one school. In Europe there is also a professional association, the European Association for Body Psychotherapy, which brings together practitioners and training institutes. Membership in that or any other association is not stated here, because it has not been confirmed.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-history-3",
+      "type": "text",
+      "markdown": "The history of this therapist's training will be added with the biography, once those details are provided.",
+      "slot": "body"
+    }
+  ],
+  "id": "en-history",
+  "locale": "en",
+  "slug": "about-therapy/history",
+  "title": "A short history of body psychotherapy",
+  "template": "article",
+  "translationKey": "history"
+}

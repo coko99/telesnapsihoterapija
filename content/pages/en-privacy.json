@@ -1,0 +1,86 @@
+{
+  "status": "draft",
+  "seoTitle": "Privacy policy",
+  "seoDescription": "A working draft of the privacy policy. It waits for confirmation before publication.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-en-privacy-0",
+      "type": "text",
+      "markdown": "This is a working draft for the therapist and a legal adviser to confirm before publication. It is not legal advice.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-privacy-1",
+      "type": "heading",
+      "level": 2,
+      "text": "Who handles the information",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-privacy-1t",
+      "type": "text",
+      "markdown": "The site telesna-psihoterapija.rs is run by a body psychotherapy practice in Belgrade. The name, legal form and address of the controller will be added before publication.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-privacy-2",
+      "type": "heading",
+      "level": 2,
+      "text": "Which details, and why",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-privacy-2t",
+      "type": "text",
+      "markdown": "The form asks for a name, an email address, an optional phone number, a choice of consultation or appointment, and an optional short message. The purpose is for the therapist to reply and arrange a conversation. The form is not a health record, and sensitive details should not be entered.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-privacy-3",
+      "type": "heading",
+      "level": 2,
+      "text": "Where the details go",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-privacy-3t",
+      "type": "text",
+      "markdown": "The inquiry is emailed to kontakt@telesna-psihoterapija.rs through a mail service. The site has no database in which inquiries are stored, and it does not send the form to analytics. The therapist should set the retention period in the mailbox before publication.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-privacy-4",
+      "type": "heading",
+      "level": 2,
+      "text": "Cookies",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-privacy-4t",
+      "type": "text",
+      "markdown": "Opening a public page does not set a cookie by itself. The admin uses a necessary session cookie. A map, an embedded video and any analytics load only after consent, and only if they are switched on in settings.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-privacy-5",
+      "type": "heading",
+      "level": 2,
+      "text": "Rights",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-privacy-5t",
+      "type": "text",
+      "markdown": "You can ask for access, correction or deletion of details in the correspondence, and you can object. Write to kontakt@telesna-psihoterapija.rs. The right to complain to the Commissioner for Information of Public Importance and Personal Data Protection remains. This section should be checked legally before publication.",
+      "slot": "body"
+    }
+  ],
+  "id": "en-privacy",
+  "locale": "en",
+  "slug": "privacy-policy",
+  "title": "Privacy policy",
+  "template": "legal",
+  "translationKey": "privacy"
+}

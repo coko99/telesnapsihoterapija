@@ -1,0 +1,39 @@
+{
+  "status": "draft",
+  "seoTitle": "Opšti uslovi poslovanja",
+  "seoDescription": "Radni nacrt uslova. Čeka potvrdu pre objave.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-sr-terms-0",
+      "type": "text",
+      "markdown": "Ovo je radni nacrt za potvrdu pre objave. Nije pravni savet i ne zamenjuje ugovor o terapijskom radu.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-terms-1",
+      "type": "text",
+      "markdown": "Sajt daje osnovne informacije o telesnoj psihoterapiji i način da se pošalje upit. Slanje forme nije zakazivanje termina i nije početak terapije. Termin, okvir i naknada dogovaraju se naknadno.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-terms-2",
+      "type": "text",
+      "markdown": "Tekst na sajtu nije dijagnoza, savet za hitna stanja niti obećanje ishoda. U hitnim situacijama obratite se službi hitne pomoći ili najbližoj zdravstvenoj ustanovi.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-terms-3",
+      "type": "text",
+      "markdown": "Sadržaj može da se menja. Objavljene stranice važe u obliku u kome su vidljive na sajtu. Nacrti nisu javni.",
+      "slot": "body"
+    }
+  ],
+  "id": "sr-terms",
+  "locale": "sr",
+  "slug": "opsti-uslovi",
+  "title": "Opšti uslovi poslovanja",
+  "template": "legal",
+  "translationKey": "terms"
+}

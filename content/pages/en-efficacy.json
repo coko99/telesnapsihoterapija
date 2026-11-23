@@ -1,0 +1,46 @@
+{
+  "status": "published",
+  "seoTitle": "Effectiveness of body psychotherapy",
+  "seoDescription": "A page for sources on effectiveness. It states no outcomes until the therapist approves the text and the sources.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-en-efficacy-1",
+      "type": "text",
+      "markdown": "Effectiveness can be discussed seriously only with sources that can be checked, and with wording the therapist approves. This page deliberately gives no percentages, diagnoses, or promises about outcome.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-efficacy-2",
+      "type": "text",
+      "markdown": "Research in body psychotherapy exists, but studies differ in method, sample, and what they measure. Without a chosen source it is not right to say that an effect is proven, or to single out one result.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-efficacy-3",
+      "type": "text",
+      "markdown": "When the therapist provides the text and the sources, they will sit below, with a clear note of what a source claims and what it does not claim.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-efficacy-sources",
+      "type": "heading",
+      "level": 2,
+      "text": "Sources",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-efficacy-empty",
+      "type": "text",
+      "markdown": "No sources have been added yet.",
+      "slot": "body"
+    }
+  ],
+  "id": "en-efficacy",
+  "locale": "en",
+  "slug": "about-therapy/effectiveness",
+  "title": "Effectiveness of body psychotherapy",
+  "template": "article",
+  "translationKey": "efficacy"
+}

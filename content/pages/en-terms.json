@@ -1,0 +1,39 @@
+{
+  "status": "draft",
+  "seoTitle": "Terms",
+  "seoDescription": "A working draft of the terms. It waits for confirmation before publication.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-en-terms-0",
+      "type": "text",
+      "markdown": "This is a working draft for confirmation before publication. It is not legal advice and it does not replace an agreement about therapeutic work.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-terms-1",
+      "type": "text",
+      "markdown": "The site gives basic information about body psychotherapy and a way to send an inquiry. Sending the form is not a booking and it is not the start of therapy. The time, the frame and any fee are arranged afterwards.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-terms-2",
+      "type": "text",
+      "markdown": "Text on the site is not a diagnosis, advice for an emergency, or a promise of an outcome. In an emergency, contact emergency services or the nearest medical institution.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-terms-3",
+      "type": "text",
+      "markdown": "The content can change. Published pages apply in the form visible on the site. Drafts are not public.",
+      "slot": "body"
+    }
+  ],
+  "id": "en-terms",
+  "locale": "en",
+  "slug": "terms",
+  "title": "Terms",
+  "template": "legal",
+  "translationKey": "terms"
+}

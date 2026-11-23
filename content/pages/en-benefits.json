@@ -1,0 +1,33 @@
+{
+  "status": "published",
+  "seoTitle": "Benefits",
+  "seoDescription": "What the frame of body psychotherapy can offer as a way of working, without promising an outcome.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-en-benefits-1",
+      "type": "text",
+      "markdown": "It is not right to promise an outcome. What this frame can offer is a way of working: a slower pace, attention to the body, and an agreement about what is welcome and what is not.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-benefits-2",
+      "type": "text",
+      "markdown": "Some people are looking for exactly that, a place where not everything has to become an explanation at once. Whether the work will suit them is seen in the relationship, not in a list of benefits.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-benefits-3",
+      "type": "text",
+      "markdown": "Claims about effect are not on this page. If they are published, they will sit with sources on the effectiveness page, and only after the therapist confirms them.",
+      "slot": "body"
+    }
+  ],
+  "id": "en-benefits",
+  "locale": "en",
+  "slug": "about-therapy/benefits",
+  "title": "Benefits",
+  "template": "article",
+  "translationKey": "benefits"
+}

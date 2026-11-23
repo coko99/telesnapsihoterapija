@@ -1,0 +1,46 @@
+{
+  "status": "published",
+  "seoTitle": "Efikasnost primene telesne psihoterapije",
+  "seoDescription": "Stranica za izvore o efikasnosti. Ne navodi ishode dok terapeut ne odobri tekst i izvore.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-sr-efficacy-1",
+      "type": "text",
+      "markdown": "O efikasnosti se može govoriti ozbiljno samo uz proverljive izvore i uz formulaciju koju terapeut odobri. Ova stranica namerno ne navodi procente, dijagnoze niti obećanja o ishodu.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-efficacy-2",
+      "type": "text",
+      "markdown": "Istraživanja u oblasti telesne psihoterapije postoje, ali se razlikuju po metodi, uzorku i tome šta mere. Bez odabranog izvora nije korektno reći da je učinak dokazan, niti izdvojiti jedan rezultat.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-efficacy-3",
+      "type": "text",
+      "markdown": "Kada terapeut dostavi tekst i izvore, oni će stajati ispod, uz jasnu naznaku šta izvor tvrdi, a šta ne tvrdi.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-efficacy-sources",
+      "type": "heading",
+      "level": 2,
+      "text": "Izvori",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-efficacy-empty",
+      "type": "text",
+      "markdown": "Izvori još nisu uneti.",
+      "slot": "body"
+    }
+  ],
+  "id": "sr-efficacy",
+  "locale": "sr",
+  "slug": "o-terapiji/efikasnost",
+  "title": "Efikasnost primene telesne psihoterapije",
+  "template": "article",
+  "translationKey": "efficacy"
+}

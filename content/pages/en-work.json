@@ -1,0 +1,99 @@
+{
+  "status": "published",
+  "seoTitle": "Areas and way of working",
+  "seoDescription": "Confirmed practical information: Belgrade, Vračar, the Đeram market as a landmark, and appointments arranged after an inquiry.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-en-work-where",
+      "type": "heading",
+      "level": 2,
+      "text": "Where",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-work-where-t",
+      "type": "text",
+      "markdown": "Conversations are arranged in Belgrade, in Vračar. The landmark in the neighbourhood is Đeram market. The exact address of the practice is not published on the site.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-work-how",
+      "type": "heading",
+      "level": 2,
+      "text": "How to get in touch",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-work-how-t",
+      "type": "text",
+      "markdown": "Send an inquiry through the contact form. Choose a consultation or an appointment and leave a way for us to reply. The time is arranged afterwards. It is not automatic.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-work-not",
+      "type": "heading",
+      "level": 2,
+      "text": "What not to put in the message",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-work-not-t",
+      "type": "text",
+      "markdown": "The message is for arranging a reply. Leave health information and other sensitive details for the conversation, not for the form.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-work-areas",
+      "type": "heading",
+      "level": 2,
+      "text": "Areas of work",
+      "slot": "body",
+      "hidden": true
+    },
+    {
+      "id": "b-en-work-areas-t",
+      "type": "text",
+      "markdown": "Enter only confirmed areas.",
+      "slot": "body",
+      "hidden": true
+    },
+    {
+      "id": "b-en-work-format",
+      "type": "heading",
+      "level": 2,
+      "text": "Format of meetings",
+      "slot": "body",
+      "hidden": true
+    },
+    {
+      "id": "b-en-work-format-t",
+      "type": "text",
+      "markdown": "Enter whether the work is in person, how long it lasts, and other practical rules once they are confirmed.",
+      "slot": "body",
+      "hidden": true
+    },
+    {
+      "id": "b-en-work-first",
+      "type": "heading",
+      "level": 2,
+      "text": "The first conversation",
+      "slot": "body",
+      "hidden": true
+    },
+    {
+      "id": "b-en-work-first-t",
+      "type": "text",
+      "markdown": "Enter a confirmed description of the first conversation: length, whether there is a fee, and what is agreed there.",
+      "slot": "body",
+      "hidden": true
+    }
+  ],
+  "id": "en-work",
+  "locale": "en",
+  "slug": "how-we-work",
+  "title": "Areas and way of working",
+  "template": "article",
+  "translationKey": "work"
+}

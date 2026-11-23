@@ -1,0 +1,21 @@
+{
+  "status": "published",
+  "seoTitle": "The therapist",
+  "seoDescription": "A place for the portrait, name, biography and training. Unconfirmed details are not shown.",
+  "ogImage": "/media/tiana-znak.jpg",
+  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "blocks": [
+    {
+      "id": "b-en-therapist-1",
+      "type": "text",
+      "markdown": "The name, portrait, biography, education, qualifications, experience and memberships will be published when the therapist confirms them. Empty fields in the admin are not shown on the site.",
+      "slot": "body"
+    }
+  ],
+  "id": "en-therapist",
+  "locale": "en",
+  "slug": "the-therapist",
+  "title": "The therapist",
+  "template": "therapist",
+  "translationKey": "therapist"
+}
