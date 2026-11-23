@@ -16,7 +16,7 @@ export async function GET(request: NextRequest) {
       system: {
         mail: mailStatus() === "fail" ? "unconfigured" : mailStatus(),
         storage: githubConfigured() ? "github" : "files",
-        deployHook: Boolean(process.env.VERCEL_DEPLOY_HOOK_URL),
+        deployHook: Boolean(process.env.DEPLOY_HOOK_URL),
       },
     });
   } catch (error) {

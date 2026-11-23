@@ -102,8 +102,8 @@ export async function commitToGithub(
     body: JSON.stringify({ sha: nextCommit.sha }),
   });
 
-  if (process.env.VERCEL_DEPLOY_HOOK_URL) {
-    await fetchImpl(process.env.VERCEL_DEPLOY_HOOK_URL, { method: "POST" }).catch(
+  if (process.env.DEPLOY_HOOK_URL) {
+    await fetchImpl(process.env.DEPLOY_HOOK_URL, { method: "POST" }).catch(
       () => undefined,
     );
   }

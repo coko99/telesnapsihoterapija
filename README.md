@@ -33,7 +33,7 @@ Prvi admin nalog nije nalog u bazi. To je lozinka iz `ADMIN_PASSWORD`. Nema regi
 2. U Vercel env unesite `ADMIN_PASSWORD`, `SESSION_SECRET`, `NEXT_PUBLIC_SITE_URL`, `CONTACT_TO` i `EMAIL_FROM`.
 3. Za stvarno slanje upita dodajte `RESEND_API_KEY`. Domen pošiljaoca mora biti potvrđen u Resendu. Dok ključa nema, forma kaže da slanje nije dostupno i čuva uneti tekst.
 4. Da bi editor na Vercelu mogao da čuva izmene, dodajte `GITHUB_TOKEN` sa pravom upisa u ovaj repozitorijum, `GITHUB_REPO` u obliku `vlasnik/repo` i `GITHUB_BRANCH=main`. Editor tada pravi jedan commit po čuvanju. Vercel vidi commit i gradi sajt iznova.
-5. `VERCEL_DEPLOY_HOOK_URL` je potreban samo ako Git integracija već ne pokreće build. Ako su uključena oba, mogu nastati dva builda.
+5. `DEPLOY_HOOK_URL` je adresa Vercel deploy hook-a. Potrebna je samo ako Git integracija već ne pokreće build. Ako su uključena oba, mogu nastati dva builda.
 
 Na Vercelu fajlovi u pokrenutom buildu se ne menjaju. Izmena postaje javna kada novi build završi. Lokalno, bez GitHub tokena, editor piše u `content/` i javni sajt se osvežava odmah.
 
