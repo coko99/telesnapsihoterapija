@@ -103,7 +103,6 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
         mobileSrc={scenes.uvodUsko}
         alt={sceneAlt(page.locale, scenes.uvod)}
         position="object-center lg:object-[74%_58%]"
-        blur
         veil="read"
         className="h-52 sm:h-72 lg:h-auto lg:min-h-svh"
       >
@@ -155,7 +154,7 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
           </ol>
         </section>
       ) : null}
-      <PhotoField src={scenes.terapeut} alt={sceneAlt(page.locale, scenes.terapeut)} position="object-[center_40%]" blur veil="soft" className="lg:min-h-[70vh]">
+      <PhotoField src={scenes.terapeut} alt={sceneAlt(page.locale, scenes.terapeut)} position="object-[center_40%]" veil="soft" className="lg:min-h-[70vh]">
         <div className="mx-auto flex max-w-6xl items-end px-4 py-8 sm:px-6 lg:min-h-[70vh] lg:py-16">
           <div className="glass grid max-w-3xl gap-6 rounded-[2rem] p-6 text-[#241f1c] sm:grid-cols-[auto_1fr] sm:p-8">
             {profile.portrait ? (
@@ -173,7 +172,7 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
           </div>
         </div>
       </PhotoField>
-      <PhotoField src={scenes.kontakt} alt="" blur veil="read" className="lg:min-h-[58vh]">
+      <PhotoField src={scenes.kontakt} alt="" veil="read" className="lg:min-h-[58vh]">
         <div className="mx-auto flex max-w-6xl items-end px-4 py-8 sm:px-6 lg:min-h-[58vh] lg:py-16">
           <div>
             <h2 className="max-w-xl font-heading text-3xl text-[#f7f4ee] drop-shadow-[0_8px_24px_rgba(20,16,12,0.45)] sm:text-5xl">{text.contactBand}</h2>
@@ -274,7 +273,7 @@ function Therapist({ page, site }: { page: Page; site: Site }) {
 function Contact({ page, site }: { page: Page; site: Site }) {
   const text = copy(page.locale);
   return (
-    <PhotoField src={scenes.kontakt} alt="" blur veil="read">
+    <PhotoField src={scenes.kontakt} alt="" veil="read">
     <div className="mx-auto grid max-w-6xl gap-6 px-4 pt-24 pb-8 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:gap-8 lg:pt-32 lg:pb-16">
       <div className="text-[#f7f4ee]">
         <h1 className="font-heading text-4xl drop-shadow-[0_8px_24px_rgba(20,16,12,0.45)] sm:text-6xl">{page.title}</h1>

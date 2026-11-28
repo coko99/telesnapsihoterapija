@@ -110,7 +110,6 @@ export function PhotoField({
   src,
   mobileSrc,
   alt = "",
-  blur = false,
   veil = "soft",
   position = "object-center",
   className = "",
@@ -119,7 +118,6 @@ export function PhotoField({
   src: string;
   mobileSrc?: string;
   alt?: string;
-  blur?: boolean;
   veil?: "soft" | "strong" | "edge" | "read";
   position?: string;
   className?: string;
@@ -131,9 +129,9 @@ export function PhotoField({
       : veil === "edge"
         ? "bg-gradient-to-t from-[#241c16]/45 via-transparent to-transparent"
         : veil === "read"
-          ? "bg-gradient-to-r from-[#241c16]/62 via-[#241c16]/30 to-transparent"
+          ? "bg-gradient-to-r from-[#241c16]/40 via-[#241c16]/16 to-transparent"
           : "bg-[#241c16]/20";
-  const frame = `absolute inset-0 h-full w-full object-cover ${position} ${blur ? "lg:scale-105 lg:blur-[2px]" : ""}`;
+  const frame = `absolute inset-0 h-full w-full object-cover ${position}`;
   return (
     <section className={`relative isolate overflow-hidden ${className}`}>
       <picture>
@@ -141,7 +139,6 @@ export function PhotoField({
         <img src={src} alt={alt} className={frame} />
       </picture>
       <div className={`absolute inset-0 ${shade}`} />
-      {blur ? <div className="pointer-events-none absolute inset-0 hidden bg-gradient-to-t from-[#241c16]/45 via-transparent to-[#241c16]/20 lg:block" /> : null}
       <div className="relative h-full">{children}</div>
     </section>
   );
