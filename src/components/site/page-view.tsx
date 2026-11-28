@@ -39,6 +39,50 @@ export function PageView({
   );
 }
 
+function HeroCopy({
+  heroImage,
+  heroText,
+  heroButton,
+  href,
+  location,
+  title,
+  onPhoto = false,
+}: {
+  heroImage: Block | undefined;
+  heroText: Block | undefined;
+  heroButton: Block | undefined;
+  href: string | null;
+  location: string;
+  title: string;
+  onPhoto?: boolean;
+}) {
+  return (
+    <div className="max-w-2xl">
+      <div className="flex items-center gap-4">
+        {heroImage && heroImage.type === "image" ? (
+          <div className="size-16 shrink-0 overflow-hidden rounded-full border border-white/80 shadow-[0_10px_28px_rgba(20,16,12,0.28)] sm:size-20">
+            <img src={heroImage.src} alt={heroImage.alt} className="size-full scale-[1.58] object-cover object-center" />
+          </div>
+        ) : null}
+        <p className={`text-xs tracking-[0.22em] uppercase ${onPhoto ? "text-[#f6f1e8]" : "text-[#5c564f]"}`}>{location}</p>
+      </div>
+      <h1 className={`mt-4 font-heading text-4xl leading-[1.02] sm:text-7xl ${onPhoto ? "text-[#f7f4ee] drop-shadow-[0_8px_28px_rgba(20,16,12,0.45)]" : "text-[#241f1c]"}`}>
+        {title}
+      </h1>
+      {heroText && heroText.type === "text" ? (
+        <p className={`mt-4 max-w-xl text-base leading-7 sm:text-lg sm:leading-8 ${onPhoto ? "glass rounded-3xl p-4 text-[#241f1c] sm:p-5" : "text-[#3c3834]"}`}>
+          {heroText.markdown}
+        </p>
+      ) : null}
+      {heroButton && heroButton.type === "button" && href ? (
+        <a href={href} className={`mt-6 inline-flex h-12 items-center rounded-full px-6 ${onPhoto ? "bg-[#f6f1e8] text-[#241f1c]" : "bg-[#2f4a38] text-[#f6f1e8]"}`}>
+          {heroButton.label}
+        </a>
+      ) : null}
+    </div>
+  );
+}
+
 function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
   const text = copy(page.locale);
   const heroText = page.blocks.find((block) => !block.hidden && block.slot === "hero-text" && block.type === "text");
@@ -48,34 +92,32 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
   const therapistPage = site.pages.find((item) => item.locale === page.locale && item.translationKey === "therapist" && item.status === "published");
   const contactPage = site.pages.find((item) => item.locale === page.locale && item.template === "contact" && item.status === "published");
   const sections = group(visible(page.blocks));
+  const firstTalk = page.locale === "sr" ? "Kako izgleda prvi razgovor?" : "What does the first conversation look like?";
   const href = heroButton && heroButton.type === "button" ? safeHref(heroButton.href) : null;
   const profile = site.settings.therapist;
 
   return (
     <div>
-      <PhotoField src={scenes.svetlost} blur veil="soft" className="lg:min-h-svh">
-        <div className="mx-auto flex max-w-6xl items-start px-4 pt-24 pb-8 sm:px-6 sm:pt-28 lg:min-h-svh lg:items-center lg:pb-16">
-          <div className="max-w-2xl">
-            <div className="flex items-center gap-4">
-              {heroImage && heroImage.type === "image" ? (
-                <div className="size-16 shrink-0 overflow-hidden rounded-full border border-white/80 shadow-[0_10px_28px_rgba(20,16,12,0.28)] sm:size-20">
-                  <img src={heroImage.src} alt={heroImage.alt} className="size-full scale-[1.58] object-cover object-center" />
-                </div>
-              ) : null}
-              <p className="text-xs tracking-[0.22em] text-[#f6f1e8] uppercase">{site.settings.locationLabel}</p>
-            </div>
-            <h1 className="mt-4 font-heading text-4xl leading-[1.02] text-[#f7f4ee] drop-shadow-[0_8px_28px_rgba(20,16,12,0.45)] sm:text-7xl">{page.title}</h1>
-            {heroText && heroText.type === "text" ? (
-              <p className="glass mt-4 max-w-xl rounded-3xl p-4 text-base leading-7 text-[#241f1c] sm:p-5 sm:text-lg sm:leading-8">{heroText.markdown}</p>
-            ) : null}
-            {heroButton && heroButton.type === "button" && href ? (
-              <a href={href} className="mt-6 inline-flex h-12 items-center rounded-full bg-[#f6f1e8] px-6 text-[#241f1c]">
-                {heroButton.label}
-              </a>
-            ) : null}
+      <PhotoField
+        src={scenes.uvod}
+        mobileSrc={scenes.uvodUsko}
+        alt={sceneAlt(page.locale, scenes.uvod)}
+        position="object-center lg:object-[74%_58%]"
+        blur
+        veil="read"
+        className="h-52 sm:h-72 lg:h-auto lg:min-h-svh"
+      >
+        <p className="glass absolute right-3 bottom-3 rounded-full px-4 py-2 text-sm text-[#241f1c] lg:hidden">{site.settings.locationLabel}</p>
+        <div className="hidden lg:flex lg:min-h-svh lg:flex-col">
+          <div className="mx-auto flex w-full max-w-6xl flex-1 items-center px-6 pt-28">
+            <HeroCopy heroImage={heroImage} heroText={heroText} heroButton={heroButton} href={href} location={site.settings.locationLabel} title={page.title} onPhoto />
           </div>
+          <p className="glass mb-8 mr-8 self-end rounded-full px-4 py-2 text-sm text-[#241f1c]">{site.settings.locationLabel}</p>
         </div>
       </PhotoField>
+      <div className="mx-auto max-w-6xl px-4 pt-6 lg:hidden">
+        <HeroCopy heroImage={heroImage} heroText={heroText} heroButton={heroButton} href={href} location={site.settings.locationLabel} title={page.title} />
+      </div>
       <div className="mx-auto max-w-6xl space-y-3 px-4 py-8 sm:px-6 sm:py-14">
         {sections.map((section) => (
           <section key={section.title ?? section.blocks[0]?.id} className="glass rounded-[1.5rem] p-5 sm:rounded-[2rem] sm:p-8">
@@ -83,14 +125,17 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
             <div className="mt-4">
               <Blocks blocks={section.blocks} locale={page.locale} />
             </div>
+            {section.title === firstTalk ? (
+              <img
+                src={scenes.ulaz}
+                alt={sceneAlt(page.locale, scenes.ulaz)}
+                className="mt-5 h-52 w-full rounded-2xl object-cover object-[22%_42%] sm:h-72"
+              />
+            ) : null}
           </section>
         ))}
       </div>
-      <PhotoField src={scenes.dvoriste} alt={sceneAlt(page.locale, scenes.dvoriste)} veil="edge" className="h-56 sm:h-80 lg:h-auto lg:min-h-svh">
-        <div className="flex h-56 items-end px-4 py-5 sm:h-80 sm:px-10 lg:h-auto lg:min-h-svh lg:py-10">
-          <p className="glass rounded-full px-4 py-2 text-sm text-[#241f1c]">{site.settings.locationLabel}</p>
-        </div>
-      </PhotoField>
+      <PhotoField src={scenes.oznaka} alt={sceneAlt(page.locale, scenes.oznaka)} position="object-[center_60%]" veil="edge" className="h-56 sm:h-72 lg:h-auto lg:min-h-svh" />
       {therapy ? (
         <section className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-14">
           <h2 className="font-heading text-3xl sm:text-4xl">{text.topicsTitle}</h2>
@@ -110,7 +155,7 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
           </ol>
         </section>
       ) : null}
-      <PhotoField src={scenes.ruke} blur veil="soft" className="lg:min-h-[70vh]">
+      <PhotoField src={scenes.terapeut} alt={sceneAlt(page.locale, scenes.terapeut)} position="object-[center_40%]" blur veil="soft" className="lg:min-h-[70vh]">
         <div className="mx-auto flex max-w-6xl items-end px-4 py-8 sm:px-6 lg:min-h-[70vh] lg:py-16">
           <div className="glass grid max-w-3xl gap-6 rounded-[2rem] p-6 text-[#241f1c] sm:grid-cols-[auto_1fr] sm:p-8">
             {profile.portrait ? (
@@ -128,7 +173,7 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
           </div>
         </div>
       </PhotoField>
-      <PhotoField src={scenes.lisce} blur veil="soft" className="lg:min-h-[58vh]">
+      <PhotoField src={scenes.kontakt} alt="" blur veil="read" className="lg:min-h-[58vh]">
         <div className="mx-auto flex max-w-6xl items-end px-4 py-8 sm:px-6 lg:min-h-[58vh] lg:py-16">
           <div>
             <h2 className="max-w-xl font-heading text-3xl text-[#f7f4ee] drop-shadow-[0_8px_24px_rgba(20,16,12,0.45)] sm:text-5xl">{text.contactBand}</h2>
@@ -145,10 +190,10 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
 }
 
 function PageBanner({ page, title }: { page: Page; title?: string }) {
-  const src = sceneFor(page.translationKey);
+  const frame = sceneFor(page.translationKey);
   return (
-    <PhotoField src={src} blur veil="soft" className="min-h-48 sm:min-h-[40vh] lg:min-h-[64vh]">
-      <div className="mx-auto flex min-h-48 max-w-6xl items-end px-4 pt-24 pb-6 sm:min-h-[40vh] sm:px-6 lg:min-h-[64vh] lg:pb-12">
+    <PhotoField src={frame.src} alt={sceneAlt(page.locale, frame.src)} position={frame.position} veil="read" className="min-h-72 sm:min-h-[40vh] lg:min-h-[64vh]">
+      <div className="mx-auto flex min-h-72 max-w-6xl items-end px-4 pt-24 pb-6 sm:min-h-[40vh] sm:px-6 lg:min-h-[64vh] lg:pb-12">
         <h1 className="max-w-3xl font-heading text-4xl leading-[1.05] text-[#f7f4ee] drop-shadow-[0_8px_28px_rgba(20,16,12,0.45)] sm:text-6xl lg:text-7xl">
           {title || page.title}
         </h1>
@@ -204,7 +249,7 @@ function Therapist({ page, site }: { page: Page; site: Site }) {
         {profile.portrait ? (
           <img src={profile.portrait} alt={profile.portraitAlt || profile.name} className="aspect-[4/5] w-full rounded-[2rem] object-cover" />
         ) : (
-          <PhotoField src={scenes.prozor} alt={sceneAlt(page.locale, scenes.prozor)} className="h-44 rounded-[1.5rem] sm:aspect-[4/5] sm:h-auto sm:rounded-[2rem]" />
+          <PhotoField src={scenes.terapeut} alt={sceneAlt(page.locale, scenes.terapeut)} position="object-[center_35%]" className="h-44 rounded-[1.5rem] sm:aspect-[4/5] sm:h-auto sm:rounded-[2rem]" />
         )}
       </div>
       <div>
@@ -229,7 +274,7 @@ function Therapist({ page, site }: { page: Page; site: Site }) {
 function Contact({ page, site }: { page: Page; site: Site }) {
   const text = copy(page.locale);
   return (
-    <PhotoField src={scenes.dvoriste} blur veil="soft">
+    <PhotoField src={scenes.kontakt} alt="" blur veil="read">
     <div className="mx-auto grid max-w-6xl gap-6 px-4 pt-24 pb-8 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:gap-8 lg:pt-32 lg:pb-16">
       <div className="text-[#f7f4ee]">
         <h1 className="font-heading text-4xl drop-shadow-[0_8px_24px_rgba(20,16,12,0.45)] sm:text-6xl">{page.title}</h1>
