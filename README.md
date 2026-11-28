@@ -19,7 +19,7 @@ U `.env.local` upišite `ADMIN_PASSWORD` i `SESSION_SECRET` (najmanje 16 znakova
 npm run dev
 ```
 
-Sajt je na [http://127.0.0.1:3457](http://127.0.0.1:3457). Admin je na `/admin/prijava`.
+Sajt je na [http://127.0.0.1:3457](http://127.0.0.1:3457). Dok traje najava, ulaz traži šifru. Podrazumevana je `1706`, a menja se preko `SITE_PASSWORD`. Admin je na `/admin/prijava` i tu šifru ne traži.
 
 Prvi admin nalog nije nalog u bazi. To je lozinka iz `ADMIN_PASSWORD`. Nema registracije.
 
