@@ -8,7 +8,7 @@
     {
       "id": "b-en-home-lede",
       "type": "text",
-      "markdown": "Body psychotherapy is a conversation that leaves room, alongside words, for breath, posture, pace and feeling. The practice is in Belgrade, in Vračar.",
+      "markdown": "A conversation with room, alongside words, for breath, posture and pace. The practice is in Belgrade, in Vračar.",
       "slot": "hero-text"
     },
     {
@@ -35,7 +35,7 @@
     {
       "id": "b-en-home-a1",
       "type": "text",
-      "markdown": "Body psychotherapy starts from the idea that experience is not only in thoughts. What is hard to say may show up first as tension, tiredness, a shallow breath, or a feeling without a ready sentence. Those signs are not interpreted for the person. They are approached carefully, at a pace that suits them.",
+      "markdown": "Experience is not only in thoughts. What is hard to say may show up first as tension, tiredness or a shallow breath. That is not interpreted for you. The conversation moves at a pace that suits you.",
       "slot": "body"
     },
     {
@@ -48,7 +48,7 @@
     {
       "id": "b-en-home-a2",
       "type": "text",
-      "markdown": "People get in touch for different reasons: when the body has been under strain for a long time, when words do not reach what they feel, or when they want a place where not everything has to be explained at once. Whether this way of working is a fit is not decided by the website. It is a question for the first conversation.",
+      "markdown": "People get in touch when the body has been under strain, when words do not reach the feeling, or when they want a place where not everything has to be explained at once. Whether this work fits is something the first conversation shows.",
       "slot": "body"
     },
     {
@@ -61,7 +61,7 @@
     {
       "id": "b-en-home-a3",
       "type": "text",
-      "markdown": "The first step is an inquiry. The form asks for your name, a way to reply, and whether you are asking about a consultation or an appointment. A short note is for arranging that reply. Please do not put health details or other sensitive information in the form. The therapist replies to arrange the next step. Sending the form does not book a time by itself.",
+      "markdown": "Send your name, a way to reply, and whether you are asking about a consultation or an appointment. A short note is for arranging that reply. Please do not put health details here. The time is arranged afterwards. Sending the form does not book it.",
       "slot": "body"
     }
   ],

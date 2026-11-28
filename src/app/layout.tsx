@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Fraunces, Outfit } from "next/font/google";
 
+import { Preloader } from "@/components/site/preloader";
 import { siteUrl } from "@/lib/content/paths";
 
 import "./globals.css";
@@ -28,7 +29,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="sr" className={`${outfit.variable} ${fraunces.variable} h-full antialiased`}>
-      <body className="min-h-full font-sans text-foreground">{children}</body>
+      <body className="min-h-full font-sans text-foreground">
+        <Preloader />
+        {children}
+      </body>
     </html>
   );
 }

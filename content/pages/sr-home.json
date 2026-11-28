@@ -8,7 +8,7 @@
     {
       "id": "b-sr-home-lede",
       "type": "text",
-      "markdown": "Telesna psihoterapija je razgovor u kome se, pored reči, ostavlja prostor i za dah, držanje, tempo i osećaj. Praksa je u Beogradu, na Vračaru.",
+      "markdown": "Razgovor u kome, pored reči, ima mesta za dah, držanje i tempo. Praksa je u Beogradu, na Vračaru.",
       "slot": "hero-text"
     },
     {
@@ -35,7 +35,7 @@
     {
       "id": "b-sr-home-a1",
       "type": "text",
-      "markdown": "Telesna psihoterapija polazi od toga da iskustvo nije samo u mislima. Ono što je teško reći ponekad se prvo javi kao napetost, umor, plitak dah ili osećaj bez spremne rečenice. U razgovoru se te pojave ne tumače umesto osobe. Prilazi im se pažljivo, tempom koji joj odgovara.",
+      "markdown": "Iskustvo nije samo u mislima. Ono što je teško reći ponekad se prvo javi kao napetost, umor ili plitak dah. To se ne tumači umesto vas. Razgovor ide tempom koji vama odgovara.",
       "slot": "body"
     },
     {
@@ -48,7 +48,7 @@
     {
       "id": "b-sr-home-a2",
       "type": "text",
-      "markdown": "Ljudi se javljaju iz različitih razloga: kada je telo dugo pod napetošću, kada reči ne stižu do onoga što osećaju, ili kada žele prostor u kome se ne mora odmah sve objasniti. Da li je ovaj oblik rada odgovarajuć, ne odlučuje se sa sajta. To je pitanje za prvi razgovor.",
+      "markdown": "Ljudi se javljaju kada je telo dugo pod napetošću, kada reči ne stignu do osećaja, ili kada žele mesto gde ne mora odmah sve da se objasni. Da li je ovaj rad odgovarajući, vidi se u prvom razgovoru.",
       "slot": "body"
     },
     {
@@ -61,7 +61,7 @@
     {
       "id": "b-sr-home-a3",
       "type": "text",
-      "markdown": "Prvi korak je upit. U formi ostavljate ime, način kontakta i da li vas zanimaju konsultacije ili termin. Kratka poruka služi dogovoru. Zdravstvene i druge osetljive podatke nemojte unositi u formu. Terapeut se javlja radi dogovora. Slanje forme ne zakazuje termin samo od sebe.",
+      "markdown": "Pošaljite ime, kontakt i da li vas zanimaju konsultacije ili termin. Kratka poruka služi dogovoru. Zdravstvene podatke nemojte unositi ovde. Termin se dogovara naknadno. Slanje forme ga ne zakazuje.",
       "slot": "body"
     }
   ],

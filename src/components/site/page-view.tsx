@@ -53,8 +53,8 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
 
   return (
     <div>
-      <PhotoField src={scenes.svetlost} blur veil="soft" className="min-h-svh">
-        <div className="mx-auto flex min-h-svh max-w-6xl items-start px-4 pt-24 sm:px-6 sm:pt-36">
+      <PhotoField src={scenes.svetlost} blur veil="soft" className="lg:min-h-svh">
+        <div className="mx-auto flex max-w-6xl items-start px-4 pt-24 pb-8 sm:px-6 sm:pt-28 lg:min-h-svh lg:items-center lg:pb-16">
           <div className="max-w-2xl">
             <div className="flex items-center gap-4">
               {heroImage && heroImage.type === "image" ? (
@@ -66,7 +66,7 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
             </div>
             <h1 className="mt-4 font-heading text-4xl leading-[1.02] text-[#f7f4ee] drop-shadow-[0_8px_28px_rgba(20,16,12,0.45)] sm:text-7xl">{page.title}</h1>
             {heroText && heroText.type === "text" ? (
-              <p className="glass mt-6 max-w-xl rounded-3xl p-5 text-lg leading-8 text-[#241f1c]">{heroText.markdown}</p>
+              <p className="glass mt-4 max-w-xl rounded-3xl p-4 text-base leading-7 text-[#241f1c] sm:p-5 sm:text-lg sm:leading-8">{heroText.markdown}</p>
             ) : null}
             {heroButton && heroButton.type === "button" && href ? (
               <a href={href} className="mt-6 inline-flex h-12 items-center rounded-full bg-[#f6f1e8] px-6 text-[#241f1c]">
@@ -76,32 +76,32 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
           </div>
         </div>
       </PhotoField>
-      <div className="mx-auto max-w-6xl space-y-4 px-4 py-16 sm:px-6">
+      <div className="mx-auto max-w-6xl space-y-3 px-4 py-8 sm:px-6 sm:py-14">
         {sections.map((section) => (
-          <section key={section.title ?? section.blocks[0]?.id} className="glass rounded-[2rem] p-6 sm:p-8">
-            {section.title ? <h2 className="font-heading text-3xl sm:text-4xl">{section.title}</h2> : null}
+          <section key={section.title ?? section.blocks[0]?.id} className="glass rounded-[1.5rem] p-5 sm:rounded-[2rem] sm:p-8">
+            {section.title ? <h2 className="font-heading text-2xl sm:text-4xl">{section.title}</h2> : null}
             <div className="mt-4">
               <Blocks blocks={section.blocks} locale={page.locale} />
             </div>
           </section>
         ))}
       </div>
-      <PhotoField src={scenes.dvoriste} alt={sceneAlt(page.locale, scenes.dvoriste)} veil="edge" className="min-h-svh">
-        <div className="flex min-h-svh items-end px-4 py-10 sm:px-10">
+      <PhotoField src={scenes.dvoriste} alt={sceneAlt(page.locale, scenes.dvoriste)} veil="edge" className="h-56 sm:h-80 lg:h-auto lg:min-h-svh">
+        <div className="flex h-56 items-end px-4 py-5 sm:h-80 sm:px-10 lg:h-auto lg:min-h-svh lg:py-10">
           <p className="glass rounded-full px-4 py-2 text-sm text-[#241f1c]">{site.settings.locationLabel}</p>
         </div>
       </PhotoField>
       {therapy ? (
-        <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-          <h2 className="font-heading text-4xl">{text.topicsTitle}</h2>
+        <section className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-14">
+          <h2 className="font-heading text-3xl sm:text-4xl">{text.topicsTitle}</h2>
           <ol className="mt-6 divide-y divide-[#241f1c]/10">
             {therapy.children.map((child, index) => {
               const linked = site.pages.find((item) => item.id === child.pageId);
               return (
                 <li key={child.id}>
-                  <a href={child.href ?? "#"} className="flex items-baseline justify-between gap-6 py-4">
+                  <a href={child.href ?? "#"} className="flex items-baseline justify-between gap-4 py-3 sm:gap-6 sm:py-4">
                     <span className="text-sm text-[#6d8668]">{String(index + 1).padStart(2, "0")}</span>
-                    <span className="flex-1 font-heading text-2xl">{child.label}</span>
+                    <span className="flex-1 font-heading text-xl sm:text-2xl">{child.label}</span>
                     <span className="hidden max-w-sm text-right text-sm text-[#5c564f] sm:block">{linked?.seoDescription}</span>
                   </a>
                 </li>
@@ -110,14 +110,14 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
           </ol>
         </section>
       ) : null}
-      <PhotoField src={scenes.ruke} blur veil="soft" className="min-h-[78vh]">
-        <div className="mx-auto flex min-h-[78vh] max-w-6xl items-end px-4 py-16 sm:px-6">
+      <PhotoField src={scenes.ruke} blur veil="soft" className="lg:min-h-[70vh]">
+        <div className="mx-auto flex max-w-6xl items-end px-4 py-8 sm:px-6 lg:min-h-[70vh] lg:py-16">
           <div className="glass grid max-w-3xl gap-6 rounded-[2rem] p-6 text-[#241f1c] sm:grid-cols-[auto_1fr] sm:p-8">
             {profile.portrait ? (
               <img src={profile.portrait} alt={profile.portraitAlt || profile.name || text.therapistTitle} className="size-28 rounded-full object-cover" />
             ) : null}
             <div>
-              <h2 className="font-heading text-4xl">{profile.name || text.therapistTitle}</h2>
+              <h2 className="font-heading text-3xl sm:text-4xl">{profile.name || text.therapistTitle}</h2>
               <p className="mt-3 max-w-2xl leading-8">{profile.bio || text.therapistEmpty}</p>
               {therapistPage ? (
                 <a className="mt-4 inline-block text-[#2f4a38] underline underline-offset-4" href={publicPath(therapistPage)}>
@@ -128,10 +128,10 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
           </div>
         </div>
       </PhotoField>
-      <PhotoField src={scenes.lisce} blur veil="soft" className="min-h-[70vh]">
-        <div className="mx-auto flex min-h-[70vh] max-w-6xl items-end px-4 py-16 sm:px-6">
+      <PhotoField src={scenes.lisce} blur veil="soft" className="lg:min-h-[58vh]">
+        <div className="mx-auto flex max-w-6xl items-end px-4 py-8 sm:px-6 lg:min-h-[58vh] lg:py-16">
           <div>
-            <h2 className="max-w-xl font-heading text-4xl text-[#f7f4ee] drop-shadow-[0_8px_24px_rgba(20,16,12,0.45)] sm:text-5xl">{text.contactBand}</h2>
+            <h2 className="max-w-xl font-heading text-3xl text-[#f7f4ee] drop-shadow-[0_8px_24px_rgba(20,16,12,0.45)] sm:text-5xl">{text.contactBand}</h2>
             {contactPage ? (
               <a href={publicPath(contactPage)} className="mt-6 inline-flex h-12 items-center rounded-full bg-[#f6f1e8] px-6 text-[#241f1c]">
                 {text.contactCta}
@@ -147,9 +147,9 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
 function PageBanner({ page, title }: { page: Page; title?: string }) {
   const src = sceneFor(page.translationKey);
   return (
-    <PhotoField src={src} blur veil="soft" className="min-h-[72vh]">
-      <div className="mx-auto flex min-h-[72vh] max-w-6xl items-end px-4 pt-28 pb-12 sm:px-6">
-        <h1 className="max-w-3xl font-heading text-5xl leading-[1.05] text-[#f7f4ee] drop-shadow-[0_8px_28px_rgba(20,16,12,0.45)] sm:text-7xl">
+    <PhotoField src={src} blur veil="soft" className="min-h-48 sm:min-h-[40vh] lg:min-h-[64vh]">
+      <div className="mx-auto flex min-h-48 max-w-6xl items-end px-4 pt-24 pb-6 sm:min-h-[40vh] sm:px-6 lg:min-h-[64vh] lg:pb-12">
+        <h1 className="max-w-3xl font-heading text-4xl leading-[1.05] text-[#f7f4ee] drop-shadow-[0_8px_28px_rgba(20,16,12,0.45)] sm:text-6xl lg:text-7xl">
           {title || page.title}
         </h1>
       </div>
@@ -162,7 +162,7 @@ function Index({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) 
   return (
     <div>
       <PageBanner page={page} />
-      <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-14">
       <div className="max-w-3xl">
         <Blocks blocks={visible(page.blocks)} locale={page.locale} />
       </div>
@@ -199,12 +199,12 @@ function Therapist({ page, site }: { page: Page; site: Site }) {
   return (
     <div>
       <PageBanner page={page} title={profile.name || page.title} />
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-[16rem_1fr]">
+      <div className="mx-auto grid max-w-6xl gap-6 px-4 py-8 sm:gap-10 sm:px-6 sm:py-14 lg:grid-cols-[16rem_1fr]">
       <div>
         {profile.portrait ? (
           <img src={profile.portrait} alt={profile.portraitAlt || profile.name} className="aspect-[4/5] w-full rounded-[2rem] object-cover" />
         ) : (
-          <PhotoField src={scenes.prozor} alt={sceneAlt(page.locale, scenes.prozor)} className="aspect-[4/5] rounded-[2rem]" />
+          <PhotoField src={scenes.prozor} alt={sceneAlt(page.locale, scenes.prozor)} className="h-44 rounded-[1.5rem] sm:aspect-[4/5] sm:h-auto sm:rounded-[2rem]" />
         )}
       </div>
       <div>
@@ -229,10 +229,10 @@ function Therapist({ page, site }: { page: Page; site: Site }) {
 function Contact({ page, site }: { page: Page; site: Site }) {
   const text = copy(page.locale);
   return (
-    <PhotoField src={scenes.dvoriste} blur veil="soft" className="min-h-svh">
-    <div className="mx-auto grid min-h-svh max-w-6xl items-end gap-8 px-4 pt-28 pb-12 sm:px-6 lg:grid-cols-[0.9fr_1.1fr]">
+    <PhotoField src={scenes.dvoriste} blur veil="soft">
+    <div className="mx-auto grid max-w-6xl gap-6 px-4 pt-24 pb-8 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:gap-8 lg:pt-32 lg:pb-16">
       <div className="text-[#f7f4ee]">
-        <h1 className="font-heading text-5xl drop-shadow-[0_8px_24px_rgba(20,16,12,0.45)] sm:text-6xl">{page.title}</h1>
+        <h1 className="font-heading text-4xl drop-shadow-[0_8px_24px_rgba(20,16,12,0.45)] sm:text-6xl">{page.title}</h1>
         <div className="glass mt-6 rounded-3xl p-5 text-[#241f1c]">
           <Blocks blocks={visible(page.blocks)} locale={page.locale} />
         </div>
@@ -272,7 +272,7 @@ function Article({ page }: { page: Page }) {
   return (
     <div>
       <PageBanner page={page} />
-      <div className="mx-auto max-w-3xl px-4 py-14 sm:px-6">
+      <div className="mx-auto max-w-3xl px-4 py-8 sm:px-6 sm:py-14">
         <Blocks blocks={visible(page.blocks)} locale={page.locale} />
       </div>
     </div>

@@ -21,7 +21,7 @@ export function Footer({
   const terms = pages.find((page) => page.locale === locale && page.translationKey === "terms" && page.status === "published");
 
   return (
-    <footer className="mx-auto mt-16 w-full max-w-6xl px-4 pb-10 sm:px-6">
+    <footer className="mx-auto mt-8 w-full max-w-6xl px-4 pb-8 sm:mt-16 sm:px-6 sm:pb-10">
       <div className="glass rounded-[2rem] p-6 sm:p-8">
         <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
           <div>

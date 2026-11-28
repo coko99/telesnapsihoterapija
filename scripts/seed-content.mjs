@@ -46,7 +46,7 @@ const sr = {
     blocks: [
       text(
         "b-sr-home-lede",
-        "Telesna psihoterapija je razgovor u kome se, pored reči, ostavlja prostor i za dah, držanje, tempo i osećaj. Praksa je u Beogradu, na Vračaru.",
+        "Razgovor u kome, pored reči, ima mesta za dah, držanje i tempo. Praksa je u Beogradu, na Vračaru.",
         { slot: "hero-text" },
       ),
       {
@@ -66,17 +66,17 @@ const sr = {
       h2("b-sr-home-q1", "Šta je telesna psihoterapija?"),
       text(
         "b-sr-home-a1",
-        "Telesna psihoterapija polazi od toga da iskustvo nije samo u mislima. Ono što je teško reći ponekad se prvo javi kao napetost, umor, plitak dah ili osećaj bez spremne rečenice. U razgovoru se te pojave ne tumače umesto osobe. Prilazi im se pažljivo, tempom koji joj odgovara.",
+        "Iskustvo nije samo u mislima. Ono što je teško reći ponekad se prvo javi kao napetost, umor ili plitak dah. To se ne tumači umesto vas. Razgovor ide tempom koji vama odgovara.",
       ),
       h2("b-sr-home-q2", "Kada ljudi razmatraju ovaj oblik terapije?"),
       text(
         "b-sr-home-a2",
-        "Ljudi se javljaju iz različitih razloga: kada je telo dugo pod napetošću, kada reči ne stižu do onoga što osećaju, ili kada žele prostor u kome se ne mora odmah sve objasniti. Da li je ovaj oblik rada odgovarajuć, ne odlučuje se sa sajta. To je pitanje za prvi razgovor.",
+        "Ljudi se javljaju kada je telo dugo pod napetošću, kada reči ne stignu do osećaja, ili kada žele mesto gde ne mora odmah sve da se objasni. Da li je ovaj rad odgovarajući, vidi se u prvom razgovoru.",
       ),
       h2("b-sr-home-q3", "Kako izgleda prvi razgovor?"),
       text(
         "b-sr-home-a3",
-        "Prvi korak je upit. U formi ostavljate ime, način kontakta i da li vas zanimaju konsultacije ili termin. Kratka poruka služi dogovoru. Zdravstvene i druge osetljive podatke nemojte unositi u formu. Terapeut se javlja radi dogovora. Slanje forme ne zakazuje termin samo od sebe.",
+        "Pošaljite ime, kontakt i da li vas zanimaju konsultacije ili termin. Kratka poruka služi dogovoru. Zdravstvene podatke nemojte unositi ovde. Termin se dogovara naknadno. Slanje forme ga ne zakazuje.",
       ),
     ],
   }),
@@ -413,7 +413,7 @@ const en = {
     blocks: [
       text(
         "b-en-home-lede",
-        "Body psychotherapy is a conversation that leaves room, alongside words, for breath, posture, pace and feeling. The practice is in Belgrade, in Vračar.",
+        "A conversation with room, alongside words, for breath, posture and pace. The practice is in Belgrade, in Vračar.",
         { slot: "hero-text" },
       ),
       {
@@ -433,17 +433,17 @@ const en = {
       h2("b-en-home-q1", "What is body psychotherapy?"),
       text(
         "b-en-home-a1",
-        "Body psychotherapy starts from the idea that experience is not only in thoughts. What is hard to say may show up first as tension, tiredness, a shallow breath, or a feeling without a ready sentence. Those signs are not interpreted for the person. They are approached carefully, at a pace that suits them.",
+        "Experience is not only in thoughts. What is hard to say may show up first as tension, tiredness or a shallow breath. That is not interpreted for you. The conversation moves at a pace that suits you.",
       ),
       h2("b-en-home-q2", "When do people consider this kind of therapy?"),
       text(
         "b-en-home-a2",
-        "People get in touch for different reasons: when the body has been under strain for a long time, when words do not reach what they feel, or when they want a place where not everything has to be explained at once. Whether this way of working is a fit is not decided by the website. It is a question for the first conversation.",
+        "People get in touch when the body has been under strain, when words do not reach the feeling, or when they want a place where not everything has to be explained at once. Whether this work fits is something the first conversation shows.",
       ),
       h2("b-en-home-q3", "What does the first conversation look like?"),
       text(
         "b-en-home-a3",
-        "The first step is an inquiry. The form asks for your name, a way to reply, and whether you are asking about a consultation or an appointment. A short note is for arranging that reply. Please do not put health details or other sensitive information in the form. The therapist replies to arrange the next step. Sending the form does not book a time by itself.",
+        "Send your name, a way to reply, and whether you are asking about a consultation or an appointment. A short note is for arranging that reply. Please do not put health details here. The time is arranged afterwards. Sending the form does not book it.",
       ),
     ],
   }),
