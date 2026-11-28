@@ -1,6 +1,7 @@
 import { Blocks } from "@/components/site/blocks";
 import { ContactForm } from "@/components/site/contact-form";
 import { MapPanel } from "@/components/site/map-panel";
+import { PlaceLabel } from "@/components/site/place-label";
 import { PhotoField, sceneAlt, sceneFor, scenes } from "@/components/site/scenes";
 import { findNavItem } from "@/lib/content/nav";
 import { publicPath, safeHref } from "@/lib/content/paths";
@@ -66,7 +67,7 @@ function HeroCopy({
         ) : null}
         <p className={`text-xs tracking-[0.22em] uppercase ${onPhoto ? "text-[#f6f1e8]" : "text-[#5c564f]"}`}>{location}</p>
       </div>
-      <h1 className={`mt-4 font-heading text-4xl leading-[1.02] sm:text-7xl ${onPhoto ? "text-[#f7f4ee] drop-shadow-[0_8px_28px_rgba(20,16,12,0.45)]" : "text-[#241f1c]"}`}>
+      <h1 className={`mt-4 font-heading text-4xl leading-[1.08] sm:text-5xl lg:text-6xl ${onPhoto ? "text-[#f7f4ee] drop-shadow-[0_8px_28px_rgba(20,16,12,0.45)]" : "text-[#241f1c]"}`}>
         {title}
       </h1>
       {heroText && heroText.type === "text" ? (
@@ -98,25 +99,22 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
 
   return (
     <div>
-      <PhotoField
-        src={scenes.uvod}
-        mobileSrc={scenes.uvodUsko}
-        alt={sceneAlt(page.locale, scenes.uvod)}
-        position="object-center lg:object-[74%_58%]"
-        veil="read"
-        className="h-52 sm:h-72 lg:h-auto lg:min-h-svh"
-      >
-        <p className="glass absolute right-3 bottom-3 rounded-full px-4 py-2 text-sm text-[#241f1c] lg:hidden">{site.settings.locationLabel}</p>
-        <div className="hidden lg:flex lg:min-h-svh lg:flex-col">
-          <div className="mx-auto flex w-full max-w-6xl flex-1 items-center px-6 pt-28">
-            <HeroCopy heroImage={heroImage} heroText={heroText} heroButton={heroButton} href={href} location={site.settings.locationLabel} title={page.title} onPhoto />
-          </div>
-          <p className="glass mb-8 mr-8 self-end rounded-full px-4 py-2 text-sm text-[#241f1c]">{site.settings.locationLabel}</p>
+      <section className="bg-[#f6f1e8] lg:grid lg:min-h-svh lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
+        <div className="relative h-56 sm:h-80 lg:col-start-2 lg:row-start-1 lg:h-auto lg:min-h-svh">
+          <picture>
+            <source media="(max-width: 1023px)" srcSet={scenes.uvodUsko} />
+            <img
+              src={scenes.uvod}
+              alt={sceneAlt(page.locale, scenes.uvod)}
+              className="absolute inset-0 h-full w-full object-cover object-[center_42%] lg:object-right"
+            />
+          </picture>
+          <PlaceLabel>{site.settings.locationLabel}</PlaceLabel>
         </div>
-      </PhotoField>
-      <div className="mx-auto max-w-6xl px-4 pt-6 lg:hidden">
-        <HeroCopy heroImage={heroImage} heroText={heroText} heroButton={heroButton} href={href} location={site.settings.locationLabel} title={page.title} />
-      </div>
+        <div className="flex items-center px-4 py-8 sm:px-6 lg:col-start-1 lg:row-start-1 lg:px-12 lg:pt-28 lg:pb-16">
+          <HeroCopy heroImage={heroImage} heroText={heroText} heroButton={heroButton} href={href} location={site.settings.locationLabel} title={page.title} />
+        </div>
+      </section>
       <div className="mx-auto max-w-6xl space-y-3 px-4 py-8 sm:px-6 sm:py-14">
         {sections.map((section) => (
           <section key={section.title ?? section.blocks[0]?.id} className="glass rounded-[1.5rem] p-5 sm:rounded-[2rem] sm:p-8">
