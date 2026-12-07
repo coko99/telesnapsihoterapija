@@ -1,9 +1,9 @@
 {
   "status": "published",
   "seoTitle": "Oblast i način rada",
-  "seoDescription": "Potvrđene praktične informacije: Beograd, Vračar, orijentir Đeram pijaca i dogovor termina posle upita.",
+  "seoDescription": "Beograd, Zvezdara. Orijentir je Đeram pijaca. Individualna i grupna psihoterapija, online ili uživo.",
   "ogImage": "/media/tiana-znak.jpg",
-  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "updatedAt": "2026-12-07T16:45:00.000Z",
   "blocks": [
     {
       "id": "b-sr-work-where",
@@ -15,7 +15,20 @@
     {
       "id": "b-sr-work-where-t",
       "type": "text",
-      "markdown": "Razgovori se dogovaraju u Beogradu, na Vračaru. Orijentir u kraju je Đeram pijaca. Tačna adresa ordinacije nije objavljena na sajtu.",
+      "markdown": "Razgovori se dogovaraju u Beogradu, na Zvezdari. Orijentir je Đeram pijaca. Tačna adresa ordinacije nije objavljena na sajtu.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-work-format",
+      "type": "heading",
+      "level": 2,
+      "text": "Format susreta",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-work-format-t",
+      "type": "text",
+      "markdown": "Rad je individualan i grupni, online ili uživo. Termin se dogovara nakon upita i nije automatski.",
       "slot": "body"
     },
     {
@@ -28,7 +41,20 @@
     {
       "id": "b-sr-work-how-t",
       "type": "text",
-      "markdown": "Upit šaljete preko kontakt forme. Birate konsultacije ili termin i ostavljate način na koji možemo da vam se javimo. Termin se dogovara naknadno i nije automatski.",
+      "markdown": "Upit šaljete preko kontakt forme. Birate konsultacije ili termin i ostavljate način na koji možemo da vam se javimo.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-work-first",
+      "type": "heading",
+      "level": 2,
+      "text": "Prvi razgovor",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-work-first-t",
+      "type": "text",
+      "markdown": "Terapijski proces počinje razgovorom, upoznavanjem i razumevanjem razloga zbog kojih dolazite. Trajanje i ostali okvir susreta dogovaraju se tada, a ne preko forme.",
       "slot": "body"
     },
     {
@@ -43,51 +69,6 @@
       "type": "text",
       "markdown": "Poruka služi dogovoru. Zdravstvene i druge osetljive podatke ostavite za razgovor, ne za formu.",
       "slot": "body"
-    },
-    {
-      "id": "b-sr-work-areas",
-      "type": "heading",
-      "level": 2,
-      "text": "Oblasti rada",
-      "slot": "body",
-      "hidden": true
-    },
-    {
-      "id": "b-sr-work-areas-t",
-      "type": "text",
-      "markdown": "Unesite samo potvrđene oblasti.",
-      "slot": "body",
-      "hidden": true
-    },
-    {
-      "id": "b-sr-work-format",
-      "type": "heading",
-      "level": 2,
-      "text": "Format susreta",
-      "slot": "body",
-      "hidden": true
-    },
-    {
-      "id": "b-sr-work-format-t",
-      "type": "text",
-      "markdown": "Unesite da li je rad uživo, trajanje i druga praktična pravila kada budu potvrđena.",
-      "slot": "body",
-      "hidden": true
-    },
-    {
-      "id": "b-sr-work-first",
-      "type": "heading",
-      "level": 2,
-      "text": "Prvi razgovor",
-      "slot": "body",
-      "hidden": true
-    },
-    {
-      "id": "b-sr-work-first-t",
-      "type": "text",
-      "markdown": "Unesite potvrđen opis prvog razgovora: trajanje, da li se naplaćuje i šta se na njemu dogovara.",
-      "slot": "body",
-      "hidden": true
     }
   ],
   "id": "sr-work",

@@ -1,33 +1,34 @@
 {
   "status": "published",
-  "seoTitle": "Prednosti",
-  "seoDescription": "Šta okvir telesne psihoterapije može da ponudi kao način rada, bez obećanja o ishodu.",
+  "seoTitle": "Kako izgleda promena",
+  "seoDescription": "Promena u terapiji je individualna. Cilj nije uklanjanje svih neprijatnih osećanja. Psihoterapija ne zamenjuje medicinsku negu.",
   "ogImage": "/media/tiana-znak.jpg",
-  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "updatedAt": "2026-12-07T16:45:00.000Z",
   "blocks": [
+    {
+      "id": "b-sr-benefits-photo",
+      "type": "image",
+      "src": "/media/izdanak.jpg",
+      "alt": "Izdanak koji probija pukotinu u betonu, kao slika postepenog rasta.",
+      "slot": "body"
+    },
     {
       "id": "b-sr-benefits-1",
       "type": "text",
-      "markdown": "Nije korektno obećati ishod. Ono što ovaj okvir može da ponudi jeste način rada: sporiji tempo, pažnja na telo i dogovor o tome šta je prijatno, a šta nije.",
+      "markdown": "Cilj terapijskog procesa nije da uklonimo sva neprijatna osećanja, već da naučimo da ih bolje razumemo, podnesemo i izrazimo na način koji nam više odgovara. Kroz povezivanje lične istorije, misli, emocija i telesnih reakcija, postepeno možemo razvijati veću unutrašnju stabilnost, slobodu izbora i sposobnost da odgovorimo na životne izazove bez oslanjanja isključivo na stare, automatske obrasce.",
       "slot": "body"
     },
     {
       "id": "b-sr-benefits-2",
       "type": "text",
-      "markdown": "Neki ljudi traže baš to, da se ne mora sve odmah pretvoriti u objašnjenje. Da li će im takav rad odgovarati, vidi se u odnosu, ne u listi prednosti.",
-      "slot": "body"
-    },
-    {
-      "id": "b-sr-benefits-3",
-      "type": "text",
-      "markdown": "Tvrdnje o učinku nisu na ovoj stranici. Ako budu objavljene, stoje uz izvore na stranici o efikasnosti, i to tek posle potvrde terapeuta.",
+      "markdown": "Svaki terapijski proces je individualan. Pravac rada, tempo i izbor tehnika prilagođavaju se potrebama, mogućnostima i granicama osobe. Kada su prisutne telesne tegobe, psihoterapijski rad ne zamenjuje medicinsku procenu i lečenje, već može biti njihova dopuna kada je to primereno.",
       "slot": "body"
     }
   ],
   "id": "sr-benefits",
   "locale": "sr",
   "slug": "o-terapiji/prednosti",
-  "title": "Prednosti",
+  "title": "Kako izgleda promena",
   "template": "article",
   "translationKey": "benefits"
 }

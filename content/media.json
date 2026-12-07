@@ -2,7 +2,25 @@
   {
     "id": "tiana-znak",
     "filename": "tiana-znak.jpg",
-    "alt": "Okrugli znak sa linijskim crtežom figure, srcem, grančicama i natpisom Tiana.",
+    "alt": "Okrugli znak sa linijskim crtežom figure, srcem i grančicama.",
     "uploadedAt": "2026-11-23T12:00:00.000Z"
+  },
+  {
+    "id": "tiana-mladenovic",
+    "filename": "tiana-mladenovic.jpg",
+    "alt": "Portret Tiane Mladenović.",
+    "uploadedAt": "2026-12-07T16:45:00.000Z"
+  },
+  {
+    "id": "prostor-razgovor",
+    "filename": "prostor-razgovor.jpg",
+    "alt": "Dnevna soba u večernjem svetlu, sa narandžastom foteljom i sivom garniturom.",
+    "uploadedAt": "2026-12-07T16:45:00.000Z"
+  },
+  {
+    "id": "izdanak",
+    "filename": "izdanak.jpg",
+    "alt": "Izdanak koji probija pukotinu u betonu.",
+    "uploadedAt": "2026-12-07T16:45:00.000Z"
   }
 ]

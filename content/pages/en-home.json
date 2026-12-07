@@ -1,21 +1,21 @@
 {
   "status": "published",
   "seoTitle": "Body psychotherapy in Belgrade",
-  "seoDescription": "A body psychotherapy practice in Vračar, Belgrade. A conversation with room for what the body carries. Ask about a consultation or an appointment.",
-  "ogImage": "/media/tiana-znak.jpg",
-  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "seoDescription": "A body psychotherapy practice in Belgrade, in Zvezdara. A safe space for conversation. Ask about a consultation or an appointment.",
+  "ogImage": "/media/prostor-razgovor.jpg",
+  "updatedAt": "2026-12-07T16:45:00.000Z",
   "blocks": [
     {
       "id": "b-en-home-lede",
       "type": "text",
-      "markdown": "A conversation with room, alongside words, for breath, posture and pace. The practice is in Belgrade, in Vračar.",
+      "markdown": "Change begins in a relationship in which we can be authentic.",
       "slot": "hero-text"
     },
     {
       "id": "b-en-home-photo",
       "type": "image",
       "src": "/media/tiana-znak.jpg",
-      "alt": "A round mark with a line drawing of a figure, a heart, sprigs, and the word Tiana.",
+      "alt": "A round mark with a line drawing of a figure, a heart and sprigs.",
       "slot": "hero-image"
     },
     {
@@ -29,46 +29,59 @@
       "id": "b-en-home-q1",
       "type": "heading",
       "level": 2,
-      "text": "What is body psychotherapy?",
+      "text": "Seen and accepted",
       "slot": "body"
     },
     {
       "id": "b-en-home-a1",
       "type": "text",
-      "markdown": "Experience is not only in thoughts. What is hard to say may show up first as tension, tiredness or a shallow breath. That is not interpreted for you. The conversation moves at a pace that suits you.",
+      "markdown": "I believe it matters that, in the therapeutic relationship, we experience being seen and accepted — not only in the parts of ourselves we show easily, but also in those we have learned to hide, suppress or judge. In a safe space we can slowly get to know our vulnerable parts, our inner critics and the patterns that once protected us and may limit us today.",
       "slot": "body"
     },
     {
       "id": "b-en-home-q2",
       "type": "heading",
       "level": 2,
-      "text": "When do people consider this kind of therapy?",
+      "text": "A meeting, not a repair",
       "slot": "body"
     },
     {
       "id": "b-en-home-a2",
       "type": "text",
-      "markdown": "People get in touch when the body has been under strain, when words do not reach the feeling, or when they want a place where not everything has to be explained at once. Whether this work fits is something the first conversation shows.",
+      "markdown": "For me, psychotherapy is not about fixing a person. It is a meeting in which it gradually becomes possible to be more whole, more free and closer to oneself.",
       "slot": "body"
     },
     {
       "id": "b-en-home-q3",
       "type": "heading",
       "level": 2,
-      "text": "What does the first conversation look like?",
+      "text": "The relationship that carries change",
       "slot": "body"
     },
     {
       "id": "b-en-home-a3",
       "type": "text",
-      "markdown": "Send your name, a way to reply, and whether you are asking about a consultation or an appointment. A short note is for arranging that reply. Please do not put health details here. The time is arranged afterwards. Sending the form does not book it.",
+      "markdown": "Research shows that a good and safe relationship between therapist and client is one of the important factors in the success of psychotherapy. When a person feels accepted and safe, it is easier to explore oneself, face difficulties and make changes. Professional knowledge and therapeutic techniques do matter, and they take on their full meaning within such a relationship.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-home-q4",
+      "type": "heading",
+      "level": 2,
+      "text": "Come as you are",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-home-a4",
+      "type": "text",
+      "markdown": "I want to offer you that kind of space: professional, warm and human. A space in which you do not have to be perfect, have every answer, or know in advance where the process will lead. It is enough to come with what you are at the moment — and together, step by step, we will explore what you need in order to live with more understanding, authenticity and trust in yourself.",
       "slot": "body"
     }
   ],
   "id": "en-home",
   "locale": "en",
   "slug": "",
-  "title": "Space to understand yourself better",
+  "title": "“Psychotherapy has no magic solutions, but in a safe human relationship and in connection, the magic of personal change is born.”",
   "template": "home",
   "translationKey": "home"
 }

@@ -67,7 +67,7 @@ function HeroCopy({
         ) : null}
         <p className={`text-xs tracking-[0.22em] uppercase ${onPhoto ? "text-[#f6f1e8]" : "text-[#5c564f]"}`}>{location}</p>
       </div>
-      <h1 className={`mt-4 font-heading text-4xl leading-[1.08] sm:text-5xl lg:text-6xl ${onPhoto ? "text-[#f7f4ee] drop-shadow-[0_8px_28px_rgba(20,16,12,0.45)]" : "text-[#241f1c]"}`}>
+      <h1 className={`mt-4 font-heading ${title.length > 80 ? "text-2xl leading-snug sm:text-3xl lg:text-4xl" : "text-4xl leading-[1.08] sm:text-5xl lg:text-6xl"} ${onPhoto ? "text-[#f7f4ee] drop-shadow-[0_8px_28px_rgba(20,16,12,0.45)]" : "text-[#241f1c]"}`}>
         {title}
       </h1>
       {heroText && heroText.type === "text" ? (
@@ -100,19 +100,16 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
   return (
     <div>
       <section className="bg-[#f6f1e8] lg:grid lg:min-h-svh lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
-        <div className="relative h-56 sm:h-80 lg:col-start-2 lg:row-start-1 lg:h-auto lg:min-h-svh">
-          <picture>
-            <source media="(max-width: 1023px)" srcSet={scenes.uvodUsko} />
-            <img
-              src={scenes.uvod}
-              alt={sceneAlt(page.locale, scenes.uvod)}
-              className="absolute inset-0 h-full w-full object-cover object-[center_42%] lg:object-right"
-            />
-          </picture>
-          <PlaceLabel>{site.settings.locationLabel}</PlaceLabel>
-        </div>
-        <div className="flex items-center px-4 py-8 sm:px-6 lg:col-start-1 lg:row-start-1 lg:px-12 lg:pt-28 lg:pb-16">
+        <div className="flex items-center px-4 pt-24 pb-6 sm:px-6 lg:col-start-1 lg:row-start-1 lg:px-12 lg:pt-28 lg:pb-16">
           <HeroCopy heroImage={heroImage} heroText={heroText} heroButton={heroButton} href={href} location={site.settings.locationLabel} title={page.title} />
+        </div>
+        <div className="relative h-56 sm:h-72 lg:col-start-2 lg:row-start-1 lg:h-auto lg:min-h-svh">
+          <img
+            src="/media/prostor-razgovor.jpg"
+            alt={page.locale === "sr" ? "Dnevna soba u večernjem svetlu, sa narandžastom foteljom i sivom garniturom." : "An evening living room with an orange armchair and a grey sofa."}
+            className="absolute inset-0 h-full w-full object-cover object-center"
+          />
+          <PlaceLabel>{site.settings.locationLabel}</PlaceLabel>
         </div>
       </section>
       <div className="mx-auto max-w-6xl space-y-3 px-4 py-8 sm:px-6 sm:py-14">
@@ -156,11 +153,17 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
         <div className="mx-auto flex max-w-6xl items-end px-4 py-8 sm:px-6 lg:min-h-[70vh] lg:py-16">
           <div className="glass grid max-w-3xl gap-6 rounded-[2rem] p-6 text-[#241f1c] sm:grid-cols-[auto_1fr] sm:p-8">
             {profile.portrait ? (
-              <img src={profile.portrait} alt={profile.portraitAlt || profile.name || text.therapistTitle} className="size-28 rounded-full object-cover" />
+              <img src={profile.portrait} alt={page.locale === "en" ? "Portrait of Tiana Mladenović." : profile.portraitAlt || profile.name || text.therapistTitle} className="size-28 rounded-full object-cover object-[center_18%]" />
             ) : null}
             <div>
               <h2 className="font-heading text-3xl sm:text-4xl">{profile.name || text.therapistTitle}</h2>
-              <p className="mt-3 max-w-2xl leading-8">{profile.bio || text.therapistEmpty}</p>
+              <p className="mt-3 max-w-2xl leading-8">
+                {profile.name
+                  ? page.locale === "en"
+                    ? "I am Tiana Mladenović, a body psychotherapist under supervision."
+                    : "Ja sam Tiana Mladenović, telesna psihoterapeutkinja pod supervizijom."
+                  : profile.bio || text.therapistEmpty}
+              </p>
               {therapistPage ? (
                 <a className="mt-4 inline-block text-[#2f4a38] underline underline-offset-4" href={publicPath(therapistPage)}>
                   {text.therapistMore}
@@ -191,7 +194,7 @@ function PageBanner({ page, title }: { page: Page; title?: string }) {
   return (
     <PhotoField src={frame.src} alt={sceneAlt(page.locale, frame.src)} position={frame.position} veil="read" className="min-h-72 sm:min-h-[40vh] lg:min-h-[64vh]">
       <div className="mx-auto flex min-h-72 max-w-6xl items-end px-4 pt-24 pb-6 sm:min-h-[40vh] sm:px-6 lg:min-h-[64vh] lg:pb-12">
-        <h1 className="max-w-3xl font-heading text-4xl leading-[1.05] text-[#f7f4ee] drop-shadow-[0_8px_28px_rgba(20,16,12,0.45)] sm:text-6xl lg:text-7xl">
+        <h1 className={`max-w-3xl font-heading leading-[1.05] text-[#f7f4ee] drop-shadow-[0_8px_28px_rgba(20,16,12,0.45)] ${(title || page.title).length > 42 ? "text-3xl sm:text-5xl lg:text-6xl" : "text-4xl sm:text-6xl lg:text-7xl"}`}>
           {title || page.title}
         </h1>
       </div>
@@ -232,25 +235,28 @@ function Index({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) 
 function Therapist({ page, site }: { page: Page; site: Site }) {
   const text = copy(page.locale);
   const profile = site.settings.therapist;
-  const fields = [
-    [text.education, profile.education],
-    [text.qualifications, profile.qualifications],
-    [text.experience, profile.experience],
-    [text.memberships, profile.memberships],
-  ].filter(([, value]) => value.trim());
+  const serbian = page.locale === "sr";
+  const fields = serbian
+    ? [
+        [text.education, profile.education],
+        [text.qualifications, profile.qualifications],
+        [text.experience, profile.experience],
+        [text.memberships, profile.memberships],
+      ].filter(([, value]) => value.trim())
+    : [];
   return (
     <div>
       <PageBanner page={page} title={profile.name || page.title} />
       <div className="mx-auto grid max-w-6xl gap-6 px-4 py-8 sm:gap-10 sm:px-6 sm:py-14 lg:grid-cols-[16rem_1fr]">
       <div>
         {profile.portrait ? (
-          <img src={profile.portrait} alt={profile.portraitAlt || profile.name} className="aspect-[4/5] w-full rounded-[2rem] object-cover" />
+          <img src={profile.portrait} alt={serbian ? profile.portraitAlt || profile.name : "Portrait of Tiana Mladenović."} className="aspect-[4/5] w-full rounded-[2rem] object-cover object-[center_22%]" />
         ) : (
           <PhotoField src={scenes.terapeut} alt={sceneAlt(page.locale, scenes.terapeut)} position="object-[center_35%]" className="h-44 rounded-[1.5rem] sm:aspect-[4/5] sm:h-auto sm:rounded-[2rem]" />
         )}
       </div>
       <div>
-        {profile.bio ? <p className="max-w-2xl text-lg leading-8">{profile.bio}</p> : null}
+        {serbian && profile.bio ? <p className="max-w-2xl text-lg leading-8">{profile.bio}</p> : null}
         <div className="mt-8 space-y-6">
           {fields.map(([label, value]) => (
             <section key={label}>

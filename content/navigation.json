@@ -22,28 +22,28 @@
         },
         {
           "id": "nav-sr-use",
-          "label": "Primena telesne psihoterapije",
+          "label": "Oblast primene",
           "pageId": "sr-use",
           "href": null,
           "children": []
         },
         {
           "id": "nav-sr-benefits",
-          "label": "Prednosti",
+          "label": "Kako izgleda promena",
           "pageId": "sr-benefits",
           "href": null,
           "children": []
         },
         {
           "id": "nav-sr-approach",
-          "label": "Pristup",
+          "label": "Dubinski rad",
           "pageId": "sr-approach",
           "href": null,
           "children": []
         },
         {
           "id": "nav-sr-method",
-          "label": "Metod rada",
+          "label": "Način rada",
           "pageId": "sr-method",
           "href": null,
           "children": []
@@ -109,28 +109,28 @@
         },
         {
           "id": "nav-en-use",
-          "label": "Applications",
+          "label": "Where it can help",
           "pageId": "en-use",
           "href": null,
           "children": []
         },
         {
           "id": "nav-en-benefits",
-          "label": "Benefits",
+          "label": "How change takes shape",
           "pageId": "en-benefits",
           "href": null,
           "children": []
         },
         {
           "id": "nav-en-approach",
-          "label": "Approach",
+          "label": "In-depth work",
           "pageId": "en-approach",
           "href": null,
           "children": []
         },
         {
           "id": "nav-en-method",
-          "label": "Method",
+          "label": "How the work unfolds",
           "pageId": "en-method",
           "href": null,
           "children": []

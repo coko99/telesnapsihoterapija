@@ -1,6 +1,6 @@
 # Telesna psihoterapija
 
-Sajt prakse telesne psihoterapije u Beogradu, na Vračaru, i zaštićeni editor u kome se stranice, meni, prevodi i podešavanja čuvaju u fajlovima. Nema baze ni Supabase-a. Objava iz editora, kada su GitHub i Vercel povezani, pravi commit u privatni repozitorijum i time pokreće novi build.
+Sajt prakse telesne psihoterapije u Beogradu, na Zvezdari, i zaštićeni editor u kome se stranice, meni, prevodi i podešavanja čuvaju u fajlovima. Nema baze ni Supabase-a. Objava iz editora, kada su GitHub i Vercel povezani, pravi commit u privatni repozitorijum i time pokreće novi build.
 
 Javni sajt je na srpskom, latinica. Engleska verzija je na `/en`.
 
@@ -57,7 +57,7 @@ Prazna polja o terapeutu se ne prikazuju. Skriveni blokovi se ne prikazuju. Prav
 
 ## Šta još treba da stigne pre javnog lansiranja
 
-- Originalni logo, po mogućstvu sa providnom pozadinom i varijantom bez natpisa „Tiana“.
+- Providna verzija znaka, ako je imate. Na sadašnjem znaku natpis je uklonjen.
 - Ime terapeuta, portret, biografija, edukacija, kvalifikacije, iskustvo i članstva.
 - Fotografije prostora ili rada, sa alt tekstom.
 - Telefon, i Facebook link ako treba da se prikaže.

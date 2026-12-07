@@ -1,33 +1,58 @@
 {
   "status": "published",
   "seoTitle": "Šta je telesna psihoterapija",
-  "seoDescription": "Telesna psihoterapija je razgovor u kome je telo deo iskustva, uz pristanak i bez unapred zadatog postupka.",
+  "seoDescription": "Telesna psihoterapija povezuje misli, osećanja i telo i pomaže da se prepoznaju obrasci koji više ne služe.",
   "ogImage": "/media/tiana-znak.jpg",
-  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "updatedAt": "2026-12-07T16:45:00.000Z",
   "blocks": [
     {
       "id": "b-sr-what-1",
       "type": "text",
-      "markdown": "Telesna psihoterapija je skup psihoterapijskih pristupa u kojima je telo deo razgovora, a ne prepreka razgovoru. Osoba i terapeut govore, i uz to mogu da obrate pažnju na ono što se u telu dešava dok se o nečemu priča.",
+      "markdown": "Ponekad razumemo zašto se ponašamo na određeni način, a ipak nam je teško da nešto promenimo. Isti strahovi se vraćaju, u odnosima ponavljamo slične obrasce, teško postavljamo granice ili osećamo napetost koju ne umemo da objasnimo. Možemo mnogo toga da razumemo na racionalnom nivou, a da se i dalje osećamo kao da smo zaglavljeni u starim reakcijama.",
       "slot": "body"
     },
     {
       "id": "b-sr-what-2",
       "type": "text",
-      "markdown": "To nije masaža, niti vežba u kojoj neko drugi vodi telo. Dodir, pokret ili rad sa dahom, kada se uopšte koriste, pripadaju dogovorenom okviru. Ništa se ne radi bez pristanka.",
+      "markdown": "Telesna psihoterapija pomaže nam da povežemo ono što mislimo, osećamo i doživljavamo u telu, kako bismo bolje razumeli sebe i postepeno menjali obrasce koji nam više ne služe.",
       "slot": "body"
     },
     {
       "id": "b-sr-what-3",
       "type": "text",
-      "markdown": "Ova stranica objašnjava pravac. Ne postavlja dijagnozu i ne opisuje lični metod ove prakse. Taj opis biće dodat kada terapeut potvrdi obrazovanje i način rada.",
+      "markdown": "Za razliku od pristupa koji se pretežno oslanjaju na razgovor, telesna psihoterapija uključuje i pažljivo praćenje telesnih senzacija, disanja, držanja, pokreta i mišićne napetosti. Telo posmatramo kao važan deo našeg emocionalnog iskustva, a ne kao nešto odvojeno od psihe.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-what-h",
+      "type": "heading",
+      "level": 3,
+      "text": "Kako nastaju obrasci koji nas ograničavaju?",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-what-4",
+      "type": "text",
+      "markdown": "Način na koji danas reagujemo često ima korene u našim ranijim iskustvima, posebno u odnosima i okolnostima u kojima smo odrastali. Da bismo bili prihvaćeni, sačuvali bliskost ili se zaštitili od neprijatnih iskustava, možda smo naučili da potiskujemo određena osećanja, preterano kontrolišemo svoje reakcije, ugađamo drugima ili se povlačimo kada nam je potrebna bliskost.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-what-5",
+      "type": "text",
+      "markdown": "Ono što je nekada predstavljalo način prilagođavanja vremenom može postati automatski obrazac koji se ponavlja i onda kada više nije potreban. Ti obrasci ne utiču samo na naše misli i odnose, već se mogu odražavati i u načinu na koji dišemo, držimo telo, doživljavamo napetost ili reagujemo na stres.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-what-6",
+      "type": "text",
+      "markdown": "Telesna psihoterapija pomaže da ove obrasce prepoznamo, razumemo njihovo poreklo i istražimo nove načine reagovanja. Cilj nije da uklonimo svaku odbranu ili kontrolu, već da razvijemo veću slobodu izbora – da možemo da se zaštitimo kada je to potrebno, ali i da budemo spontani, otvoreni i povezani sa sobom kada se osećamo sigurno.",
       "slot": "body"
     }
   ],
   "id": "sr-what",
   "locale": "sr",
   "slug": "o-terapiji/sta-je-telesna-psihoterapija",
-  "title": "Šta je telesna psihoterapija",
+  "title": "Telesna psihoterapija – put ka dubljem razumevanju sebe",
   "template": "article",
   "translationKey": "what"
 }

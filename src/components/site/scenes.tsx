@@ -79,8 +79,8 @@ const alts: Record<string, { sr: string; en: string }> = {
     en: "A desk with untitled books, a pencil and a blank sheet of paper.",
   },
   [scenes.terapeut]: {
-    sr: "Ilustrativan detalj enterijera, lan i grančica žalfije. Zamenjuje se portretom kada ga terapeut dostavi.",
-    en: "An illustrative interior detail, linen and a sprig of sage. It is replaced when the therapist provides a portrait.",
+    sr: "Ilustrativan detalj enterijera, lan i grančica žalfije. Nije portret terapeuta.",
+    en: "An illustrative interior detail, linen and a sprig of sage. It is not a portrait of the therapist.",
   },
   [scenes.prag]: {
     sr: "Tihi prolaz ka prozoru sa jednom praznom stolicom. Mesto susreta nije prikazano kao adresa.",

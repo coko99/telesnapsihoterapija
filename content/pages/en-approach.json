@@ -1,33 +1,66 @@
 {
   "status": "published",
-  "seoTitle": "Approach",
-  "seoDescription": "A working description of the approach: collaboration, the person's pace, and consent before any work with the body.",
+  "seoTitle": "In-depth work with psyche and body",
+  "seoDescription": "Body psychotherapy connects psychodynamic, cognitive and bodily levels of the work.",
   "ogImage": "/media/tiana-znak.jpg",
-  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "updatedAt": "2026-12-07T16:45:00.000Z",
   "blocks": [
     {
       "id": "b-en-approach-1",
       "type": "text",
-      "markdown": "The approach described here starts from collaboration. The person knows their pace. The therapist does not interpret a feeling for them and does not bring the body into the work without clear consent.",
+      "markdown": "Body psychotherapy connects several levels of psychotherapeutic work.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-approach-h1",
+      "type": "heading",
+      "level": 3,
+      "text": "The psychodynamic and psychoanalytic level",
       "slot": "body"
     },
     {
       "id": "b-en-approach-2",
       "type": "text",
-      "markdown": "Confidentiality also has a practical limit on the website: email is not the place for a health history. Sensitive subjects stay in the conversation, once it is clear how and where that conversation happens.",
+      "markdown": "A psychodynamic and psychoanalytic approach helps us explore unconscious patterns, inner conflicts, early experience and the ways these show up in our present relationships and in how we experience ourselves.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-approach-h2",
+      "type": "heading",
+      "level": 3,
+      "text": "The cognitive level",
       "slot": "body"
     },
     {
       "id": "b-en-approach-3",
       "type": "text",
-      "markdown": "This is a working description. The therapist can narrow or extend it from the admin, in their own words.",
+      "markdown": "Cognitive work makes it possible to recognise the beliefs, thoughts and interpretations that affect our emotions and behaviour, and to develop more realistic and more flexible ways of thinking.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-approach-h3",
+      "type": "heading",
+      "level": 3,
+      "text": "The bodily level",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-approach-4",
+      "type": "text",
+      "markdown": "Bodily work turns attention to what often stays outside words: changes in breathing, muscle tension, bodily sensation, an impulse to move, or a need to withdraw. Through a gradual and careful exploration of these experiences we can recognise our reactions, needs and boundaries more clearly.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-approach-5",
+      "type": "text",
+      "markdown": "When these levels are connected, we do not remain only with an understanding of the problem. We get a chance to join that new understanding, gradually, with emotional and bodily experience.",
       "slot": "body"
     }
   ],
   "id": "en-approach",
   "locale": "en",
   "slug": "about-therapy/approach",
-  "title": "Approach",
+  "title": "In-depth work with psyche and body",
   "template": "article",
   "translationKey": "approach"
 }

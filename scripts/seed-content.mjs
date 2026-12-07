@@ -42,18 +42,18 @@ const sr = {
     translationKey: "home",
     seoTitle: "Telesna psihoterapija u Beogradu",
     description:
-      "Praksa telesne psihoterapije na Vračaru. Razgovor u kome ima mesta i za ono što telo nosi. Upit za konsultacije ili termin.",
+      "Praksa telesne psihoterapije na Zvezdari. Razgovor u kome ima mesta i za ono što telo nosi. Upit za konsultacije ili termin.",
     blocks: [
       text(
         "b-sr-home-lede",
-        "Razgovor u kome, pored reči, ima mesta za dah, držanje i tempo. Praksa je u Beogradu, na Vračaru.",
+        "Razgovor u kome, pored reči, ima mesta za dah, držanje i tempo. Praksa je u Beogradu, na Zvezdari.",
         { slot: "hero-text" },
       ),
       {
         id: "b-sr-home-photo",
         type: "image",
         src: image,
-        alt: "Okrugli znak sa linijskim crtežom figure, srcem, grančicama i natpisom Tiana.",
+        alt: "Okrugli znak sa linijskim crtežom figure, srcem i grančicama.",
         slot: "hero-image",
       },
       {
@@ -280,12 +280,12 @@ const sr = {
     title: "Oblast i način rada",
     template: "article",
     translationKey: "work",
-    description: "Potvrđene praktične informacije: Beograd, Vračar, orijentir Đeram pijaca i dogovor termina posle upita.",
+    description: "Potvrđene praktične informacije: Beograd, Zvezdara, orijentir Đeram pijaca i dogovor termina posle upita.",
     blocks: [
       h2("b-sr-work-where", "Gde"),
       text(
         "b-sr-work-where-t",
-        "Razgovori se dogovaraju u Beogradu, na Vračaru. Orijentir u kraju je Đeram pijaca. Tačna adresa ordinacije nije objavljena na sajtu.",
+        "Razgovori se dogovaraju u Beogradu, na Zvezdari. Orijentir u kraju je Đeram pijaca. Tačna adresa ordinacije nije objavljena na sajtu.",
       ),
       h2("b-sr-work-how", "Kako se javiti"),
       text(
@@ -320,7 +320,7 @@ const sr = {
     title: "Kontakt",
     template: "contact",
     translationKey: "contact",
-    description: "Upit za konsultacije ili termin. Beograd, Vračar. Orijentir je Đeram pijaca.",
+    description: "Upit za konsultacije ili termin. Beograd, Zvezdara. Orijentir je Đeram pijaca.",
     blocks: [
       text(
         "b-sr-contact-1",
@@ -409,18 +409,18 @@ const en = {
     translationKey: "home",
     seoTitle: "Body psychotherapy in Belgrade",
     description:
-      "A body psychotherapy practice in Vračar, Belgrade. A conversation with room for what the body carries. Ask about a consultation or an appointment.",
+      "A body psychotherapy practice in Zvezdara, Belgrade. A conversation with room for what the body carries. Ask about a consultation or an appointment.",
     blocks: [
       text(
         "b-en-home-lede",
-        "A conversation with room, alongside words, for breath, posture and pace. The practice is in Belgrade, in Vračar.",
+        "A conversation with room, alongside words, for breath, posture and pace. The practice is in Belgrade, in Zvezdara.",
         { slot: "hero-text" },
       ),
       {
         id: "b-en-home-photo",
         type: "image",
         src: image,
-        alt: "A round mark with a line drawing of a figure, a heart, sprigs, and the word Tiana.",
+        alt: "A round mark with a line drawing of a figure, a heart and sprigs.",
         slot: "hero-image",
       },
       {
@@ -647,12 +647,12 @@ const en = {
     title: "Areas and way of working",
     template: "article",
     translationKey: "work",
-    description: "Confirmed practical information: Belgrade, Vračar, the Đeram market as a landmark, and appointments arranged after an inquiry.",
+    description: "Confirmed practical information: Belgrade, Zvezdara, the Đeram market as a landmark, and appointments arranged after an inquiry.",
     blocks: [
       h2("b-en-work-where", "Where"),
       text(
         "b-en-work-where-t",
-        "Conversations are arranged in Belgrade, in Vračar. The landmark in the neighbourhood is Đeram market. The exact address of the practice is not published on the site.",
+        "Conversations are arranged in Belgrade, in Zvezdara. The landmark in the neighbourhood is Đeram market. The exact address of the practice is not published on the site.",
       ),
       h2("b-en-work-how", "How to get in touch"),
       text(
@@ -687,7 +687,7 @@ const en = {
     title: "Contact",
     template: "contact",
     translationKey: "contact",
-    description: "An inquiry for a consultation or an appointment. Belgrade, Vračar. The landmark is Đeram market.",
+    description: "An inquiry for a consultation or an appointment. Belgrade, Zvezdara. The landmark is Đeram market.",
     blocks: [
       text(
         "b-en-contact-1",
@@ -807,9 +807,9 @@ const settings = {
   siteName: "Telesna psihoterapija",
   logo: "",
   logoAlt: "Telesna psihoterapija",
-  phone: "",
+  phone: "060 011 6900",
   email: "kontakt@telesna-psihoterapija.rs",
-  locationLabel: "Beograd, Vračar",
+  locationLabel: "Beograd, Zvezdara",
   landmarkLabel: "Đeram pijaca · orijentir",
   landmarkLat: 44.80133,
   landmarkLng: 20.48723,
@@ -820,14 +820,14 @@ const settings = {
   partners: [],
   cardLogos: [],
   therapist: {
-    name: "",
-    portrait: "",
-    portraitAlt: "",
-    bio: "",
-    education: "",
-    qualifications: "",
-    experience: "",
-    memberships: "",
+    name: "Tiana Mladenović",
+    portrait: "/media/tiana-mladenovic.jpg",
+    portraitAlt: "Portret Tiane Mladenović.",
+    bio: "Ja sam Tiana Mladenović, telesna psihoterapeutkinja pod supervizijom.",
+    education: "Akademsko master obrazovanje. Postdiplomska edukacija iz telesne psihoterapije. Rad pod supervizijom.",
+    qualifications: "Geštalt psihoterapija, Somatic Experiencing, energetska psihologija, TRE, joga, breathwork i holistički pristup. Učiteljica kundalini joge.",
+    experience: "15 godina profesionalnog puta u oblasti ličnog rasta i razvoja.",
+    memberships: "Udruženje telesnih psihoterapeuta Srbije. World Council for Body Psychotherapy (WCBP).",
   },
   privacyNotice:
     "Radni nacrt, čeka potvrdu: podaci iz forme (ime, e-pošta, opcioni telefon, vrsta upita i opcioni tekst) šalju se e-poštom na kontakt@telesna-psihoterapija.rs radi dogovora razgovora. Ne čuvaju se u bazi sajta. Ne unosite zdravstvene podatke.",
@@ -843,7 +843,7 @@ const media = [
   {
     id: "tiana-znak",
     filename: "tiana-znak.jpg",
-    alt: "Okrugli znak sa linijskim crtežom figure, srcem, grančicama i natpisom Tiana.",
+    alt: "Okrugli znak sa linijskim crtežom figure, srcem i grančicama.",
     uploadedAt: now,
   },
 ];

@@ -1,33 +1,34 @@
 {
   "status": "published",
-  "seoTitle": "Benefits",
-  "seoDescription": "What the frame of body psychotherapy can offer as a way of working, without promising an outcome.",
+  "seoTitle": "How change takes shape",
+  "seoDescription": "Change in therapy is individual. The aim is not to remove every unpleasant feeling. Psychotherapy does not replace medical care.",
   "ogImage": "/media/tiana-znak.jpg",
-  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "updatedAt": "2026-12-07T16:45:00.000Z",
   "blocks": [
+    {
+      "id": "b-en-benefits-photo",
+      "type": "image",
+      "src": "/media/izdanak.jpg",
+      "alt": "A sprout breaking through a crack in concrete, an image of gradual growth.",
+      "slot": "body"
+    },
     {
       "id": "b-en-benefits-1",
       "type": "text",
-      "markdown": "It is not right to promise an outcome. What this frame can offer is a way of working: a slower pace, attention to the body, and an agreement about what is welcome and what is not.",
+      "markdown": "The aim of the therapeutic process is not to remove every unpleasant feeling. It is to learn to understand those feelings better, to bear them and to express them in a way that suits us more. By connecting personal history, thoughts, emotions and bodily reactions, we can gradually develop greater inner stability, freedom of choice and the ability to meet life’s challenges without relying only on old, automatic patterns.",
       "slot": "body"
     },
     {
       "id": "b-en-benefits-2",
       "type": "text",
-      "markdown": "Some people are looking for exactly that, a place where not everything has to become an explanation at once. Whether the work will suit them is seen in the relationship, not in a list of benefits.",
-      "slot": "body"
-    },
-    {
-      "id": "b-en-benefits-3",
-      "type": "text",
-      "markdown": "Claims about effect are not on this page. If they are published, they will sit with sources on the effectiveness page, and only after the therapist confirms them.",
+      "markdown": "Every therapeutic process is individual. The direction of the work, the pace and the choice of techniques are adapted to the person’s needs, capacities and boundaries. When bodily complaints are present, psychotherapeutic work does not replace medical assessment and treatment. It can complement them when that is appropriate.",
       "slot": "body"
     }
   ],
   "id": "en-benefits",
   "locale": "en",
   "slug": "about-therapy/benefits",
-  "title": "Benefits",
+  "title": "How change takes shape",
   "template": "article",
   "translationKey": "benefits"
 }

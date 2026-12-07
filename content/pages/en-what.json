@@ -1,33 +1,58 @@
 {
   "status": "published",
   "seoTitle": "What is body psychotherapy",
-  "seoDescription": "Body psychotherapy is a conversation in which the body is part of the experience, with consent and without a fixed procedure.",
+  "seoDescription": "Body psychotherapy connects thoughts, feelings and the body, and helps recognise patterns that no longer serve.",
   "ogImage": "/media/tiana-znak.jpg",
-  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "updatedAt": "2026-12-07T16:45:00.000Z",
   "blocks": [
     {
       "id": "b-en-what-1",
       "type": "text",
-      "markdown": "Body psychotherapy is a group of psychotherapeutic approaches in which the body is part of the conversation, not an obstacle to it. The person and the therapist talk, and they may also notice what happens in the body while something is being said.",
+      "markdown": "Sometimes we understand why we behave in a certain way, and still find it hard to change anything. The same fears return, we repeat similar patterns in relationships, we struggle to set boundaries, or we feel a tension we cannot explain. We can understand a great deal on a rational level and still feel stuck in old reactions.",
       "slot": "body"
     },
     {
       "id": "b-en-what-2",
       "type": "text",
-      "markdown": "It is not massage, and it is not an exercise in which someone else directs the body. Touch, movement or work with the breath, when they are used at all, belong to an agreed frame. Nothing is done without consent.",
+      "markdown": "Body psychotherapy helps us connect what we think, what we feel and what we experience in the body, so that we can understand ourselves better and gradually change patterns that no longer serve us.",
       "slot": "body"
     },
     {
       "id": "b-en-what-3",
       "type": "text",
-      "markdown": "This page explains the field. It does not make a diagnosis and it does not describe the personal method of this practice. That description will be added when the therapist confirms their training and way of working.",
+      "markdown": "Unlike approaches that rely mainly on talking, body psychotherapy also includes careful attention to bodily sensation, breath, posture, movement and muscle tension. The body is treated as an important part of emotional experience, not as something separate from the psyche.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-what-h",
+      "type": "heading",
+      "level": 3,
+      "text": "How do the patterns that limit us come about?",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-what-4",
+      "type": "text",
+      "markdown": "The way we react today often has roots in earlier experience, especially in the relationships and circumstances in which we grew up. In order to be accepted, to keep closeness, or to protect ourselves from unpleasant experience, we may have learned to suppress certain feelings, to control our reactions too tightly, to please others, or to withdraw when we need closeness.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-what-5",
+      "type": "text",
+      "markdown": "What was once a way of adapting can, over time, become an automatic pattern that repeats even when it is no longer needed. Those patterns affect not only our thoughts and relationships. They can also show in how we breathe, how we hold the body, how we experience tension, and how we react to stress.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-what-6",
+      "type": "text",
+      "markdown": "Body psychotherapy helps us recognise these patterns, understand where they come from and explore new ways of responding. The aim is not to remove every defence or every form of control. It is to develop a greater freedom of choice: to protect ourselves when that is needed, and also to be spontaneous, open and in contact with ourselves when we feel safe.",
       "slot": "body"
     }
   ],
   "id": "en-what",
   "locale": "en",
   "slug": "about-therapy/what-is-body-psychotherapy",
-  "title": "What is body psychotherapy",
+  "title": "Body psychotherapy, a path toward a deeper understanding of yourself",
   "template": "article",
   "translationKey": "what"
 }

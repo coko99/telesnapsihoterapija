@@ -34,7 +34,7 @@ export function homeJsonLd(site: Site, locale: Locale) {
     address: {
       "@type": "PostalAddress",
       addressLocality: "Beograd",
-      addressRegion: "Vračar",
+      addressRegion: "Zvezdara",
       addressCountry: "RS",
     },
   };

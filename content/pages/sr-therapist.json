@@ -1,14 +1,27 @@
 {
   "status": "published",
-  "seoTitle": "O terapeutu",
-  "seoDescription": "Mesto za portret, ime, biografiju i obrazovanje terapeuta. Nepotvrđeni podaci se ne prikazuju.",
+  "seoTitle": "Tiana Mladenović, telesna psihoterapeutkinja pod supervizijom",
+  "seoDescription": "Tiana Mladenović, telesna psihoterapeutkinja pod supervizijom. Članica Udruženja telesnih psihoterapeuta Srbije i WCBP.",
   "ogImage": "/media/tiana-znak.jpg",
-  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "updatedAt": "2026-12-07T16:45:00.000Z",
   "blocks": [
+    {
+      "id": "b-sr-therapist-h",
+      "type": "heading",
+      "level": 2,
+      "text": "Pristup",
+      "slot": "body"
+    },
     {
       "id": "b-sr-therapist-1",
       "type": "text",
-      "markdown": "Ime, portret, biografija, edukacija, kvalifikacije, iskustvo i članstva biće objavljeni kada terapeut potvrdi podatke. Prazna polja u administraciji se na sajtu ne prikazuju.",
+      "markdown": "U svom pristupu polazim od toga da je svaka osoba jedinstvena i da razumevanje onoga sa čim dolazi na terapiju zahteva pažnju prema njenom celokupnom životnom iskustvu. Psihoterapijski rad vidim kao zajednički proces istraživanja emocionalnih iskustava, ranih odnosa, unutrašnjih konflikata, uverenja, telesnih obrazaca i obrazaca ponašanja.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-therapist-2",
+      "type": "text",
+      "markdown": "Važno mi je da terapijski odnos bude zasnovan na poverenju, empatiji, poštovanju granica i otvorenosti. Verujem da siguran i podržavajući prostor može pomoći osobi da slobodnije istražuje svoje iskustvo, prepoznaje potrebe i razvija nove mogućnosti za suočavanje sa životnim izazovima.",
       "slot": "body"
     }
   ],

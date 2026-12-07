@@ -1,42 +1,34 @@
 {
   "status": "published",
-  "seoTitle": "Primena telesne psihoterapije",
-  "seoDescription": "Opšti razlozi zbog kojih ljudi razmatraju telesnu psihoterapiju, bez liste indikacija ove prakse.",
+  "seoTitle": "Oblast primene",
+  "seoDescription": "Polja rada telesne psihoterapije, od anksioznosti i stresa do odnosa, kriza i ličnog rasta.",
   "ogImage": "/media/tiana-znak.jpg",
-  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "updatedAt": "2026-12-07T16:45:00.000Z",
   "blocks": [
     {
       "id": "b-sr-use-1",
       "type": "text",
-      "markdown": "Ljudi telesnu psihoterapiju razmatraju kada osećaju da je iskustvo ostalo u telu, kada im je teško da se smire, ili kada im je reč sama nedovoljna. Ponekad je povod dugotrajna napetost, osećaj udaljenosti od sopstvenog tela, ili želja da razgovor ide sporije.",
-      "slot": "body"
-    },
-    {
-      "id": "b-sr-use-2",
-      "type": "text",
-      "markdown": "Ovo nisu indikacije ove ordinacije. Spisak oblasti rada biće objavljen tek kada ga terapeut potvrdi. Do tada, upit je mesto da se kratko kaže šta vas dovodi, bez zdravstvenih detalja u poruci.",
+      "markdown": "Telesna psihoterapija može biti korisna u radu sa različitim psihološkim i emocionalnim teškoćama, ali i kao podrška ličnom razvoju. Kroz povezivanje misli, emocija i telesnog iskustva, pruža mogućnost da bolje razumemo svoje reakcije, prepoznamo obrasce koji nas ograničavaju i razvijemo nove načine suočavanja sa životnim izazovima.",
       "slot": "body"
     },
     {
       "id": "b-sr-use-h",
       "type": "heading",
       "level": 3,
-      "text": "Oblasti rada ove prakse",
-      "slot": "body",
-      "hidden": true
+      "text": "Polja rada",
+      "slot": "body"
     },
     {
-      "id": "b-sr-use-hidden",
+      "id": "b-sr-use-list",
       "type": "text",
-      "markdown": "Ovde unesite samo oblasti koje želite javno da navedete.",
-      "slot": "body",
-      "hidden": true
+      "markdown": "- Anksioznost, strahovi i panični napadi\n- Hronični stres, napetost i emocionalna iscrpljenost\n- Traumatska iskustva i posttraumatski stres (PTSP)\n- Depresivnost, tuga i osećaj praznine\n- Emocionalne blokade i teškoće u prepoznavanju i izražavanju emocija\n- Psihosomatske tegobe i hronična telesna napetost\n- Problemi sa samopouzdanjem i prihvatanjem sebe\n- Lične granice, zauzimanje za sebe i preterano prilagođavanje drugima\n- Teškoće u bliskim odnosima i povezivanju sa drugima\n- Ponavljajući obrasci u partnerskim i porodičnim odnosima\n- Rana iskustva i njihov uticaj na sadašnji život\n- Životne krize, gubici i velike životne promene\n- Unutrašnji konflikti, nezadovoljstvo i osećaj gubitka kontakta sa sobom\n- Lični rast, bolje upoznavanje sebe i emocionalno sazrevanje",
+      "slot": "body"
     }
   ],
   "id": "sr-use",
   "locale": "sr",
   "slug": "o-terapiji/primena",
-  "title": "Primena telesne psihoterapije",
+  "title": "Oblast primene",
   "template": "article",
   "translationKey": "use"
 }

@@ -1,33 +1,66 @@
 {
   "status": "published",
-  "seoTitle": "Pristup",
-  "seoDescription": "Radni opis pristupa: saradnja, tempo osobe i pristanak pre bilo kakvog rada sa telom.",
+  "seoTitle": "Dubinski rad na psihi i telu",
+  "seoDescription": "Telesna psihoterapija povezuje psihodinamski, kognitivni i telesni nivo rada.",
   "ogImage": "/media/tiana-znak.jpg",
-  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "updatedAt": "2026-12-07T16:45:00.000Z",
   "blocks": [
     {
       "id": "b-sr-approach-1",
       "type": "text",
-      "markdown": "Pristup koji je ovde opisan polazi od saradnje. Osoba zna svoj tempo. Terapeut ne tumači osećaj umesto nje i ne uvodi telo u rad bez jasnog pristanka.",
+      "markdown": "Telesna psihoterapija povezuje više nivoa psihoterapijskog rada.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-approach-h1",
+      "type": "heading",
+      "level": 3,
+      "text": "Psihodinamski i psihoanalitički nivo",
       "slot": "body"
     },
     {
       "id": "b-sr-approach-2",
       "type": "text",
-      "markdown": "Poverljivost ima i praktičnu granicu na sajtu: e-pošta nije mesto za zdravstvenu istoriju. Osetljive teme ostaju za razgovor, kada se dogovori kako i gde se on odvija.",
+      "markdown": "Psihodinamski i psihoanalitički pristup pomaže nam da istražimo nesvesne obrasce, unutrašnje konflikte, rana iskustva i načine na koje se oni odražavaju na naše sadašnje odnose i doživljaj sebe.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-approach-h2",
+      "type": "heading",
+      "level": 3,
+      "text": "Kognitivni nivo",
       "slot": "body"
     },
     {
       "id": "b-sr-approach-3",
       "type": "text",
-      "markdown": "Ovo je radni opis. Terapeut ga može suziti ili dopuniti iz administracije, svojim rečima.",
+      "markdown": "Kognitivni rad omogućava nam da prepoznamo uverenja, misli i tumačenja koja utiču na naše emocije i ponašanje, kao i da razvijamo realističnije i fleksibilnije načine razmišljanja.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-approach-h3",
+      "type": "heading",
+      "level": 3,
+      "text": "Telesni nivo",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-approach-4",
+      "type": "text",
+      "markdown": "Telesni rad usmerava pažnju na ono što često ostaje izvan reči: promene u disanju, mišićnu napetost, telesne senzacije, impuls za pokretom ili potrebu za povlačenjem. Kroz postepeno i pažljivo istraživanje ovih iskustava možemo bolje prepoznati svoje reakcije, potrebe i granice.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-approach-5",
+      "type": "text",
+      "markdown": "Kada se ovi nivoi povežu, ne ostajemo samo na razumevanju problema već dobijamo priliku da novo razumevanje postepeno povežemo sa svojim emocionalnim i telesnim iskustvom.",
       "slot": "body"
     }
   ],
   "id": "sr-approach",
   "locale": "sr",
   "slug": "o-terapiji/pristup",
-  "title": "Pristup",
+  "title": "Dubinski rad na psihi i telu",
   "template": "article",
   "translationKey": "approach"
 }

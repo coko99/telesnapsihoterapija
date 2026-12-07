@@ -1,21 +1,21 @@
 {
   "status": "published",
   "seoTitle": "Telesna psihoterapija u Beogradu",
-  "seoDescription": "Praksa telesne psihoterapije na Vračaru. Razgovor u kome ima mesta i za ono što telo nosi. Upit za konsultacije ili termin.",
-  "ogImage": "/media/tiana-znak.jpg",
-  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "seoDescription": "Praksa telesne psihoterapije u Beogradu, na Zvezdari. Siguran prostor za razgovor. Upit za konsultacije ili termin.",
+  "ogImage": "/media/prostor-razgovor.jpg",
+  "updatedAt": "2026-12-07T16:45:00.000Z",
   "blocks": [
     {
       "id": "b-sr-home-lede",
       "type": "text",
-      "markdown": "Razgovor u kome, pored reči, ima mesta za dah, držanje i tempo. Praksa je u Beogradu, na Vračaru.",
+      "markdown": "Promena počinje u odnosu u kome možemo da budemo autentični.",
       "slot": "hero-text"
     },
     {
       "id": "b-sr-home-photo",
       "type": "image",
       "src": "/media/tiana-znak.jpg",
-      "alt": "Okrugli znak sa linijskim crtežom figure, srcem, grančicama i natpisom Tiana.",
+      "alt": "Okrugli znak sa linijskim crtežom figure, srcem i grančicama.",
       "slot": "hero-image"
     },
     {
@@ -29,46 +29,59 @@
       "id": "b-sr-home-q1",
       "type": "heading",
       "level": 2,
-      "text": "Šta je telesna psihoterapija?",
+      "text": "Viđeni i prihvaćeni",
       "slot": "body"
     },
     {
       "id": "b-sr-home-a1",
       "type": "text",
-      "markdown": "Iskustvo nije samo u mislima. Ono što je teško reći ponekad se prvo javi kao napetost, umor ili plitak dah. To se ne tumači umesto vas. Razgovor ide tempom koji vama odgovara.",
+      "markdown": "Verujem da je važno da u terapijskom odnosu doživimo da smo viđeni i prihvaćeni — ne samo u onim delovima sebe koje lako pokazujemo, već i u onima koje smo naučili da skrivamo, potiskujemo ili osuđujemo. U sigurnom prostoru možemo polako da upoznajemo svoje ranjive delove, unutrašnje kritičare i obrasce koji nas nekada štite, a danas nas možda ograničavaju.",
       "slot": "body"
     },
     {
       "id": "b-sr-home-q2",
       "type": "heading",
       "level": 2,
-      "text": "Kada ljudi razmatraju ovaj oblik terapije?",
+      "text": "Susret, ne popravka",
       "slot": "body"
     },
     {
       "id": "b-sr-home-a2",
       "type": "text",
-      "markdown": "Ljudi se javljaju kada je telo dugo pod napetošću, kada reči ne stignu do osećaja, ili kada žele mesto gde ne mora odmah sve da se objasni. Da li je ovaj rad odgovarajući, vidi se u prvom razgovoru.",
+      "markdown": "Za mene, psihoterapija nije popravljanje čoveka, već susret u kojem postepeno postaje moguće da budemo celovitiji, slobodniji i bliži sebi.",
       "slot": "body"
     },
     {
       "id": "b-sr-home-q3",
       "type": "heading",
       "level": 2,
-      "text": "Kako izgleda prvi razgovor?",
+      "text": "Odnos koji nosi promenu",
       "slot": "body"
     },
     {
       "id": "b-sr-home-a3",
       "type": "text",
-      "markdown": "Pošaljite ime, kontakt i da li vas zanimaju konsultacije ili termin. Kratka poruka služi dogovoru. Zdravstvene podatke nemojte unositi ovde. Termin se dogovara naknadno. Slanje forme ga ne zakazuje.",
+      "markdown": "Istraživanja pokazuju da je kvalitetan i siguran odnos između terapeuta i klijenta jedan od važnih faktora uspeha psihoterapije. Kada se osoba oseća prihvaćeno i sigurno, lakše može da istražuje sebe, suočava se sa teškoćama i ostvaruje promene. Stručno znanje i terapijske tehnike jesu važni, ali svoj puni značaj dobijaju upravo u okviru takvog odnosa.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-home-q4",
+      "type": "heading",
+      "level": 2,
+      "text": "Dođite onakvi kakvi jeste",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-home-a4",
+      "type": "text",
+      "markdown": "Želim da vam ponudim upravo takav prostor: stručan, topao i ljudski. Prostor u kojem ne morate da budete savršeni, da imate sve odgovore ili da unapred znate kuda vas proces vodi. Dovoljno je da dođete sa onim što trenutno jeste — a mi ćemo zajedno, korak po korak, istraživati šta vam je potrebno da biste živeli sa više razumevanja, autentičnosti i poverenja u sebe.",
       "slot": "body"
     }
   ],
   "id": "sr-home",
   "locale": "sr",
   "slug": "",
-  "title": "Prostor da bolje razumete sebe",
+  "title": "„Psihoterapija nema čarobna rešenja, ali u sigurnom ljudskom odnosu i povezanosti rađa se čarolija lične promene.“",
   "template": "home",
   "translationKey": "home"
 }

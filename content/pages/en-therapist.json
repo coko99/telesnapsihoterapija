@@ -1,14 +1,85 @@
 {
   "status": "published",
-  "seoTitle": "The therapist",
-  "seoDescription": "A place for the portrait, name, biography and training. Unconfirmed details are not shown.",
+  "seoTitle": "Tiana Mladenović, a body psychotherapist under supervision",
+  "seoDescription": "Tiana Mladenović, a body psychotherapist under supervision. A member of the Association of Body Psychotherapists of Serbia and of the WCBP.",
   "ogImage": "/media/tiana-znak.jpg",
-  "updatedAt": "2026-11-23T12:00:00.000Z",
+  "updatedAt": "2026-12-07T16:45:00.000Z",
   "blocks": [
+    {
+      "id": "b-en-therapist-bio",
+      "type": "text",
+      "markdown": "I am Tiana Mladenović, a body psychotherapist under supervision. My professional path in personal growth and development began 15 years ago, through personal work, study and continued training. That experience is now an important part of how I relate to psychotherapy and of how I understand the processes we go through when we try to know ourselves better: our emotions, inner conflicts and the patterns that shape our life and our relationships. After an academic master’s degree, I continued through postgraduate training in body psychotherapy. I go on with my professional development with a commitment to ethics, competence and a responsible relationship to the psychotherapeutic process.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-therapist-edu",
+      "type": "heading",
+      "level": 2,
+      "text": "Education",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-therapist-edu-t",
+      "type": "text",
+      "markdown": "An academic master’s degree. Postgraduate training in body psychotherapy. Work under supervision.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-therapist-exp",
+      "type": "heading",
+      "level": 2,
+      "text": "Experience",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-therapist-exp-t",
+      "type": "text",
+      "markdown": "Fifteen years on a professional path in personal growth and development, through personal work, study and continued training.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-therapist-qual",
+      "type": "heading",
+      "level": 2,
+      "text": "Further interests",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-therapist-qual-t",
+      "type": "text",
+      "markdown": "Further professional interests: Gestalt psychotherapy, Somatic Experiencing (a somatic approach to working with trauma), energy psychology, TRE (Trauma Release Exercises), yoga, breathwork and a holistic view of the person. I am also a kundalini yoga teacher. These areas deepen my interest in the connection between psychological processes, bodily experience and personal development.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-therapist-mem",
+      "type": "heading",
+      "level": 2,
+      "text": "Memberships",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-therapist-mem-t",
+      "type": "text",
+      "markdown": "Association of Body Psychotherapists of Serbia. World Council for Body Psychotherapy (WCBP).",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-therapist-h",
+      "type": "heading",
+      "level": 2,
+      "text": "Approach",
+      "slot": "body"
+    },
     {
       "id": "b-en-therapist-1",
       "type": "text",
-      "markdown": "The name, portrait, biography, education, qualifications, experience and memberships will be published when the therapist confirms them. Empty fields in the admin are not shown on the site.",
+      "markdown": "In my approach I start from the fact that each person is unique, and that understanding what they bring to therapy asks for attention to the whole of their life experience. I see psychotherapeutic work as a shared process of exploring emotional experience, early relationships, inner conflicts, beliefs, bodily patterns and patterns of behaviour.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-therapist-2",
+      "type": "text",
+      "markdown": "It matters to me that the therapeutic relationship is based on trust, empathy, respect for boundaries and openness. I believe a safe and supportive space can help a person explore their experience more freely, recognise their needs and develop new ways of meeting life’s challenges.",
       "slot": "body"
     }
   ],
