@@ -216,7 +216,6 @@ h2 {
 
 .hero-copy {
   padding-top: 7rem;
-  padding-bottom: 2.5rem;
   padding-right: 1.25rem;
   padding-left: max(1rem, calc((100vw - 1200px) / 2 + 1rem));
 }
@@ -228,6 +227,7 @@ h2 {
     padding-left: max(2rem, calc((100vw - 1200px) / 2 + 2rem));
   }
 }
+
 
 .shape-arch {
   aspect-ratio: 4 / 5;
@@ -259,11 +259,11 @@ h2 {
     z-index: 2;
     top: -8%;
     left: -1px;
-    width: 16vw;
-    height: 116%;
+    width: 24vw;
+    height: 112%;
     pointer-events: none;
     background: #f6f1e8;
-    border-radius: 0 50% 50% 0;
+    border-radius: 0 48% 42% 0;
   }
 }
 

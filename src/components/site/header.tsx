@@ -100,23 +100,23 @@ export function Header({
   }
 
   return (
-    <header className="fixed inset-x-0 top-0 z-[60] border-b border-[#241f1c]/8 bg-[#f6f1e8]/70 backdrop-blur-md">
-      <div className="mx-auto flex h-16 w-full max-w-[1200px] items-center justify-between gap-4 px-4 md:px-8">
+    <header className="fixed inset-x-0 top-0 z-[60] bg-[#f6f1e8]/80 backdrop-blur-md">
+      <div className="relative mx-auto flex h-20 w-full max-w-[1400px] items-center justify-between gap-4 px-4 md:px-8">
         <a href={locale === "en" ? "/en" : "/"} className="flex min-w-0 items-center gap-3 rounded-full pr-2">
           {logo ? (
             <img src={logo} alt={logoAlt || siteName} className="size-10 shrink-0 rounded-full object-cover" />
           ) : (
             <Emblem />
           )}
-          <span className="truncate font-heading text-sm leading-tight text-[#241f1c] sm:text-lg">{siteName}</span>
+          <span className="truncate font-heading text-sm leading-tight tracking-wide text-[#241f1c] sm:text-lg">{siteName}</span>
         </a>
-        <nav className="hidden items-center gap-5 lg:flex" aria-label={text.menu} ref={desktopMenuRef}>
-          {items.map((item) =>
+        <nav className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-7 lg:flex" aria-label={text.menu} ref={desktopMenuRef}>
+          {items.filter((item) => item.href !== "/kontakt" && item.href !== "/en/contact").map((item) =>
             item.children.length > 0 ? (
               <div className="relative" key={item.id}>
                 <a
                   href={item.href ?? "#"}
-                  className={`py-2 text-sm transition-colors duration-500 hover:text-[#2f4a38] ${pathname === item.href ? "text-[#2f4a38]" : "text-[#241f1c]"}`}
+                  className={`py-2 text-[0.68rem] tracking-[0.16em] uppercase transition-colors duration-500 hover:text-[#2f4a38] ${pathname === item.href ? "text-[#2f4a38]" : "text-[#241f1c]"}`}
                   aria-current={pathname === item.href ? "page" : undefined}
                   aria-expanded={openId === item.id}
                   aria-controls={`menu-${item.id}`}
@@ -125,7 +125,7 @@ export function Header({
                   {item.label}
                 </a>
                 <button
-                  className="py-2 text-sm text-[#5c564f]"
+                  className="py-2 text-[0.68rem] tracking-[0.16em] text-[#5c564f] uppercase"
                   aria-expanded={openId === item.id}
                   aria-controls={`menu-${item.id}`}
                   aria-label={`${text.openSection} ${item.label}`}
@@ -161,11 +161,7 @@ export function Header({
               <a
                 key={item.id}
                 href={item.href ?? "#"}
-                className={
-                  item.href === "/kontakt" || item.href === "/en/contact"
-                    ? "inline-flex h-9 items-center rounded-full bg-[#2f4a38] px-4 text-sm text-[#f6f1e8]"
-                    : `py-2 text-sm transition-colors duration-500 hover:text-[#2f4a38] ${pathname === item.href ? "text-[#2f4a38]" : "text-[#241f1c]"}`
-                }
+                className={`py-2 text-[0.68rem] tracking-[0.16em] uppercase transition-colors duration-500 hover:text-[#2f4a38] ${pathname === item.href ? "text-[#2f4a38]" : "text-[#241f1c]"}`}
                 aria-current={pathname === item.href ? "page" : undefined}
               >
                 {item.label}
@@ -173,7 +169,15 @@ export function Header({
             ),
           )}
         </nav>
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-3">
+          {items
+            .filter((item) => item.href === "/kontakt" || item.href === "/en/contact")
+            .map((item) => (
+              <a key={item.id} href={item.href ?? "#"} className="hidden h-10 items-center rounded-full bg-white px-4 text-[0.68rem] tracking-[0.16em] text-[#241f1c] uppercase shadow-[0_8px_24px_rgba(36,31,28,0.08)] lg:inline-flex">
+                {item.label}
+                <span aria-hidden="true" className="ml-2">→</span>
+              </a>
+            ))}
           <LanguageSwitch locale={locale} language={language} />
           <button
             ref={menuButtonRef}
@@ -250,7 +254,7 @@ function LanguageSwitch({ locale, language }: { locale: Locale; language: Langua
   const label = locale === "sr" ? text.english : text.serbian;
   if (language.href) {
     return (
-      <a className="px-1 py-2 text-sm text-[#5c564f]" href={language.href} hrefLang={locale === "sr" ? "en" : "sr"}>
+      <a className="px-1 py-2 text-sm text-[#5c564f] sm:text-[0.68rem] sm:tracking-[0.16em] sm:uppercase" href={language.href} hrefLang={locale === "sr" ? "en" : "sr"}>
         {label}
       </a>
     );

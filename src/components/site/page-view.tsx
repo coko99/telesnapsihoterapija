@@ -43,11 +43,32 @@ export function PageView({
   );
 }
 
+function EditorialHeading({
+  text,
+  as,
+  className,
+}: {
+  text: string;
+  as: "h1" | "h2";
+  className: string;
+}) {
+  const Tag = as;
+  const cut = text.indexOf(",");
+  if (cut < 4 || cut > 48) return <Tag className={className}>{text}</Tag>;
+  return (
+    <Tag className={className}>
+      <span className="not-italic">{text.slice(0, cut + 1)} </span>
+      <span className="italic">{text.slice(cut + 1).trim()}</span>
+    </Tag>
+  );
+}
+
 function HeroCopy({
   heroImage,
   heroText,
   heroButton,
   href,
+  explore,
   location,
   title,
 }: {
@@ -55,6 +76,7 @@ function HeroCopy({
   heroText: Block | undefined;
   heroButton: Block | undefined;
   href: string | null;
+  explore: { href: string; label: string } | null;
   location: string;
   title: string;
 }) {
@@ -63,23 +85,34 @@ function HeroCopy({
     <div className="max-w-xl">
       <div className="flex items-center gap-4">
         {heroImage && heroImage.type === "image" ? (
-          <div className="size-14 shrink-0 overflow-hidden rounded-full sm:size-16">
+          <div className="size-12 shrink-0 overflow-hidden rounded-full sm:size-14">
             <img src={heroImage.src} alt={heroImage.alt} className="size-full scale-[1.58] object-cover object-center" />
           </div>
         ) : null}
-        <p className="text-xs tracking-[0.28em] text-[#5c564f] uppercase">{location}</p>
+        <p className="text-[0.68rem] tracking-[0.28em] text-[#5c564f] uppercase">{location}</p>
       </div>
-      <h1 className={`mt-5 font-heading text-balance text-[#241f1c] italic ${long ? "text-[1.7rem] leading-[1.16] sm:text-[2.15rem] lg:text-[2.85rem] lg:leading-[1.12]" : "text-5xl leading-[1.02] sm:text-6xl lg:text-[4.5rem]"}`}>
-        {title}
-      </h1>
+      <EditorialHeading
+        as="h1"
+        text={title}
+        className={`mt-6 font-heading text-balance text-[#241f1c] italic ${long ? "text-[1.65rem] leading-[1.12] sm:text-[2rem] lg:text-[2.7rem] lg:leading-[1.08]" : "text-5xl leading-[1.02] sm:text-6xl lg:text-[4.5rem]"}`}
+      />
       {heroText && heroText.type === "text" ? (
-        <p className="mt-6 max-w-md text-base leading-7 text-[#3c3834] sm:text-lg sm:leading-8">{heroText.markdown}</p>
+        <p className="mt-6 max-w-md text-[0.72rem] leading-5 tracking-[0.18em] text-[#5c564f] uppercase">{heroText.markdown}</p>
       ) : null}
-      {heroButton && heroButton.type === "button" && href ? (
-        <a href={href} className="mt-8 inline-flex h-11 items-center rounded-full bg-[#2f4a38] px-5 text-[#f6f1e8] transition-colors duration-500 hover:bg-[#243c2d]">
-          {heroButton.label}
-        </a>
-      ) : null}
+      <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3">
+        {heroButton && heroButton.type === "button" && href ? (
+          <a href={href} className="inline-flex h-11 items-center rounded-full bg-[#2f4a38] px-5 text-sm text-[#f6f1e8] transition-colors duration-500 hover:bg-[#243c2d]">
+            {heroButton.label}
+            <span aria-hidden="true" className="ml-2">→</span>
+          </a>
+        ) : null}
+        {explore ? (
+          <a href={explore.href} className="text-[0.68rem] tracking-[0.18em] text-[#241f1c] uppercase">
+            {explore.label}
+            <span aria-hidden="true"> →</span>
+          </a>
+        ) : null}
+      </div>
     </div>
   );
 }
@@ -105,16 +138,27 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
           <img src="/media/prostor-razgovor.jpg" alt={roomAlt} className="motion-photo object-[center_60%]" />
           <span className="absolute inset-0 bg-[#f6f1e8]/35" />
         </div>
-        <div className="hero-copy relative z-10 flex flex-col lg:justify-center lg:pb-10">
+        <div className="hero-copy relative z-10 flex min-h-svh flex-col pb-8 lg:pb-36">
           <div className="glass-panel p-6 sm:p-8 lg:contents">
-            <HeroCopy heroImage={heroImage} heroText={heroText} heroButton={heroButton} href={href} location={site.settings.locationLabel} title={page.title} />
+            <HeroCopy
+              heroImage={heroImage}
+              heroText={heroText}
+              heroButton={heroButton}
+              href={href}
+              explore={therapy?.href ? { href: therapy.href, label: therapy.label } : null}
+              location={site.settings.locationLabel}
+              title={page.title}
+            />
           </div>
+          <HeroMarks sections={sections} className="mt-auto hidden pt-8 lg:flex" />
         </div>
         <div className="motion-frame relative hidden min-h-svh lg:block">
           <img src="/media/prostor-razgovor.jpg" alt={roomAlt} className="motion-photo object-[center_60%]" />
           <span className="hero-curve" aria-hidden="true" />
         </div>
       </section>
+
+      <HeroMarks sections={sections} className="site-wrap flex py-10 lg:hidden" />
 
       {sections[0] ? <HomeBeat section={sections[0]} index={0} locale={page.locale} /> : null}
 
@@ -327,8 +371,8 @@ function ProcessBand({ site, locale }: { site: Site; locale: Page["locale"] }) {
   if (!page) return null;
   const paragraphs = page.blocks.filter((block) => block.type === "text" && !block.hidden);
   return (
-    <section className="grid items-center gap-10 py-8 lg:grid-cols-[1.1fr_0.9fr] lg:py-4">
-      <div className="motion-frame shape-wide fade-bottom mx-5 min-h-64 sm:mx-8 lg:mx-0 lg:ml-[max(1rem,calc((100vw-1200px)/2))]">
+    <section className="grid min-w-0 items-center gap-10 py-8 lg:grid-cols-[1.1fr_0.9fr] lg:py-4">
+      <div className="motion-frame shape-wide fade-bottom mx-5 w-full min-w-0 max-w-[calc(100%-2.5rem)] sm:mx-8 sm:max-w-[calc(100%-4rem)] lg:mx-0 lg:ml-[max(1rem,calc((100vw-1200px)/2))] lg:max-w-none">
         <img src={scenes.prag} alt={sceneAlt(locale, scenes.prag)} className="motion-photo" />
       </div>
       <div className="site-wrap lg:px-0 lg:pr-[max(2rem,calc((100vw-1200px)/2+2rem))]">
@@ -344,6 +388,26 @@ function ProcessBand({ site, locale }: { site: Site; locale: Page["locale"] }) {
   );
 }
 
+function HeroMarks({ sections, className }: { sections: { title: string | null }[]; className: string }) {
+  const marks = sections.filter((section) => section.title).slice(0, 3);
+  if (marks.length === 0) return null;
+  return (
+    <ul className={`${className} flex-wrap items-start`}>
+      {marks.map((mark, index) => (
+        <li key={mark.title} className="flex items-start">
+          {index > 0 ? <span className="mx-3 mt-4 h-12 w-px bg-[#241f1c]/15" aria-hidden="true" /> : null}
+          <a href={`#tema-${index}`} className="flex w-[6.25rem] flex-col items-center gap-3 text-center sm:w-28">
+            <span className="flex size-14 items-center justify-center rounded-full border border-[#241f1c]/15">
+              <Mark index={index} />
+            </span>
+            <span className="text-[0.62rem] leading-4 tracking-[0.14em] text-[#5c564f] uppercase">{mark.title}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 function HomeBeat({
   section,
   index,
@@ -354,10 +418,12 @@ function HomeBeat({
   locale: Page["locale"];
 }) {
   const frame = storyFrames[index % storyFrames.length];
-  const title = section.title ? <h2 className="font-heading text-balance text-4xl sm:text-5xl lg:text-6xl">{section.title}</h2> : null;
+  const title = section.title ? (
+    <EditorialHeading as="h2" text={section.title} className="font-heading text-balance text-4xl sm:text-5xl lg:text-[3.25rem]" />
+  ) : null;
   if (index % 4 === 0) {
     return (
-      <section className="site-wrap py-24 text-center lg:py-36">
+      <section id={`tema-${index}`} className="site-wrap py-24 text-center lg:py-36">
         <div className="reveal mx-auto max-w-3xl">
           {title}
           <div className="mx-auto mt-8 max-w-2xl text-left sm:text-center">
@@ -369,7 +435,7 @@ function HomeBeat({
   }
   if (index % 4 === 1) {
     return (
-      <section className="relative min-h-[78vh]">
+      <section id={`tema-${index}`} className="relative min-h-[78vh]">
         <div className="motion-frame absolute inset-0">
           <img src={frame} alt={sceneAlt(locale, frame)} className="motion-photo" />
           <span className="absolute inset-0 bg-[#241f1c]/25" />
@@ -389,7 +455,7 @@ function HomeBeat({
   }
   if (index % 4 === 2) {
     return (
-      <section className="grid items-center gap-10 py-20 lg:grid-cols-12 lg:py-28">
+      <section id={`tema-${index}`} className="grid items-center gap-10 py-20 lg:grid-cols-12 lg:py-28">
         <div className="px-5 py-4 sm:px-10 lg:col-span-6 lg:col-start-7 lg:row-start-1 lg:py-24 lg:pr-[max(2rem,calc((100vw-1200px)/2+2rem))] lg:pl-10">
           <div className="reveal max-w-xl">
             {title}
@@ -405,7 +471,7 @@ function HomeBeat({
     );
   }
   return (
-    <section className="grid items-center gap-12 py-16 lg:grid-cols-[minmax(0,0.85fr)_1.15fr] lg:py-8">
+    <section id={`tema-${index}`} className="grid items-center gap-12 py-16 lg:grid-cols-[minmax(0,0.85fr)_1.15fr] lg:py-8">
       <div className="hero-copy">
         <div className="reveal max-w-xl">
           {title}
