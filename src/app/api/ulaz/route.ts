@@ -6,20 +6,24 @@ import type { NextRequest } from "next/server";
 import { allowHit } from "@/lib/contact/rate-limit";
 import { GATE_COOKIE, signGate, sitePassword } from "@/lib/gate";
 import { safeEntryPath } from "@/lib/safe-path";
-import { clientKey, sameOrigin } from "@/lib/security";
+import { allowsWrite, clientKey } from "@/lib/security";
 
 const attempts = new Map<string, number[]>();
 
 function matches(input: string) {
   const expected = sitePassword();
+  if (!expected) return false;
   const left = createHash("sha256").update(input).digest();
   const right = createHash("sha256").update(expected).digest();
   return timingSafeEqual(left, right);
 }
 
 export async function POST(request: NextRequest) {
-  if (!sameOrigin(request)) {
+  if (!allowsWrite(request)) {
     return NextResponse.json({ error: "Zahtev nije prihvaćen." }, { status: 403 });
+  }
+  if (!sitePassword()) {
+    return NextResponse.json({ error: "Ulaz nije podešen." }, { status: 503 });
   }
   if (!allowHit(attempts, clientKey(request), 8, 15 * 60 * 1000, Date.now())) {
     return NextResponse.json({ error: "Previše pokušaja. Sačekajte pa pokušajte ponovo." }, { status: 429 });

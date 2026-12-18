@@ -4,19 +4,15 @@ import { safeNextPath } from "./safe-path";
 
 export { safeNextPath };
 
-export function sameOrigin(request: Request): boolean {
-  const origin = request.headers.get("origin");
-  const host = request.headers.get("host");
-  if (!origin || !host) return false;
-  try {
-    return new URL(origin).host === host;
-  } catch {
-    return false;
-  }
+export function allowsWrite(request: Request): boolean {
+  const site = request.headers.get("sec-fetch-site");
+  if (!site) return true;
+  return site === "same-origin" || site === "none";
 }
 
-export function clientKey(request: Request): string {
-  const forwarded = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "";
-  return createHash("sha256").update(forwarded || "local").digest("hex").slice(0, 20);
+// The caller can put a fresh address in X-Forwarded-For on every try, so the
+// limit is one shared bucket rather than a key taken from that header.
+export function clientKey(_request: Request): string {
+  return createHash("sha256").update("shared").digest("hex").slice(0, 20);
 }
 

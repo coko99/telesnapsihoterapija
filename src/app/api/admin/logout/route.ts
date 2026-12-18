@@ -2,10 +2,10 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
 import { SESSION_COOKIE } from "@/lib/auth/token";
-import { sameOrigin } from "@/lib/security";
+import { allowsWrite } from "@/lib/security";
 
 export async function POST(request: NextRequest) {
-  if (!sameOrigin(request)) {
+  if (!allowsWrite(request)) {
     return NextResponse.json({ error: "Zahtev nije prihvaćen." }, { status: 403 });
   }
   const response = NextResponse.redirect(new URL("/admin/prijava", request.url));

@@ -3,10 +3,10 @@ import type { NextRequest } from "next/server";
 import { ZodError } from "zod";
 
 import { SESSION_COOKIE, verifySession } from "./token";
-import { sameOrigin } from "@/lib/security";
+import { allowsWrite } from "@/lib/security";
 
 export async function requireAdmin(request: NextRequest) {
-  if (request.method !== "GET" && request.method !== "HEAD" && !sameOrigin(request)) {
+  if (request.method !== "GET" && request.method !== "HEAD" && !allowsWrite(request)) {
     return NextResponse.json({ error: "Zahtev nije prihvaćen." }, { status: 403 });
   }
   const ok = await verifySession(request.cookies.get(SESSION_COOKIE)?.value);

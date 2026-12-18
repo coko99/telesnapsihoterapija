@@ -4,12 +4,12 @@ import type { NextRequest } from "next/server";
 import { authConfigured, SESSION_COOKIE, signSession } from "@/lib/auth/token";
 import { passwordMatches } from "@/lib/auth/password";
 import { allowHit } from "@/lib/contact/rate-limit";
-import { clientKey, sameOrigin } from "@/lib/security";
+import { allowsWrite, clientKey } from "@/lib/security";
 
 const attempts = new Map<string, number[]>();
 
 export async function POST(request: NextRequest) {
-  if (!sameOrigin(request)) {
+  if (!allowsWrite(request)) {
     return NextResponse.json({ error: "Zahtev nije prihvaćen." }, { status: 403 });
   }
   if (!allowHit(attempts, clientKey(request), 8, 15 * 60 * 1000, Date.now())) {

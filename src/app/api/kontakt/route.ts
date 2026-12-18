@@ -6,12 +6,12 @@ import { sendInquiry } from "@/lib/contact/mail";
 import { tokenValid } from "@/lib/contact/token";
 import { validateContact } from "@/lib/contact/validate";
 import { copy } from "@/lib/i18n";
-import { clientKey, sameOrigin } from "@/lib/security";
+import { allowsWrite, clientKey } from "@/lib/security";
 
 const hits = new Map<string, number[]>();
 
 export async function POST(request: NextRequest) {
-  if (!sameOrigin(request)) {
+  if (!allowsWrite(request)) {
     return NextResponse.json({ ok: false, message: "Zahtev nije prihvaćen." }, { status: 403 });
   }
   const body = (await request.json().catch(() => null)) as Record<string, unknown> | null;

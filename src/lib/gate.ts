@@ -2,14 +2,21 @@ import { SignJWT, jwtVerify } from "jose";
 
 export const GATE_COOKIE = "tp_enter";
 
+let memoryKey: Uint8Array | null = null;
+
 function gateKey() {
   const configured = process.env.SESSION_SECRET;
-  const value = configured && configured.length >= 16 ? configured : "telesna-najava-ulaz";
-  return new TextEncoder().encode(value);
+  if (configured && configured.length >= 16) return new TextEncoder().encode(configured);
+  if (!memoryKey) memoryKey = crypto.getRandomValues(new Uint8Array(32));
+  return memoryKey;
 }
 
 export function sitePassword() {
-  return process.env.SITE_PASSWORD || "1706";
+  return process.env.SITE_PASSWORD?.trim() ?? "";
+}
+
+export function gateConfigured() {
+  return sitePassword().length > 0;
 }
 
 export async function signGate(): Promise<string> {
@@ -21,7 +28,7 @@ export async function signGate(): Promise<string> {
 }
 
 export async function verifyGate(token: string | undefined): Promise<boolean> {
-  if (!token) return false;
+  if (!token || !gateConfigured()) return false;
   try {
     const { payload } = await jwtVerify(token, gateKey());
     return payload.gate === "enter";

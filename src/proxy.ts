@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
 import { SESSION_COOKIE, verifySession } from "@/lib/auth/token";
-import { GATE_COOKIE, verifyGate } from "@/lib/gate";
+import { GATE_COOKIE, gateConfigured, verifyGate } from "@/lib/gate";
 import { safeEntryPath, safeNextPath } from "@/lib/safe-path";
 
 export async function proxy(request: NextRequest) {
@@ -17,6 +17,7 @@ export async function proxy(request: NextRequest) {
     url.searchParams.set("next", safeNextPath(pathname));
     return NextResponse.redirect(url);
   }
+  if (!gateConfigured()) return NextResponse.next();
   if (pathname === "/ulaz" || pathname.startsWith("/api/ulaz") || pathname.startsWith("/api/admin")) {
     return NextResponse.next();
   }
