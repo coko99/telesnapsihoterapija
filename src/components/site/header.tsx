@@ -100,7 +100,7 @@ export function Header({
   }
 
   return (
-    <header className="fixed inset-x-0 top-0 z-[60] border-b border-[#241f1c]/10 bg-[#f6f1e8]/88 backdrop-blur-md">
+    <header className="fixed inset-x-0 top-0 z-[60] border-b border-[#241f1c]/8 bg-[#f6f1e8]/70 backdrop-blur-md">
       <div className="mx-auto flex h-16 w-full max-w-[1200px] items-center justify-between gap-4 px-4 md:px-8">
         <a href={locale === "en" ? "/en" : "/"} className="flex min-w-0 items-center gap-3 rounded-full pr-2">
           {logo ? (
@@ -116,7 +116,7 @@ export function Header({
               <div className="relative" key={item.id}>
                 <a
                   href={item.href ?? "#"}
-                  className={`py-2 text-sm ${pathname === item.href ? "text-[#2f4a38]" : "text-[#241f1c]"}`}
+                  className={`py-2 text-sm transition-colors duration-500 hover:text-[#2f4a38] ${pathname === item.href ? "text-[#2f4a38]" : "text-[#241f1c]"}`}
                   aria-current={pathname === item.href ? "page" : undefined}
                   aria-expanded={openId === item.id}
                   aria-controls={`menu-${item.id}`}
@@ -164,7 +164,7 @@ export function Header({
                 className={
                   item.href === "/kontakt" || item.href === "/en/contact"
                     ? "inline-flex h-9 items-center rounded-full bg-[#2f4a38] px-4 text-sm text-[#f6f1e8]"
-                    : `py-2 text-sm ${pathname === item.href ? "text-[#2f4a38]" : "text-[#241f1c]"}`
+                    : `py-2 text-sm transition-colors duration-500 hover:text-[#2f4a38] ${pathname === item.href ? "text-[#2f4a38]" : "text-[#241f1c]"}`
                 }
                 aria-current={pathname === item.href ? "page" : undefined}
               >
