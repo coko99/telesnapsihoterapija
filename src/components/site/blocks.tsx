@@ -5,12 +5,12 @@ import type { Block, Locale } from "@/lib/content/types";
 
 export function Blocks({ blocks, locale }: { blocks: Block[]; locale: Locale }) {
   return (
-    <div className="space-y-6">
+    <div className="space-y-5">
       {blocks.map((block) => {
         if (block.type === "heading") {
           const Tag = block.level === 2 ? "h2" : "h3";
           return (
-            <Tag key={block.id} className="font-heading text-4xl leading-tight text-[#241f1c]">
+            <Tag key={block.id} className={`font-heading leading-tight text-[#241f1c] ${block.level === 2 ? "text-2xl sm:text-3xl" : "text-xl sm:text-2xl"}`}>
               {block.text}
             </Tag>
           );
@@ -19,7 +19,7 @@ export function Blocks({ blocks, locale }: { blocks: Block[]; locale: Locale }) 
         if (block.type === "image") {
           return (
             <figure key={block.id}>
-              <img src={block.src} alt={block.alt} className="w-full rounded-3xl object-cover" />
+              <img src={block.src} alt={block.alt} className="photo-land" />
               {block.caption ? <figcaption className="mt-2 text-sm text-[#5c564f]">{block.caption}</figcaption> : null}
             </figure>
           );
@@ -29,7 +29,7 @@ export function Blocks({ blocks, locale }: { blocks: Block[]; locale: Locale }) 
             <ul key={block.id} className="grid gap-3 sm:grid-cols-2">
               {block.images.map((image) => (
                 <li key={image.src}>
-                  <img src={image.src} alt={image.alt} className="h-64 w-full rounded-3xl object-cover" />
+                  <img src={image.src} alt={image.alt} className="photo-land" />
                 </li>
               ))}
             </ul>

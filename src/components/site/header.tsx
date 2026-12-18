@@ -100,23 +100,23 @@ export function Header({
   }
 
   return (
-    <header className="fixed inset-x-0 top-0 z-[60] px-3 pt-3 sm:px-5">
-      <div className="glass mx-auto flex max-w-6xl items-center justify-between gap-3 rounded-full px-3 py-2 sm:px-4">
+    <header className="fixed inset-x-0 top-0 z-[60] border-b border-[#241f1c]/10 bg-[#f6f1e8]/88 backdrop-blur-md">
+      <div className="mx-auto flex h-16 w-full max-w-[1200px] items-center justify-between gap-4 px-4 md:px-8">
         <a href={locale === "en" ? "/en" : "/"} className="flex min-w-0 items-center gap-3 rounded-full pr-2">
           {logo ? (
             <img src={logo} alt={logoAlt || siteName} className="size-10 shrink-0 rounded-full object-cover" />
           ) : (
             <Emblem />
           )}
-          <span className="font-heading text-base leading-tight text-[#241f1c] sm:text-xl">{siteName}</span>
+          <span className="truncate font-heading text-sm leading-tight text-[#241f1c] sm:text-lg">{siteName}</span>
         </a>
-        <nav className="hidden items-center gap-1 lg:flex" aria-label={text.menu} ref={desktopMenuRef}>
+        <nav className="hidden items-center gap-5 lg:flex" aria-label={text.menu} ref={desktopMenuRef}>
           {items.map((item) =>
             item.children.length > 0 ? (
               <div className="relative" key={item.id}>
                 <a
                   href={item.href ?? "#"}
-                  className="rounded-full px-3 py-2 text-sm text-[#241f1c]"
+                  className={`py-2 text-sm ${pathname === item.href ? "text-[#2f4a38]" : "text-[#241f1c]"}`}
                   aria-current={pathname === item.href ? "page" : undefined}
                   aria-expanded={openId === item.id}
                   aria-controls={`menu-${item.id}`}
@@ -125,7 +125,7 @@ export function Header({
                   {item.label}
                 </a>
                 <button
-                  className="rounded-full px-2 py-2 text-sm"
+                  className="py-2 text-sm text-[#5c564f]"
                   aria-expanded={openId === item.id}
                   aria-controls={`menu-${item.id}`}
                   aria-label={`${text.openSection} ${item.label}`}
@@ -138,9 +138,9 @@ export function Header({
                   ▾
                 </button>
                 {openId === item.id ? (
-                  <div id={`menu-${item.id}`} role="menu" className="absolute top-12 left-0 z-50 min-w-72 rounded-3xl border border-[#241f1c]/10 bg-[#f7f3ea] p-2 shadow-[0_16px_40px_rgb(36_31_28_/_0.12)]">
+                  <div id={`menu-${item.id}`} role="menu" className="absolute top-11 left-0 z-50 min-w-64 border border-[#241f1c]/10 bg-[#f6f1e8] py-2">
                     {item.href ? (
-                      <a role="menuitem" className="block rounded-2xl px-3 py-2 text-sm" href={item.href}>
+                      <a role="menuitem" className="block px-4 py-2 text-sm" href={item.href}>
                         {text.overview}
                       </a>
                     ) : null}
@@ -148,7 +148,7 @@ export function Header({
                       <a
                         role="menuitem"
                         key={child.id}
-                        className="block rounded-2xl px-3 py-2 text-sm"
+                        className="block px-4 py-2 text-sm"
                         href={child.href ?? "#"}
                       >
                         {child.label}
@@ -161,7 +161,11 @@ export function Header({
               <a
                 key={item.id}
                 href={item.href ?? "#"}
-                className="rounded-full px-3 py-2 text-sm"
+                className={
+                  item.href === "/kontakt" || item.href === "/en/contact"
+                    ? "inline-flex h-9 items-center rounded-full bg-[#2f4a38] px-4 text-sm text-[#f6f1e8]"
+                    : `py-2 text-sm ${pathname === item.href ? "text-[#2f4a38]" : "text-[#241f1c]"}`
+                }
                 aria-current={pathname === item.href ? "page" : undefined}
               >
                 {item.label}
@@ -173,7 +177,7 @@ export function Header({
           <LanguageSwitch locale={locale} language={language} />
           <button
             ref={menuButtonRef}
-            className="rounded-full border border-[#241f1c]/15 px-3 py-2 text-sm lg:hidden"
+            className="px-1 py-2 text-sm lg:hidden"
             aria-expanded={mobileOpen}
             aria-controls="mobilni-meni"
             onClick={() => setMobilePath(mobileOpen ? null : pathname)}
@@ -189,7 +193,7 @@ export function Header({
           role="dialog"
           aria-modal="true"
           aria-labelledby={titleId}
-          className="mx-auto mt-2 max-w-6xl rounded-3xl border border-[#241f1c]/10 bg-[#f7f3ea] p-4 shadow-[0_16px_40px_rgb(36_31_28_/_0.12)] lg:hidden"
+          className="max-h-[calc(100svh-4rem)] overflow-y-auto border-t border-[#241f1c]/10 bg-[#f6f1e8] px-4 py-2 lg:hidden"
         >
           <p id={titleId} className="sr-only">
             {text.menu}
@@ -246,14 +250,14 @@ function LanguageSwitch({ locale, language }: { locale: Locale; language: Langua
   const label = locale === "sr" ? text.english : text.serbian;
   if (language.href) {
     return (
-      <a className="rounded-full border border-[#241f1c]/15 px-3 py-2 text-sm" href={language.href} hrefLang={locale === "sr" ? "en" : "sr"}>
+      <a className="px-1 py-2 text-sm text-[#5c564f]" href={language.href} hrefLang={locale === "sr" ? "en" : "sr"}>
         {label}
       </a>
     );
   }
   return (
     <span className="flex items-center gap-2">
-      <a className="rounded-full border border-[#241f1c]/15 px-3 py-2 text-sm" href={language.homeHref}>
+      <a className="px-1 py-2 text-sm text-[#5c564f]" href={language.homeHref}>
         {language.homeHref === "/en" ? text.otherHome : text.serbian}
       </a>
       <span className="sr-only">{text.noTranslation}</span>

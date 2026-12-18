@@ -46,7 +46,7 @@ function EntryForm() {
     <main className="fixed inset-0 grid place-items-center overflow-hidden px-4 py-8">
       <img src="/atmosphere/uvod-fotelja.webp" alt="" className="absolute inset-0 h-full w-full object-cover object-[74%_center]" />
       <div className="absolute inset-0 bg-[#241c16]/35" />
-      <form onSubmit={onSubmit} className="glass relative w-full max-w-md space-y-4 rounded-3xl p-6 text-[#241f1c]">
+      <form onSubmit={onSubmit} className="relative w-full max-w-md space-y-4 border border-white/70 bg-[#f6f1e8]/92 p-6 text-[#241f1c] backdrop-blur-md">
         <p className="text-xs tracking-[0.2em] text-[#5c564f] uppercase">Coming soon</p>
         <h1 className="font-heading text-4xl">Uskoro</h1>
         <p className="text-sm leading-6 text-[#4e4842]">Sajt je u pripremi. Za ulaz unesite šifru.</p>

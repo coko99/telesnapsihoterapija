@@ -13,10 +13,8 @@ export function MapPanel({ settings, locale }: { settings: Settings; locale: Loc
   const embed = `https://www.openstreetmap.org/export/embed.html?bbox=${encodeURIComponent(bbox)}&layer=mapnik&marker=${settings.landmarkLat}%2C${settings.landmarkLng}`;
 
   return (
-    <div className="glass rounded-3xl p-5">
-      <p className="text-xs tracking-[0.18em] text-[#5c564f] uppercase">{text.landmark}</p>
-      <p className="mt-2 font-heading text-3xl text-[#241f1c]">{settings.landmarkLabel}</p>
-      <a className="mt-3 inline-block text-[#2f4a38] underline underline-offset-4" href={settings.mapLink}>
+    <div className="border-t border-[#241f1c]/10 pt-5">
+      <a className="inline-block text-[#2f4a38] underline underline-offset-4" href={settings.mapLink}>
         {text.mapLink}
       </a>
       {showEmbed ? (

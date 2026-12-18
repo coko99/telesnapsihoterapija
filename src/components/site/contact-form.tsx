@@ -79,14 +79,14 @@ export function ContactForm({
 
   if (status === "sent") {
     return (
-      <p className="glass rounded-3xl p-6 text-lg leading-8" data-testid="contact-success" role="status">
+      <p className="border-t border-[#241f1c]/10 pt-6 text-lg leading-8" data-testid="contact-success" role="status">
         {text.thanks}
       </p>
     );
   }
 
   return (
-    <form className="glass relative space-y-4 rounded-3xl p-6" onSubmit={onSubmit} data-testid="contact-form" noValidate>
+    <form className="relative space-y-4 border-t border-[#241f1c]/10 pt-6" onSubmit={onSubmit} data-testid="contact-form" noValidate>
       <div className="absolute -left-[9999px]" aria-hidden="true">
         <label>
           Fax

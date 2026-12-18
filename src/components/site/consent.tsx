@@ -99,16 +99,20 @@ export function ConsentProvider({
     <ConsentContext.Provider value={{ choice, embedsAllowed, needed, setOpen }}>
       {children}
       {needed && choice === null ? (
-        <div className="glass fixed inset-x-3 bottom-3 z-40 mx-auto max-w-3xl rounded-3xl p-4 sm:inset-x-auto sm:right-6 sm:left-auto sm:p-5">
-          <p className="font-heading text-2xl text-[#241f1c]">{text.cookiesTitle}</p>
-          <p className="mt-2 max-w-xl text-sm leading-6 text-[#4e4842]">{text.cookiesBody}</p>
-          <div className="mt-4 flex flex-wrap gap-2">
+        <div className="fixed inset-x-0 bottom-0 z-40 border-t border-[#241f1c]/10 bg-[#f6f1e8]/92 px-4 py-2.5 backdrop-blur-md">
+          <div className="mx-auto flex w-full max-w-[1200px] flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+          <p className="font-heading text-base text-[#241f1c]">{text.cookiesTitle}</p>
+          <p className="mt-0.5 max-w-2xl text-sm leading-5 text-[#4e4842]">{text.cookiesBody}</p>
+          </div>
+          <div className="flex shrink-0 flex-wrap gap-2">
             <Button className="h-10 rounded-full px-4" onClick={() => save("accepted")}>
               {text.accept}
             </Button>
             <Button className="h-10 rounded-full px-4" variant="outline" onClick={() => save("rejected")}>
               {text.reject}
             </Button>
+          </div>
           </div>
         </div>
       ) : null}
