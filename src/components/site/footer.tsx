@@ -22,9 +22,9 @@ export function Footer({
 
   return (
     <footer className="border-t border-[#241f1c]/10">
-      <div className="mx-auto grid w-full max-w-[1200px] gap-8 px-4 py-10 md:grid-cols-[1.2fr_1fr_auto] md:items-start md:px-8">
+      <div className="mx-auto grid w-full max-w-[1200px] gap-10 px-4 py-14 md:grid-cols-[1.2fr_1fr_auto] md:items-start md:px-8">
         <div>
-          <p className="font-heading text-2xl">{settings.siteName}</p>
+          <p className="font-heading text-3xl">{settings.siteName}</p>
           {settings.footerNote ? <p className="mt-2 max-w-sm text-sm leading-6 text-[#5c564f]">{settings.footerNote}</p> : null}
         </div>
         <div className="text-sm leading-7">
