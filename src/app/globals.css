@@ -155,12 +155,17 @@ html[data-palette="lavanda"] {
   --ring: #655484;
 }
 
-html[data-palette="lavanda"] .bg-\[\#2f4a38\] {
-  background-color: #655484;
+html[data-palette="lavanda"] .bg-\[\#2f4a38\],
+html[data-palette="lavanda"] .bg-primary {
+  background-color: #6f5d92;
+  background-image: linear-gradient(135deg, #a894c6 0%, #8570a8 48%, #655484 100%);
+  color: #fff;
 }
 
-html[data-palette="lavanda"] .hover\:bg-\[\#243c2d\]:hover {
-  background-color: #53436e;
+html[data-palette="lavanda"] .hover\:bg-\[\#243c2d\]:hover,
+html[data-palette="lavanda"] .hover\:bg-primary\/80:hover {
+  background-color: #6a5888;
+  background-image: linear-gradient(135deg, #9b86ba 0%, #76639a 48%, #564672 100%);
 }
 
 html[data-palette="lavanda"] .text-\[\#2f4a38\],
@@ -182,10 +187,10 @@ html[data-palette="lavanda"] :focus-visible {
 
 html[data-palette="lavanda"] body {
   background:
-    radial-gradient(1100px 520px at 100% -8%, rgba(176, 154, 210, 0.55), transparent 62%),
-    radial-gradient(900px 480px at -10% 18%, rgba(232, 214, 236, 0.9), transparent 58%),
-    radial-gradient(760px 420px at 70% 78%, rgba(246, 241, 232, 0.85), transparent 60%),
-    #f3eef8;
+    radial-gradient(1100px 520px at 100% -8%, rgba(196, 179, 222, 0.72), transparent 62%),
+    radial-gradient(900px 480px at -10% 18%, rgba(236, 226, 246, 0.95), transparent 58%),
+    radial-gradient(760px 420px at 70% 78%, rgba(247, 241, 230, 0.8), transparent 60%),
+    linear-gradient(180deg, #f7f3fb 0%, #efe6f7 48%, #f6f1e8 100%);
   color: #2a2433;
 }
 
