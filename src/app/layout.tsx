@@ -3,6 +3,7 @@ import { Fraunces, Outfit } from "next/font/google";
 
 import { Preloader } from "@/components/site/preloader";
 import { siteUrl } from "@/lib/content/paths";
+import { defaultPalette, palettes } from "@/lib/palette";
 
 import "./globals.css";
 
@@ -32,7 +33,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="min-h-full font-sans text-foreground">
         <script
           dangerouslySetInnerHTML={{
-            __html: `try{if(localStorage.getItem("tp-palette")!=="krem")document.documentElement.dataset.palette="lavanda"}catch(e){}`,
+            __html: `try{var p=localStorage.getItem("tp-palette");var ok=${JSON.stringify(palettes)};document.documentElement.dataset.palette=ok.indexOf(p)>=0?p:${JSON.stringify(defaultPalette)}}catch(e){}`,
           }}
         />
         <Preloader />
