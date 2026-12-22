@@ -4,6 +4,7 @@ import { englishReady, findTranslation, publicPath } from "@/lib/content/paths";
 import type { Locale, Page, Site } from "@/lib/content/types";
 
 import { ConsentProvider } from "./consent";
+import { FloatingContact } from "./floating-contact";
 import { Footer } from "./footer";
 import { Header } from "./header";
 
@@ -55,10 +56,11 @@ export function PublicShell({
           }}
         />
       </Suspense>
-      <main id="sadrzaj" lang={locale}>
+      <main id="sadrzaj" lang={locale} className="pb-8">
         {children}
       </main>
-      <Footer locale={locale} settings={site.settings} pages={site.pages.filter((item) => item.status === "published")} />
+      <Footer locale={locale} settings={site.settings} pages={site.pages.filter((item) => item.status === "published")} nav={nav} />
+      <FloatingContact locale={locale} settings={site.settings} />
     </ConsentProvider>
   );
 }

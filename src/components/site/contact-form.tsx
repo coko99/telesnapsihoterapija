@@ -105,7 +105,7 @@ export function ContactForm({
       <Field label={text.topic} error={errors.topic} htmlFor="vrsta">
         <select
           id="vrsta"
-          className="h-11 w-full rounded-lg border border-input bg-white/80 px-3 text-sm"
+          className="h-11 w-full rounded-lg border border-input bg-white/80 px-3 text-base"
           value={fields.topic}
           onChange={(event) => update("topic", event.target.value as Fields["topic"])}
           required

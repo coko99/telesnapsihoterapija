@@ -137,6 +137,10 @@ export type Settings = {
     analyticsProvider: "none" | "plausible";
     analyticsDomain: string;
   };
+  channels: {
+    whatsapp: boolean;
+    viber: boolean;
+  };
 };
 
 export type MediaItem = {

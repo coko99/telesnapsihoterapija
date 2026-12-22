@@ -2,6 +2,8 @@ import { ViewTransition } from "react";
 
 import { Blocks } from "@/components/site/blocks";
 import { ContactForm } from "@/components/site/contact-form";
+import { AnimatedImage, GlassButton, GlassCard, GlassPanel, SectionHeading } from "@/components/site/glass";
+import { AreaList, BioReveal, TopicBrowser } from "@/components/site/home-interactive";
 import { MapPanel } from "@/components/site/map-panel";
 import { sceneAlt, sceneFor, scenes } from "@/components/site/scenes";
 import { findNavItem } from "@/lib/content/nav";
@@ -63,6 +65,12 @@ function EditorialHeading({
   );
 }
 
+function publicBlurb(value: string | undefined) {
+  if (!value) return "";
+  if (/dok terapeut|until the therapist|radni nacrt|working draft|nepotvrđen|unconfirmed membership|nisu uneti|have been added/i.test(value)) return "";
+  return value;
+}
+
 function HeroCopy({
   heroImage,
   heroText,
@@ -80,37 +88,37 @@ function HeroCopy({
   location: string;
   title: string;
 }) {
-  const long = title.length > 80;
   return (
     <div className="max-w-xl">
-      <div className="flex items-center gap-4">
+      <div className="flex items-center gap-3">
         {heroImage && heroImage.type === "image" ? (
-          <div className="size-12 shrink-0 overflow-hidden rounded-full sm:size-14">
+          <div className="size-11 shrink-0 overflow-hidden rounded-full">
             <img src={heroImage.src} alt={heroImage.alt} className="size-full scale-[1.58] object-cover object-center" />
           </div>
         ) : null}
-        <p className="text-[0.68rem] tracking-[0.28em] text-[#5c564f] uppercase">{location}</p>
+        <p className="glass-surface inline-flex min-h-9 items-center gap-2 px-3 text-[0.72rem] tracking-[0.16em] text-[#5c564f] uppercase">
+          <svg viewBox="0 0 16 16" className="size-3.5" aria-hidden="true">
+            <path d="M8 14s4.5-3.4 4.5-7A4.5 4.5 0 0 0 3.5 7C3.5 10.6 8 14 8 14Z" fill="none" stroke="currentColor" strokeWidth="1.2" />
+            <circle cx="8" cy="7" r="1.3" fill="currentColor" />
+          </svg>
+          {location}
+        </p>
       </div>
-      <EditorialHeading
-        as="h1"
-        text={title}
-        className={`mt-6 font-heading text-balance text-[#241f1c] italic ${long ? "text-[1.65rem] leading-[1.12] sm:text-[2rem] lg:text-[2.7rem] lg:leading-[1.08]" : "text-5xl leading-[1.02] sm:text-6xl lg:text-[4.5rem]"}`}
-      />
+      <EditorialHeading as="h1" text={title} className="hero-title mt-4 font-heading text-balance text-[#241f1c]" />
       {heroText && heroText.type === "text" ? (
-        <p className="mt-6 max-w-md text-[0.72rem] leading-5 tracking-[0.18em] text-[#5c564f] uppercase">{heroText.markdown}</p>
+        <p className="mt-3 max-w-md text-base leading-7 text-[#3c3834] lg:text-[1.05rem]">{heroText.markdown}</p>
       ) : null}
-      <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3">
+      <div className="mt-5 flex flex-wrap items-center gap-3">
         {heroButton && heroButton.type === "button" && href ? (
-          <a href={href} className="inline-flex h-11 items-center rounded-full bg-[#2f4a38] px-5 text-sm text-[#f6f1e8] transition-colors duration-500 hover:bg-[#243c2d]">
+          <GlassButton href={href}>
             {heroButton.label}
             <span aria-hidden="true" className="ml-2">→</span>
-          </a>
+          </GlassButton>
         ) : null}
         {explore ? (
-          <a href={explore.href} className="text-[0.68rem] tracking-[0.18em] text-[#241f1c] uppercase">
+          <GlassButton href={explore.href} variant="outline">
             {explore.label}
-            <span aria-hidden="true"> →</span>
-          </a>
+          </GlassButton>
         ) : null}
       </div>
     </div>
@@ -133,32 +141,28 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
 
   return (
     <div>
-      <section className="relative min-h-svh lg:grid lg:min-h-svh lg:grid-cols-[minmax(0,0.92fr)_1.08fr]">
-        <div className="motion-frame absolute inset-0 lg:hidden">
-          <img src="/media/prostor-razgovor.jpg" alt={roomAlt} className="motion-photo object-[center_60%]" />
-          <span className="absolute inset-0 bg-[#f6f1e8]/35" />
+      <section className="site-wrap grid items-center gap-5 pt-28 pb-6 lg:grid-cols-[minmax(0,0.48fr)_minmax(0,0.52fr)] lg:gap-8 lg:pt-32 lg:pb-8">
+        <div>
+          <HeroCopy
+            heroImage={heroImage}
+            heroText={heroText}
+            heroButton={heroButton}
+            href={href}
+            explore={therapy?.href ? { href: therapy.href, label: therapy.label } : null}
+            location={site.settings.locationLabel}
+            title={page.title}
+          />
+          <HeroMarks sections={sections} className="mt-5 hidden lg:flex" />
         </div>
-        <div className="hero-copy relative z-10 flex min-h-svh flex-col pb-8 lg:pb-36">
-          <div className="glass-panel p-6 sm:p-8 lg:contents">
-            <HeroCopy
-              heroImage={heroImage}
-              heroText={heroText}
-              heroButton={heroButton}
-              href={href}
-              explore={therapy?.href ? { href: therapy.href, label: therapy.label } : null}
-              location={site.settings.locationLabel}
-              title={page.title}
-            />
-          </div>
-          <HeroMarks sections={sections} className="mt-auto hidden pt-8 lg:flex" />
-        </div>
-        <div className="motion-frame relative hidden min-h-svh lg:block">
-          <img src="/media/prostor-razgovor.jpg" alt={roomAlt} className="motion-photo object-[center_60%]" />
-          <span className="hero-curve" aria-hidden="true" />
-        </div>
+        <AnimatedImage
+          src="/media/prostor-razgovor.jpg"
+          alt={roomAlt}
+          position="object-[center_55%]"
+          className="aspect-[4/3] rounded-[24px] lg:aspect-[5/4] lg:rounded-[28px]"
+        />
       </section>
 
-      <HeroMarks sections={sections} className="site-wrap flex py-10 lg:hidden" />
+      <HeroMarks sections={sections} className="site-wrap flex pb-4 lg:hidden" />
 
       {sections[0] ? <HomeBeat section={sections[0]} index={0} locale={page.locale} /> : null}
 
@@ -173,21 +177,19 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
       <UseBand site={site} locale={page.locale} />
       <ProcessBand site={site} locale={page.locale} />
 
-      <section className="relative min-h-[70vh]">
-        <div className="motion-frame absolute inset-0">
-          <img src={scenes.uvod} alt={sceneAlt(page.locale, scenes.uvod)} className="motion-photo" />
-          <span className="absolute inset-0 bg-[#241f1c]/20" />
-        </div>
-        <div className="relative flex min-h-[70vh] items-center">
-          <div className="site-wrap">
-            <div className="glass-panel reveal max-w-xl p-8 sm:p-10">
-              <h2 className="font-heading text-4xl text-balance sm:text-5xl">{text.contactBand}</h2>
+      <section className="site-wrap section-space">
+        <div className="relative overflow-hidden rounded-[28px]">
+          <AnimatedImage src="/media/prostor-razgovor.jpg" alt={roomAlt} position="object-[center_60%]" className="aspect-[16/10] min-h-56 lg:aspect-[21/8]" />
+          <span className="absolute inset-0 bg-gradient-to-r from-[#241f1c]/45 to-transparent" />
+          <div className="absolute inset-0 flex items-end p-4 sm:p-6">
+            <GlassPanel onPhoto className="max-w-lg p-5 sm:p-6">
+              <SectionHeading>{text.contactBand}</SectionHeading>
               {contactPage ? (
-                <a href={publicPath(contactPage)} className="mt-8 inline-flex h-11 items-center rounded-full bg-[#2f4a38] px-5 text-[#f6f1e8] transition-colors duration-500 hover:bg-[#243c2d]">
-                  {text.contactCta}
-                </a>
+                <div className="mt-4">
+                  <GlassButton href={publicPath(contactPage)}>{text.contactCta}</GlassButton>
+                </div>
               ) : null}
-            </div>
+            </GlassPanel>
           </div>
         </div>
       </section>
@@ -215,53 +217,82 @@ function TherapistMark({
         [text.memberships, profile.memberships],
       ].filter(([, value]) => value.trim())
     : [];
-  const englishBlocks = serbian ? [] : profileBlocks(therapistPage);
+  const english = serbian ? { bio: "", fields: [] as [string, string][] } : englishProfile(therapistPage);
+  const lead = profile.name
+    ? serbian
+      ? "Ja sam Tiana Mladenović, telesna psihoterapeutkinja pod supervizijom."
+      : "I am Tiana Mladenović, a body psychotherapist under supervision."
+    : profile.bio || text.therapistEmpty;
+  const bio = serbian ? withoutLead(profile.bio, lead) : withoutLead(english.bio, lead);
+  const cards = serbian ? fields : english.fields;
   const portraitAlt = serbian ? profile.portraitAlt || profile.name || text.therapistTitle : "Portrait of Tiana Mladenović.";
   return (
-    <section className="site-wrap py-24 lg:py-32">
-      <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
-        <div className="relative size-[min(22rem,78vw)]">
-          <span className="absolute -inset-4 rounded-full border border-[#6d8668]/35" aria-hidden="true" />
-          <span className="absolute -inset-8 rounded-full border border-[#2f4a38]/15" aria-hidden="true" />
-          <span className="absolute -top-1 right-6 size-2 rounded-full bg-[#6d8668]/70" aria-hidden="true" />
-          {profile.portrait ? (
-            <img src={profile.portrait} alt={portraitAlt} className="size-full rounded-full object-cover object-[center_18%] shadow-[0_18px_40px_rgba(36,31,28,0.12)]" />
-          ) : (
-            <img src={scenes.terapeut} alt={sceneAlt(page.locale, scenes.terapeut)} className="size-full rounded-full object-cover object-[center_40%]" />
-          )}
+    <section className="site-wrap section-space">
+      <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,0.38fr)_minmax(0,0.62fr)] lg:gap-10">
+        <div className="flex flex-col items-center text-center">
+          <div className="glass-surface relative grid size-[11.5rem] place-items-center rounded-full p-2 lg:size-[17rem]">
+            <span className="absolute -inset-2 rounded-full border border-[#6d8668]/35" aria-hidden="true" />
+            <span className="absolute -inset-4 rounded-full border border-[#2f4a38]/12" aria-hidden="true" />
+            {profile.portrait ? (
+              <img src={profile.portrait} alt={portraitAlt} className="size-full rounded-full object-cover object-[center_18%]" />
+            ) : (
+              <img src={scenes.terapeut} alt={sceneAlt(page.locale, scenes.terapeut)} className="size-full rounded-full object-cover object-[center_40%]" />
+            )}
+          </div>
+          <h2 className="mt-6 font-heading text-[clamp(2rem,1.4rem+1.5vw,3rem)] text-balance">{profile.name || text.therapistTitle}</h2>
+          <p className="mt-2 max-w-sm text-base leading-7">{lead}</p>
+          {therapistPage ? (
+            <div className="mt-4">
+              <GlassButton href={publicPath(therapistPage)} variant="outline">
+                {text.meet}
+              </GlassButton>
+            </div>
+          ) : null}
         </div>
-        <h2 className="mt-12 font-heading text-5xl text-balance sm:text-6xl">{profile.name || text.therapistTitle}</h2>
-        <p className="mt-4 max-w-xl text-lg leading-8">
-          {profile.name
-            ? serbian
-              ? "Ja sam Tiana Mladenović, telesna psihoterapeutkinja pod supervizijom."
-              : "I am Tiana Mladenović, a body psychotherapist under supervision."
-            : profile.bio || text.therapistEmpty}
-        </p>
-        {therapistPage ? (
-          <a href={publicPath(therapistPage)} className="mt-8 inline-flex h-11 items-center rounded-full border border-[#2f4a38]/40 px-6 text-[#2f4a38] transition-colors duration-500 hover:bg-[#2f4a38] hover:text-[#f6f1e8]">
-            {text.meet}
-          </a>
-        ) : null}
+        <div>
+          <BioReveal locale={page.locale} text={bio} />
+          {cards.length > 0 ? (
+            <>
+              <div className="mt-5 hidden gap-3 lg:grid lg:grid-cols-2">
+                {cards.map(([label, value]) => (
+                  <GlassCard key={label}>
+                    <p className="text-xs tracking-[0.16em] text-[#5c564f] uppercase">{label}</p>
+                    <p className="mt-2 whitespace-pre-wrap text-sm leading-6">{value}</p>
+                  </GlassCard>
+                ))}
+              </div>
+              <div className="mt-5 grid gap-2 lg:hidden">
+                {cards.map(([label, value]) => (
+                  <details key={label} className="glass-surface px-4 py-2">
+                    <summary className="flex min-h-11 cursor-pointer list-none items-center text-xs tracking-[0.16em] text-[#5c564f] uppercase">{label}</summary>
+                    <p className="pb-2 whitespace-pre-wrap text-sm leading-6">{value}</p>
+                  </details>
+                ))}
+              </div>
+            </>
+          ) : null}
+        </div>
       </div>
-      {serbian && profile.bio ? <p className="mx-auto mt-14 max-w-2xl text-center text-lg leading-8">{profile.bio}</p> : null}
-      {fields.length > 0 ? (
-        <div className="mx-auto mt-14 grid max-w-4xl gap-10 sm:grid-cols-2">
-          {fields.map(([label, value]) => (
-            <section key={label}>
-              <h3 className="text-xs tracking-[0.18em] text-[#5c564f] uppercase">{label}</h3>
-              <p className="mt-3 whitespace-pre-wrap leading-7">{value}</p>
-            </section>
-          ))}
-        </div>
-      ) : null}
-      {englishBlocks.length > 0 ? (
-        <div className="mx-auto mt-14 max-w-2xl text-left">
-          <Blocks blocks={englishBlocks} locale="en" />
-        </div>
-      ) : null}
     </section>
   );
+}
+
+function withoutLead(bio: string, lead: string) {
+  const trimmed = bio.trim();
+  if (trimmed.startsWith(lead)) return trimmed.slice(lead.length).trim();
+  return trimmed;
+}
+
+function englishProfile(page: Page | undefined) {
+  const blocks = profileBlocks(page);
+  const bioBlock = blocks.find((block) => block.type === "text");
+  const fields: [string, string][] = [];
+  for (let index = 0; index < blocks.length; index += 1) {
+    const block = blocks[index];
+    const next = blocks[index + 1];
+    if (block?.type === "heading" && next?.type === "text") fields.push([block.text, next.markdown]);
+  }
+  return { bio: bioBlock && bioBlock.type === "text" ? bioBlock.markdown : "", fields };
 }
 
 function profileBlocks(page: Page | undefined) {
@@ -282,35 +313,55 @@ function ApproachRows({
   site: Site;
   locale: Page["locale"];
 }) {
-  const shapes = ["shape-arch", "shape-oval", "shape-wide"];
+  const topics = therapy.children.flatMap((child) => {
+    const linked = site.pages.find((item) => item.id === child.pageId);
+    const frame = sceneFor(linked?.translationKey ?? "therapy");
+    if (!child.href) return [];
+    return [{
+      id: child.id,
+      href: child.href,
+      label: child.label,
+      description: publicBlurb(linked?.seoDescription),
+      image: frame.src,
+      alt: sceneAlt(locale, frame.src),
+    }];
+  });
   return (
-    <section className="py-8 lg:py-16">
-      <div className="site-wrap">
-        <h2 className="text-center font-heading text-4xl text-balance sm:text-5xl lg:text-[3.25rem]">{text.topicsTitle}</h2>
-      </div>
-      <div className="mt-8">
-        {therapy.children.map((child, index) => {
-          const linked = site.pages.find((item) => item.id === child.pageId);
-          const frame = sceneFor(linked?.translationKey ?? "therapy");
-          const shape = shapes[index % shapes.length];
-          return (
-            <article key={child.id} className="site-wrap grid items-center gap-8 py-10 lg:grid-cols-2 lg:gap-16 lg:py-16">
-              <div className={`motion-frame ${shape} ${index % 2 === 1 ? "lg:order-2" : ""}`}>
-                <img src={frame.src} alt={sceneAlt(locale, frame.src)} className={`motion-photo ${frame.position}`} />
-              </div>
-              <div className={index % 2 === 1 ? "lg:order-1" : ""}>
-                <Mark index={index} />
-                <h3 className="mt-4 font-heading text-4xl text-balance sm:text-5xl">{child.label}</h3>
-                {linked?.seoDescription ? <p className="mt-4 max-w-xl text-lg leading-8 text-[#3c3834]">{linked.seoDescription}</p> : null}
-                <a href={child.href ?? "#"} className="quiet-link mt-6 inline-block text-[#2f4a38]">
-                  {text.more}
-                </a>
-              </div>
-            </article>
-          );
-        })}
+    <section className="site-wrap section-space">
+      <SectionHeading>{text.topicsTitle}</SectionHeading>
+      <div className="mt-5">
+        <TopicBrowser locale={locale} topics={topics} allHref={therapy.href} />
       </div>
     </section>
+  );
+}
+
+function ModeGrid({ modes }: { modes: string[] }) {
+  return (
+    <ul className="mb-5 grid grid-cols-2 gap-2">
+      {modes.map((mode, index) => (
+        <li key={mode}>
+          <GlassCard className="flex min-h-14 items-center gap-2 text-sm">
+            <ModeIcon index={index} />
+            {mode}
+          </GlassCard>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function ModeIcon({ index }: { index: number }) {
+  const paths = [
+    "M16 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8ZM9 24c1-4 3.5-6 7-6s6 2 7 6",
+    "M11 10a3 3 0 1 1 0 6 3 3 0 0 1 0-6ZM21 10a3 3 0 1 1 0 6 3 3 0 0 1 0-6ZM6 24c.8-3.2 2.6-5 5-5s4.2 1.8 5 5M16 24c.8-3.2 2.6-5 5-5s4.2 1.8 5 5",
+    "M7 10h18v12H7zM12 24h8",
+    "M8 22V12l8-5 8 5v10",
+  ];
+  return (
+    <svg viewBox="0 0 32 32" className="size-5 shrink-0 text-[#2f4a38]" aria-hidden="true">
+      <path d={paths[index] ?? paths[0]} fill="none" stroke="currentColor" strokeWidth="1.3" />
+    </svg>
   );
 }
 
@@ -347,19 +398,11 @@ function UseBand({ site, locale }: { site: Site; locale: Page["locale"] }) {
   const list = page.blocks.find((block) => block.type === "text" && !block.hidden && block.markdown.includes("\n- "));
   const items = list && list.type === "text" ? list.markdown.split("\n").filter((line) => line.startsWith("- ")).map((line) => line.slice(2)) : [];
   return (
-    <section className="site-wrap py-20 lg:py-28">
-      <h2 className="max-w-3xl font-heading text-4xl text-balance sm:text-5xl lg:text-[3.25rem]">{page.title}</h2>
-      {intro && intro.type === "text" ? <p className="mt-6 max-w-2xl text-lg leading-8">{intro.markdown}</p> : null}
-      {items.length > 0 ? (
-        <ul className="mt-10 grid gap-x-12 gap-y-3 sm:grid-cols-2">
-          {items.map((item) => (
-            <li key={item} className="border-t border-[#241f1c]/10 py-3 leading-7">
-              {item}
-            </li>
-          ))}
-        </ul>
-      ) : null}
-      <a href={publicPath(page)} className="quiet-link mt-8 inline-block text-[#2f4a38]">
+    <section className="site-wrap section-space">
+      <SectionHeading className="max-w-3xl">{page.title}</SectionHeading>
+      {intro && intro.type === "text" ? <p className="mt-3 max-w-2xl text-base leading-7 lg:text-lg lg:leading-8">{intro.markdown}</p> : null}
+      {items.length > 0 ? <AreaList locale={locale} items={items} /> : null}
+      <a href={publicPath(page)} className="quiet-link mt-4 inline-flex min-h-11 items-center text-[#2f4a38]">
         {copy(locale).more}
       </a>
     </section>
@@ -369,20 +412,32 @@ function UseBand({ site, locale }: { site: Site; locale: Page["locale"] }) {
 function ProcessBand({ site, locale }: { site: Site; locale: Page["locale"] }) {
   const page = site.pages.find((item) => item.locale === locale && item.translationKey === "method" && item.status === "published");
   if (!page) return null;
+  const text = copy(locale);
   const paragraphs = page.blocks.filter((block) => block.type === "text" && !block.hidden);
+  const modes = [text.individual, text.group, text.online, text.inPerson];
   return (
-    <section className="grid min-w-0 items-center gap-10 py-8 lg:grid-cols-[1.1fr_0.9fr] lg:py-4">
-      <div className="motion-frame shape-wide fade-bottom mx-5 w-full min-w-0 max-w-[calc(100%-2.5rem)] sm:mx-8 sm:max-w-[calc(100%-4rem)] lg:mx-0 lg:ml-[max(1rem,calc((100vw-1200px)/2))] lg:max-w-none">
-        <img src={scenes.prag} alt={sceneAlt(locale, scenes.prag)} className="motion-photo" />
-      </div>
-      <div className="site-wrap lg:px-0 lg:pr-[max(2rem,calc((100vw-1200px)/2+2rem))]">
-        <h2 className="font-heading text-4xl text-balance sm:text-5xl lg:text-[3.25rem]">{page.title}</h2>
-        <div className="mt-6 max-w-xl space-y-4 text-lg leading-8">
-          {paragraphs.map((block) => (block.type === "text" ? <p key={block.id}>{block.markdown}</p> : null))}
+    <section className="site-wrap section-space">
+      <div className="grid items-start gap-5 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-8">
+        <AnimatedImage src={scenes.prag} alt={sceneAlt(locale, scenes.prag)} className="aspect-[16/10] rounded-[24px] lg:rounded-[28px]" />
+        <div>
+          <SectionHeading>{page.title}</SectionHeading>
+          <ul className="mt-4 grid grid-cols-2 gap-2">
+            {modes.map((mode, index) => (
+              <li key={mode}>
+                <GlassCard className="flex min-h-14 items-center gap-2 text-sm">
+                  <ModeIcon index={index} />
+                  {mode}
+                </GlassCard>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-4 space-y-3 text-base leading-7">
+            {paragraphs.slice(1).map((block) => (block.type === "text" ? <p key={block.id}>{block.markdown}</p> : null))}
+          </div>
+          <a href={publicPath(page)} className="quiet-link mt-3 inline-flex min-h-11 items-center text-[#2f4a38]">
+            {text.more}
+          </a>
         </div>
-        <a href={publicPath(page)} className="quiet-link mt-6 inline-block text-[#2f4a38]">
-          {copy(locale).more}
-        </a>
       </div>
     </section>
   );
@@ -392,15 +447,12 @@ function HeroMarks({ sections, className }: { sections: { title: string | null }
   const marks = sections.filter((section) => section.title).slice(0, 3);
   if (marks.length === 0) return null;
   return (
-    <ul className={`${className} flex-wrap items-start`}>
+    <ul className={`${className} glass-surface w-full items-stretch justify-between gap-1 px-2 py-2`}>
       {marks.map((mark, index) => (
-        <li key={mark.title} className="flex items-start">
-          {index > 0 ? <span className="mx-3 mt-4 h-12 w-px bg-[#241f1c]/15" aria-hidden="true" /> : null}
-          <a href={`#tema-${index}`} className="flex w-[6.25rem] flex-col items-center gap-3 text-center sm:w-28">
-            <span className="flex size-14 items-center justify-center rounded-full border border-[#241f1c]/15">
-              <Mark index={index} />
-            </span>
-            <span className="text-[0.62rem] leading-4 tracking-[0.14em] text-[#5c564f] uppercase">{mark.title}</span>
+        <li key={mark.title} className="min-w-0 flex-1">
+          <a href={`#tema-${index}`} className="flex min-h-16 flex-col items-center justify-center gap-1 px-1 text-center">
+            <Mark index={index} />
+            <span className="text-[0.68rem] leading-4 text-[#5c564f]">{mark.title}</span>
           </a>
         </li>
       ))}
@@ -421,67 +473,32 @@ function HomeBeat({
   const title = section.title ? (
     <EditorialHeading as="h2" text={section.title} className="font-heading text-balance text-4xl sm:text-5xl lg:text-[3.25rem]" />
   ) : null;
-  if (index % 4 === 0) {
-    return (
-      <section id={`tema-${index}`} className="site-wrap py-24 text-center lg:py-36">
-        <div className="reveal mx-auto max-w-3xl">
-          {title}
-          <div className="mx-auto mt-8 max-w-2xl text-left sm:text-center">
-            <Blocks blocks={section.blocks} locale={locale} />
-          </div>
-        </div>
-      </section>
-    );
-  }
-  if (index % 4 === 1) {
-    return (
-      <section id={`tema-${index}`} className="relative min-h-[78vh]">
-        <div className="motion-frame absolute inset-0">
-          <img src={frame} alt={sceneAlt(locale, frame)} className="motion-photo" />
-          <span className="absolute inset-0 bg-[#241f1c]/25" />
-        </div>
-        <div className="relative flex min-h-[78vh] items-center">
-          <div className="site-wrap">
-            <div className="glass-panel reveal max-w-xl p-8 sm:p-12">
+  const photoLeft = index % 2 === 1;
+  return (
+    <section id={`tema-${index}`} className="site-wrap section-space">
+      <div className={`grid items-center gap-4 lg:grid-cols-2 lg:gap-8 ${photoLeft ? "" : ""}`}>
+        <AnimatedImage
+          src={frame}
+          alt={sceneAlt(locale, frame)}
+          className={`aspect-[4/3] rounded-[24px] lg:aspect-[16/10] lg:rounded-[28px] ${photoLeft ? "lg:order-1" : "lg:order-2"}`}
+        />
+        <div className={`reveal ${photoLeft ? "lg:order-2" : "lg:order-1"}`}>
+          {index % 4 === 1 ? (
+            <GlassPanel className="p-5 sm:p-6">
               {title}
-              <div className="mt-6">
+              <div className="mt-3 text-base leading-7">
+                <Blocks blocks={section.blocks} locale={locale} />
+              </div>
+            </GlassPanel>
+          ) : (
+            <div>
+              {title}
+              <div className="mt-3 text-base leading-7">
                 <Blocks blocks={section.blocks} locale={locale} />
               </div>
             </div>
-          </div>
+          )}
         </div>
-      </section>
-    );
-  }
-  if (index % 4 === 2) {
-    return (
-      <section id={`tema-${index}`} className="grid items-center gap-10 py-20 lg:grid-cols-12 lg:py-28">
-        <div className="px-5 py-4 sm:px-10 lg:col-span-6 lg:col-start-7 lg:row-start-1 lg:py-24 lg:pr-[max(2rem,calc((100vw-1200px)/2+2rem))] lg:pl-10">
-          <div className="reveal max-w-xl">
-            {title}
-            <div className="mt-6">
-              <Blocks blocks={section.blocks} locale={locale} />
-            </div>
-          </div>
-        </div>
-        <div className="motion-frame mx-5 min-h-[70vw] sm:mx-8 lg:col-span-5 lg:col-start-1 lg:row-start-1 lg:mx-0 lg:min-h-[78vh]">
-          <img src={frame} alt={sceneAlt(locale, frame)} className="motion-photo object-[center_30%]" />
-        </div>
-      </section>
-    );
-  }
-  return (
-    <section id={`tema-${index}`} className="grid items-center gap-12 py-16 lg:grid-cols-[minmax(0,0.85fr)_1.15fr] lg:py-8">
-      <div className="hero-copy">
-        <div className="reveal max-w-xl">
-          {title}
-          <div className="mt-6">
-            <Blocks blocks={section.blocks} locale={locale} />
-          </div>
-        </div>
-      </div>
-      <div className="motion-frame min-h-[58vw] lg:min-h-[74vh]">
-        <img src={frame} alt={sceneAlt(locale, frame)} className="motion-photo" />
       </div>
     </section>
   );
@@ -493,40 +510,43 @@ function Index({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) 
   const frame = sceneFor(page.translationKey);
   return (
     <div>
-      <header className="relative min-h-[62vh]">
+      <header className="relative min-h-[34vh] lg:min-h-[40vh]">
         <div className="motion-frame fade-bottom absolute inset-0">
           <img src={frame.src} alt={sceneAlt(page.locale, frame.src)} className={`motion-photo ${frame.position}`} />
           <span className="absolute inset-0 bg-[#241f1c]/20" />
         </div>
-        <div className="relative flex min-h-[62vh] items-end">
-          <div className="site-wrap pb-12 pt-32">
-            <div className="glass-panel reveal max-w-xl p-8 sm:p-10">
-              <h1 className="font-heading text-5xl text-balance sm:text-6xl">{page.title}</h1>
+        <div className="relative flex min-h-[34vh] items-end lg:min-h-[40vh]">
+          <div className="site-wrap pt-28 pb-8">
+            <div className="glass-on-photo reveal max-w-xl p-5 sm:p-7">
+              <h1 className="font-heading text-4xl text-balance sm:text-5xl">{page.title}</h1>
             </div>
           </div>
         </div>
       </header>
-      <div className="site-wrap py-16 lg:py-24">
+      <div className="site-wrap py-8 lg:py-12">
         <div className="ml-auto max-w-2xl">
           <Blocks blocks={visible(page.blocks)} locale={page.locale} />
         </div>
         {children.length > 0 ? (
-          <ol className="mx-auto mt-16 max-w-3xl space-y-10">
-            {children.map((child, index) => {
-              const linked = site.pages.find((entry) => entry.id === child.pageId);
-              return (
-                <li key={child.id}>
-                  <a className="group grid gap-3 sm:grid-cols-[4.5rem_1fr]" href={child.href ?? "#"}>
-                    <span className="font-heading text-2xl text-[#6d8668]">{String(index + 1).padStart(2, "0")}</span>
-                    <span>
-                      <span className="block font-heading text-3xl transition-colors duration-500 group-hover:text-[#2f4a38]">{child.label}</span>
-                      {linked?.seoDescription ? <span className="mt-2 block text-sm leading-6 text-[#5c564f]">{linked.seoDescription}</span> : null}
-                    </span>
-                  </a>
-                </li>
-              );
-            })}
-          </ol>
+          <div className="mt-8">
+            <TopicBrowser
+              locale={page.locale}
+              allHref={null}
+              topics={children.flatMap((child) => {
+                const linked = site.pages.find((entry) => entry.id === child.pageId);
+                const frame = sceneFor(linked?.translationKey ?? "therapy");
+                if (!child.href) return [];
+                return [{
+                  id: child.id,
+                  href: child.href,
+                  label: child.label,
+                  description: publicBlurb(linked?.seoDescription),
+                  image: frame.src,
+                  alt: sceneAlt(page.locale, frame.src),
+                }];
+              })}
+            />
+          </div>
         ) : null}
       </div>
     </div>
@@ -547,8 +567,8 @@ function Therapist({ page, site }: { page: Page; site: Site }) {
     : [];
   return (
     <div>
-      <div className="site-wrap grid items-center gap-12 pt-28 pb-8 lg:grid-cols-[minmax(0,0.8fr)_1.2fr] lg:pt-36">
-        <div className="relative mx-auto size-[min(24rem,72vw)]">
+      <div className="site-wrap grid items-center gap-6 pt-28 pb-6 lg:grid-cols-[minmax(0,0.8fr)_1.2fr] lg:pt-32">
+        <div className="relative mx-auto size-[min(18rem,58vw)]">
           <span className="absolute -inset-4 rounded-full border border-[#6d8668]/35" aria-hidden="true" />
           <span className="absolute -inset-8 rounded-full border border-[#2f4a38]/15" aria-hidden="true" />
           {profile.portrait ? (
@@ -565,16 +585,16 @@ function Therapist({ page, site }: { page: Page; site: Site }) {
           {serbian && profile.bio ? <p className="mt-6 max-w-xl text-lg leading-8">{profile.bio}</p> : null}
         </div>
       </div>
-      <div className="site-wrap py-16 lg:py-24">
-        <div className="max-w-3xl space-y-12">
+      <div className="site-wrap py-8 lg:py-12">
+        <div className="grid gap-3 md:grid-cols-2">
           {fields.map(([label, value]) => (
-            <section key={label}>
+            <GlassCard key={label}>
               <h2 className="text-xs tracking-[0.18em] text-[#5c564f] uppercase">{label}</h2>
-              <p className="mt-3 whitespace-pre-wrap text-lg leading-8">{value}</p>
-            </section>
+              <p className="mt-2 whitespace-pre-wrap text-base leading-7">{value}</p>
+            </GlassCard>
           ))}
         </div>
-        <div className="mt-16 max-w-2xl">
+        <div className="mt-8 max-w-2xl">
           <Blocks blocks={visible(page.blocks)} locale={page.locale} />
         </div>
       </div>
@@ -586,15 +606,15 @@ function Contact({ page, site }: { page: Page; site: Site }) {
   const text = copy(page.locale);
   return (
     <div>
-      <header className="relative min-h-[52vh]">
+      <header className="relative min-h-[32vh] lg:min-h-[38vh]">
         <div className="motion-frame absolute inset-0">
           <img src="/media/prostor-razgovor.jpg" alt={page.locale === "sr" ? "Dnevna soba u večernjem svetlu, sa narandžastom foteljom i sivom garniturom." : "An evening living room with an orange armchair and a grey sofa."} className="motion-photo object-[center_55%]" />
           <span className="absolute inset-0 bg-[#241f1c]/28" />
         </div>
-        <div className="relative flex min-h-[52vh] items-end">
-          <div className="site-wrap pb-10 pt-28">
-            <div className="glass-panel max-w-lg p-8">
-              <h1 className="font-heading text-5xl sm:text-6xl">{page.title}</h1>
+        <div className="relative flex min-h-[32vh] items-end lg:min-h-[38vh]">
+          <div className="site-wrap pt-28 pb-8">
+            <div className="glass-on-photo max-w-lg p-5 sm:p-7">
+              <h1 className="font-heading text-4xl sm:text-5xl">{page.title}</h1>
               <div className="mt-4 max-w-md">
                 <Blocks blocks={visible(page.blocks)} locale={page.locale} />
               </div>
@@ -602,7 +622,7 @@ function Contact({ page, site }: { page: Page; site: Site }) {
           </div>
         </div>
       </header>
-      <div className="site-wrap grid gap-16 py-16 lg:grid-cols-12 lg:py-24">
+      <div className="site-wrap grid gap-8 py-8 lg:grid-cols-12 lg:py-12">
       <div className="lg:col-span-5">
         <dl className="space-y-8">
           <div>
@@ -617,7 +637,7 @@ function Contact({ page, site }: { page: Page; site: Site }) {
             <div>
               <dt className="text-xs tracking-[0.16em] text-[#5c564f] uppercase">{text.phoneLabel}</dt>
               <dd className="mt-1">
-                <a href={`tel:${site.settings.phone}`}>{site.settings.phone}</a>
+                <a href={`tel:${phoneHref(site.settings.phone)}`}>{site.settings.phone}</a>
               </dd>
             </div>
           ) : null}
@@ -630,7 +650,7 @@ function Contact({ page, site }: { page: Page; site: Site }) {
           <MapPanel settings={site.settings} locale={page.locale} />
         </div>
       </div>
-      <div className="lg:col-span-6 lg:col-start-7">
+      <div className="max-lg:pr-[4.75rem] lg:col-span-6 lg:col-start-7">
         <ContactForm locale={page.locale} notice={site.settings.privacyNoticeApproved ? site.settings.privacyNotice : ""} />
       </div>
       </div>
@@ -641,21 +661,29 @@ function Contact({ page, site }: { page: Page; site: Site }) {
 function Article({ page }: { page: Page }) {
   const frame = sceneFor(page.translationKey);
   const cinematic = page.template !== "legal" && page.title.length <= 36;
+  const blocks = visible(page.blocks);
+  const list = page.translationKey === "use" ? blocks.find((block) => block.type === "text" && block.markdown.includes("\n- ")) : undefined;
+  const items = list && list.type === "text" ? list.markdown.split("\n").filter((line) => line.startsWith("- ")).map((line) => line.slice(2)) : [];
+  const body = list ? blocks.filter((block) => block.id !== list.id) : blocks;
+  const text = copy(page.locale);
+  const modes = page.translationKey === "method" ? [text.individual, text.group, text.online, text.inPerson] : [];
   if (!cinematic) {
     return (
       <div>
-        <header className="site-wrap pt-28 pb-10 lg:pt-36 lg:pb-14">
+        <header className="site-wrap pt-28 pb-6 lg:pt-32 lg:pb-8">
           <h1 className="max-w-4xl font-heading text-4xl leading-tight text-balance sm:text-5xl lg:text-6xl">{page.title}</h1>
         </header>
         {page.template !== "legal" ? (
-          <div className="motion-frame h-[46vh] min-h-64 sm:h-[58vh]">
+          <div className="motion-frame mx-[1.125rem] aspect-[16/10] rounded-[24px] sm:mx-8 lg:mx-auto lg:max-w-[1240px] lg:rounded-[28px]">
             <img src={frame.src} alt={sceneAlt(page.locale, frame.src)} className={`motion-photo ${frame.position}`} />
             <span className="absolute inset-0 bg-[#241f1c]/15" />
           </div>
         ) : null}
-        <div className="site-wrap py-16 lg:py-24">
+        <div className="site-wrap py-8 lg:py-12">
           <div className="max-w-2xl lg:ml-[8%]">
-            <Blocks blocks={visible(page.blocks)} locale={page.locale} />
+            {modes.length > 0 ? <ModeGrid modes={modes} /> : null}
+            <Blocks blocks={body} locale={page.locale} />
+            {items.length > 0 ? <AreaList locale={page.locale} items={items} /> : null}
           </div>
         </div>
       </div>
@@ -663,26 +691,35 @@ function Article({ page }: { page: Page }) {
   }
   return (
     <div>
-      <header className="relative min-h-[68vh]">
+      <header className="relative min-h-[34vh] lg:min-h-[40vh]">
         <div className="motion-frame fade-bottom absolute inset-0">
           <img src={frame.src} alt={sceneAlt(page.locale, frame.src)} className={`motion-photo ${frame.position}`} />
           <span className="absolute inset-0 bg-[#241f1c]/22" />
         </div>
-        <div className="relative flex min-h-[68vh] items-end">
-          <div className="site-wrap pb-12 pt-32">
-            <div className="glass-panel reveal max-w-xl p-8 sm:p-10">
-              <h1 className="font-heading text-4xl text-balance sm:text-6xl">{page.title}</h1>
+        <div className="relative flex min-h-[34vh] items-end lg:min-h-[40vh]">
+          <div className="site-wrap pt-28 pb-8">
+            <div className="glass-on-photo reveal max-w-xl p-5 sm:p-7">
+              <h1 className="font-heading text-4xl text-balance sm:text-5xl">{page.title}</h1>
             </div>
           </div>
         </div>
       </header>
-      <div className="site-wrap py-16 lg:py-24">
+      <div className="site-wrap py-8 lg:py-12">
         <div className="ml-auto max-w-2xl">
-          <Blocks blocks={visible(page.blocks)} locale={page.locale} />
+          {modes.length > 0 ? <ModeGrid modes={modes} /> : null}
+          <Blocks blocks={body} locale={page.locale} />
+          {items.length > 0 ? <AreaList locale={page.locale} items={items} /> : null}
         </div>
       </div>
     </div>
   );
+}
+
+function phoneHref(phone: string) {
+  const digits = phone.replace(/\D/g, "");
+  if (digits.startsWith("381")) return `+${digits}`;
+  if (digits.startsWith("0")) return `+381${digits.slice(1)}`;
+  return digits ? `+${digits}` : phone;
 }
 
 function group(blocks: Block[]) {

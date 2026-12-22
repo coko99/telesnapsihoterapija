@@ -160,6 +160,12 @@ export const settingsSchema = z.object({
     analyticsProvider: z.enum(["none", "plausible"]),
     analyticsDomain: z.string().max(120),
   }),
+  channels: z
+    .object({
+      whatsapp: z.boolean(),
+      viber: z.boolean(),
+    })
+    .default({ whatsapp: false, viber: false }),
 });
 
 export const mediaItemSchema = z.object({

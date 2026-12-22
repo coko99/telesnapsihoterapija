@@ -151,15 +151,98 @@ h2 {
 
 .site-wrap {
   box-sizing: border-box;
-  width: min(1200px, 100%);
+  width: min(1240px, 100%);
   margin-inline: auto;
-  padding-inline: 1rem;
+  padding-inline: 1.125rem;
 }
 
 @media (min-width: 768px) {
   .site-wrap {
     padding-inline: 2rem;
   }
+}
+
+.section-space {
+  padding-block: 1.25rem;
+}
+
+@media (min-width: 1024px) {
+  .section-space {
+    padding-block: 2.25rem;
+  }
+}
+
+.glass-surface {
+  background: rgba(255, 252, 248, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 28px;
+  box-shadow:
+    0 8px 32px rgba(45, 55, 45, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+@supports ((backdrop-filter: blur(20px)) or (-webkit-backdrop-filter: blur(20px))) {
+  .glass-surface {
+    background: rgba(255, 255, 255, 0.38);
+    -webkit-backdrop-filter: blur(20px) saturate(140%);
+    backdrop-filter: blur(20px) saturate(140%);
+  }
+}
+
+.glass-on-photo {
+  background: rgba(246, 241, 232, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 28px;
+  box-shadow: 0 8px 32px rgba(45, 55, 45, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+@supports ((backdrop-filter: blur(20px)) or (-webkit-backdrop-filter: blur(20px))) {
+  .glass-on-photo {
+    background: rgba(246, 241, 232, 0.62);
+    -webkit-backdrop-filter: blur(20px) saturate(140%);
+    backdrop-filter: blur(20px) saturate(140%);
+  }
+}
+
+.glass-solid {
+  background: rgba(255, 252, 248, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 28px;
+  box-shadow: 0 8px 32px rgba(45, 55, 45, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  backdrop-filter: blur(20px) saturate(140%);
+}
+
+body:has(#mobilni-meni) .contact-fab {
+  display: none;
+}
+
+.contact-panel {
+  animation: rise 0.32s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+.hero-title {
+  font-size: clamp(1.7rem, 1.15rem + 2.4vw, 3.15rem);
+  line-height: 1.12;
+  hyphens: manual;
+}
+
+.topic-track {
+  display: flex;
+  gap: 0.75rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 0.5rem;
+  scrollbar-width: none;
+}
+
+.topic-track::-webkit-scrollbar {
+  display: none;
+}
+
+.topic-card {
+  scroll-snap-align: start;
+  flex: 0 0 86%;
 }
 
 .photo-land {
@@ -307,8 +390,8 @@ h2 {
 
 @media (hover: hover) {
   .motion-frame:hover > .motion-photo {
-    transform: scale(1.08);
-    transition: transform 1.2s cubic-bezier(0.22, 0.61, 0.36, 1);
+    transform: scale(1.04);
+    transition: transform 0.45s cubic-bezier(0.22, 0.61, 0.36, 1);
   }
 
   .quiet-link {
@@ -355,8 +438,8 @@ h2 {
 
 @keyframes rise {
   from {
-    opacity: 0;
-    transform: translateY(12px);
+    opacity: 1;
+    transform: translateY(16px);
   }
   to {
     opacity: 1;

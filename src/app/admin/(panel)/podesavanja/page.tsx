@@ -107,6 +107,14 @@ export default function SettingsPage() {
           </select>
         </label>
         <Field label="Domen analitike" value={settings.integrations.analyticsDomain} onChange={(value) => setSettings({ ...settings, integrations: { ...settings.integrations, analyticsDomain: value } })} />
+        <label className="flex items-center gap-2 text-sm">
+          <input type="checkbox" checked={settings.channels.whatsapp} onChange={(event) => setSettings({ ...settings, channels: { ...settings.channels, whatsapp: event.target.checked } })} />
+          WhatsApp je potvrđen za ovaj broj
+        </label>
+        <label className="flex items-center gap-2 text-sm">
+          <input type="checkbox" checked={settings.channels.viber} onChange={(event) => setSettings({ ...settings, channels: { ...settings.channels, viber: event.target.checked } })} />
+          Viber je potvrđen za ovaj broj
+        </label>
         <label className="block text-sm">
           Nacrt obaveštenja uz formu
           <Textarea className="mt-1 bg-white/80" value={settings.privacyNotice} onChange={(event) => setSettings({ ...settings, privacyNotice: event.target.value })} />
