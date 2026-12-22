@@ -142,45 +142,54 @@ body {
 }
 
 html[data-palette="lavanda"] {
-  --paper: #ffffff;
-  --cream: #f6f1e8;
-  --lavender: #efeaf6;
-  --background: #ffffff;
+  --paper: #f3eef8;
+  --cream: #f7f1e6;
+  --lavender: #e4d8f2;
+  --background: #f3eef8;
   --card: #f7f1e6;
-  --muted: #f4f0f8;
-  --secondary: #efeaf6;
+  --muted: #ebe3f4;
+  --secondary: #e4d8f2;
+  --foreground: #2a2433;
 }
 
 html[data-palette="lavanda"] body {
   background:
-    radial-gradient(980px 460px at 100% -6%, rgba(214, 200, 232, 0.72), transparent 60%),
-    radial-gradient(820px 420px at -6% 24%, rgba(246, 241, 232, 0.98), transparent 56%),
-    #ffffff;
+    radial-gradient(1100px 520px at 100% -8%, rgba(176, 154, 210, 0.55), transparent 62%),
+    radial-gradient(900px 480px at -10% 18%, rgba(232, 214, 236, 0.9), transparent 58%),
+    radial-gradient(760px 420px at 70% 78%, rgba(246, 241, 232, 0.85), transparent 60%),
+    #f3eef8;
+  color: #2a2433;
 }
 
 html[data-palette="lavanda"] .glass-surface {
-  background: linear-gradient(180deg, rgba(239, 234, 246, 0.88), rgba(246, 241, 232, 0.82));
-  border-color: rgba(109, 95, 134, 0.22);
+  background: linear-gradient(165deg, rgba(255, 255, 255, 0.72), rgba(228, 216, 242, 0.55) 48%, rgba(247, 241, 230, 0.62));
+  border-color: rgba(255, 255, 255, 0.72);
   box-shadow:
-    0 8px 32px rgba(74, 62, 96, 0.08),
-    inset 0 1px 0 rgba(255, 255, 255, 0.86);
+    0 10px 36px rgba(92, 74, 122, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
 }
 
 @supports ((backdrop-filter: blur(20px)) or (-webkit-backdrop-filter: blur(20px))) {
   html[data-palette="lavanda"] .glass-surface {
-    background: linear-gradient(180deg, rgba(239, 234, 246, 0.7), rgba(246, 241, 232, 0.58));
+    background: linear-gradient(165deg, rgba(255, 255, 255, 0.42), rgba(228, 216, 242, 0.38) 50%, rgba(247, 241, 230, 0.4));
+    -webkit-backdrop-filter: blur(22px) saturate(150%);
+    backdrop-filter: blur(22px) saturate(150%);
   }
 }
 
 html[data-palette="lavanda"] .glass-on-photo,
 html[data-palette="lavanda"] .glass-solid,
 html[data-palette="lavanda"] .glass-panel {
-  background: rgba(246, 241, 232, 0.92);
-  border-color: rgba(109, 95, 134, 0.16);
+  background: linear-gradient(180deg, rgba(255, 252, 248, 0.82), rgba(236, 228, 246, 0.78));
+  border-color: rgba(255, 255, 255, 0.7);
 }
 
 html[data-palette="lavanda"] .hero-curve {
-  background: #ffffff;
+  background: #f3eef8;
+}
+
+html[data-palette="krem"] {
+  --paper: #f6f1e8;
 }
 
 h1,
@@ -525,7 +534,47 @@ body:has(#mobilni-meni) .contact-fab {
   outline-offset: 3px;
 }
 
+.marquee {
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 0.75rem;
+  animation: marquee-right 42s linear infinite;
+}
+
+.marquee:hover .marquee-track,
+.marquee:focus-within .marquee-track,
+.marquee[data-paused="true"] .marquee-track {
+  animation-play-state: paused;
+}
+
+.photo-soft > .motion-photo {
+  filter: blur(7px);
+  transform: scale(1.12);
+}
+
+@keyframes marquee-right {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+    transform: none;
+  }
+
+  .photo-soft > .motion-photo {
+    filter: none;
+  }
   *,
   *::before,
   *::after {

@@ -10,7 +10,7 @@ type Palette = "krem" | "lavanda";
 const listeners = new Set<() => void>();
 
 function currentPalette(): Palette {
-  return document.documentElement.dataset.palette === "lavanda" ? "lavanda" : "krem";
+  return document.documentElement.dataset.palette === "krem" ? "krem" : "lavanda";
 }
 
 function subscribe(listener: () => void) {
@@ -19,15 +19,14 @@ function subscribe(listener: () => void) {
 }
 
 function applyPalette(palette: Palette) {
-  if (palette === "lavanda") document.documentElement.dataset.palette = "lavanda";
-  else delete document.documentElement.dataset.palette;
+  document.documentElement.dataset.palette = palette;
   localStorage.setItem("tp-palette", palette);
   listeners.forEach((listener) => listener());
 }
 
 export function PaletteSwitch({ locale }: { locale: Locale }) {
   const text = copy(locale);
-  const palette = useSyncExternalStore(subscribe, currentPalette, () => "krem" as const);
+  const palette = useSyncExternalStore(subscribe, currentPalette, () => "lavanda" as const);
 
   return (
     <div className="flex flex-col items-start gap-2">

@@ -3,7 +3,7 @@ import { ViewTransition } from "react";
 import { Blocks } from "@/components/site/blocks";
 import { ContactForm } from "@/components/site/contact-form";
 import { AnimatedImage, GlassButton, GlassCard, GlassPanel, SectionHeading } from "@/components/site/glass";
-import { AreaList, BioReveal, TopicBrowser } from "@/components/site/home-interactive";
+import { AreaList, BioReveal, SoftMarquee, TopicBrowser } from "@/components/site/home-interactive";
 import { MapPanel } from "@/components/site/map-panel";
 import { sceneAlt, sceneFor, scenes } from "@/components/site/scenes";
 import { findNavItem } from "@/lib/content/nav";
@@ -138,6 +138,9 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
   const sections = group(visible(page.blocks));
   const href = heroButton && heroButton.type === "button" ? safeHref(heroButton.href) : null;
   const roomAlt = page.locale === "sr" ? "Dnevna soba u večernjem svetlu, sa narandžastom foteljom i sivom garniturom." : "An evening living room with an orange armchair and a grey sofa.";
+  const usePage = site.pages.find((item) => item.locale === page.locale && item.translationKey === "use" && item.status === "published");
+  const useList = usePage?.blocks.find((block) => block.type === "text" && !block.hidden && block.markdown.includes("\n- "));
+  const areaItems = useList && useList.type === "text" ? useList.markdown.split("\n").filter((line) => line.startsWith("- ")).map((line) => line.slice(2)) : [];
 
   return (
     <div>
@@ -164,6 +167,26 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
 
       <HeroMarks sections={sections} className="site-wrap flex pb-4 lg:hidden" />
 
+      <SoftMarquee locale={page.locale} items={areaItems} />
+
+      <section className="site-wrap section-space">
+        <div className="relative overflow-hidden rounded-[28px]">
+          <AnimatedImage src={scenes.ulaz} alt={sceneAlt(page.locale, scenes.ulaz)} className="photo-soft aspect-[16/10] min-h-64 lg:aspect-[21/8]" />
+          <span className="absolute inset-0 bg-[#2a2433]/28" />
+          <div className="absolute inset-0 flex items-end p-4 sm:items-center sm:p-8">
+            <GlassPanel onPhoto className="max-w-lg p-5 sm:p-7">
+              <SectionHeading>{text.startTitle}</SectionHeading>
+              <p className="mt-3 text-base leading-7">{text.startBody}</p>
+              {contactPage ? (
+                <div className="mt-4">
+                  <GlassButton href={publicPath(contactPage)}>{text.contactCta}</GlassButton>
+                </div>
+              ) : null}
+            </GlassPanel>
+          </div>
+        </div>
+      </section>
+
       {sections[0] ? <HomeBeat section={sections[0]} index={0} locale={page.locale} /> : null}
 
       <TherapistMark page={page} site={site} therapistPage={therapistPage} />
@@ -179,7 +202,7 @@ function Home({ page, site, nav }: { page: Page; site: Site; nav: NavItem[] }) {
 
       <section className="site-wrap section-space">
         <div className="relative overflow-hidden rounded-[28px]">
-          <AnimatedImage src="/media/prostor-razgovor.jpg" alt={roomAlt} position="object-[center_60%]" className="aspect-[16/10] min-h-56 lg:aspect-[21/8]" />
+          <AnimatedImage src="/media/prostor-razgovor.jpg" alt={roomAlt} position="object-[center_60%]" className="photo-soft aspect-[16/10] min-h-56 lg:aspect-[21/8]" />
           <span className="absolute inset-0 bg-gradient-to-r from-[#241f1c]/45 to-transparent" />
           <div className="absolute inset-0 flex items-end p-4 sm:p-6">
             <GlassPanel onPhoto className="max-w-lg p-5 sm:p-6">

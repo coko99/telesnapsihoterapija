@@ -28,11 +28,11 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="sr" className={`${outfit.variable} ${fraunces.variable} h-full antialiased`}>
+    <html lang="sr" data-palette="lavanda" className={`${outfit.variable} ${fraunces.variable} h-full antialiased`}>
       <body className="min-h-full font-sans text-foreground">
         <script
           dangerouslySetInnerHTML={{
-            __html: `try{if(localStorage.getItem("tp-palette")==="lavanda")document.documentElement.dataset.palette="lavanda"}catch(e){}`,
+            __html: `try{if(localStorage.getItem("tp-palette")!=="krem")document.documentElement.dataset.palette="lavanda"}catch(e){}`,
           }}
         />
         <Preloader />

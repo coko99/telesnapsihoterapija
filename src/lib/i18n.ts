@@ -81,6 +81,10 @@ export const ui = {
     palette: "Paleta",
     paletteCream: "Krem",
     paletteLavender: "Lavanda",
+    pauseMotion: "Zaustavi kretanje",
+    playMotion: "Pokreni kretanje",
+    startTitle: "Dođite onakvi kakvi jeste",
+    startBody: "Dovoljno je da dođete sa onim što trenutno jeste.",
   },
   en: {
     skip: "Skip to content",
@@ -162,6 +166,10 @@ export const ui = {
     palette: "Palette",
     paletteCream: "Cream",
     paletteLavender: "Lavender",
+    pauseMotion: "Pause movement",
+    playMotion: "Start movement",
+    startTitle: "Come as you are",
+    startBody: "It is enough to come with what you are at the moment.",
   },
 } as const;
 

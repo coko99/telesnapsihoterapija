@@ -140,6 +140,33 @@ function AreaItems({ items }: { items: string[] }) {
   );
 }
 
+export function SoftMarquee({ locale, items }: { locale: Locale; items: string[] }) {
+  const text = copy(locale);
+  const [paused, setPaused] = useState(false);
+  if (items.length === 0) return null;
+  const loop = [...items, ...items];
+  return (
+    <div className="marquee" data-paused={paused ? "true" : "false"}>
+      <div className="marquee-track py-1">
+        {loop.map((item, index) => (
+          <span key={`${item}-${index}`} aria-hidden={index >= items.length} className="glass-surface inline-flex min-h-12 items-center gap-2 px-4 text-sm text-[#2a2433]">
+            <svg viewBox="0 0 32 32" className="size-4 shrink-0 text-[#2f4a38]" aria-hidden="true">
+              <circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" strokeWidth="1.2" />
+              <path d="M10 17c2-4 4-6 6-6s4 2 6 6" fill="none" stroke="currentColor" strokeWidth="1.2" />
+            </svg>
+            {item}
+          </span>
+        ))}
+      </div>
+      <div className="site-wrap mt-3">
+        <button type="button" className="min-h-11 text-sm text-[#2f4a38]" aria-pressed={paused} onClick={() => setPaused((value) => !value)}>
+          {paused ? text.playMotion : text.pauseMotion}
+        </button>
+      </div>
+    </div>
+  );
+}
+
 export function AreaList({ locale, items }: { locale: Locale; items: string[] }) {
   const text = copy(locale);
   const [open, setOpen] = useState(false);
