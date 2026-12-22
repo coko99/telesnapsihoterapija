@@ -150,6 +150,34 @@ html[data-palette="lavanda"] {
   --muted: #ebe3f4;
   --secondary: #e4d8f2;
   --foreground: #2a2433;
+  --primary: #655484;
+  --primary-foreground: #f7f4fb;
+  --ring: #655484;
+}
+
+html[data-palette="lavanda"] .bg-\[\#2f4a38\] {
+  background-color: #655484;
+}
+
+html[data-palette="lavanda"] .hover\:bg-\[\#243c2d\]:hover {
+  background-color: #53436e;
+}
+
+html[data-palette="lavanda"] .text-\[\#2f4a38\],
+html[data-palette="lavanda"] .hover\:text-\[\#2f4a38\]:hover {
+  color: #5c4b78;
+}
+
+html[data-palette="lavanda"] .border-\[\#2f4a38\] {
+  border-color: #655484;
+}
+
+html[data-palette="lavanda"] .contact-fab > button {
+  box-shadow: 0 8px 24px rgba(101, 84, 132, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+html[data-palette="lavanda"] :focus-visible {
+  outline-color: #655484;
 }
 
 html[data-palette="lavanda"] body {
