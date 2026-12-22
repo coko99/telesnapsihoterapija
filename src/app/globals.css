@@ -49,6 +49,9 @@
 }
 
 :root {
+  --paper: #f6f1e8;
+  --cream: #f6f1e8;
+  --lavender: #efeaf6;
   --background: #f6f1e8;
   --foreground: #241f1c;
   --card: #fffcf8;
@@ -127,15 +130,57 @@
   html {
     @apply font-sans;
     color-scheme: light;
-    background: #f6f1e8;
+    background: var(--paper);
   }
 }
 
 body {
   min-height: 100vh;
   overflow-x: clip;
-  background: #f6f1e8;
+  background: var(--paper);
   color: #241f1c;
+}
+
+html[data-palette="lavanda"] {
+  --paper: #ffffff;
+  --cream: #f6f1e8;
+  --lavender: #efeaf6;
+  --background: #ffffff;
+  --card: #f7f1e6;
+  --muted: #f4f0f8;
+  --secondary: #efeaf6;
+}
+
+html[data-palette="lavanda"] body {
+  background:
+    radial-gradient(980px 460px at 100% -6%, rgba(214, 200, 232, 0.72), transparent 60%),
+    radial-gradient(820px 420px at -6% 24%, rgba(246, 241, 232, 0.98), transparent 56%),
+    #ffffff;
+}
+
+html[data-palette="lavanda"] .glass-surface {
+  background: linear-gradient(180deg, rgba(239, 234, 246, 0.88), rgba(246, 241, 232, 0.82));
+  border-color: rgba(109, 95, 134, 0.22);
+  box-shadow:
+    0 8px 32px rgba(74, 62, 96, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.86);
+}
+
+@supports ((backdrop-filter: blur(20px)) or (-webkit-backdrop-filter: blur(20px))) {
+  html[data-palette="lavanda"] .glass-surface {
+    background: linear-gradient(180deg, rgba(239, 234, 246, 0.7), rgba(246, 241, 232, 0.58));
+  }
+}
+
+html[data-palette="lavanda"] .glass-on-photo,
+html[data-palette="lavanda"] .glass-solid,
+html[data-palette="lavanda"] .glass-panel {
+  background: rgba(246, 241, 232, 0.92);
+  border-color: rgba(109, 95, 134, 0.16);
+}
+
+html[data-palette="lavanda"] .hero-curve {
+  background: #ffffff;
 }
 
 h1,
@@ -345,7 +390,7 @@ body:has(#mobilni-meni) .contact-fab {
     width: 24vw;
     height: 112%;
     pointer-events: none;
-    background: #f6f1e8;
+    background: var(--paper);
     border-radius: 0 48% 42% 0;
   }
 }

@@ -5,6 +5,7 @@ import type { Locale, NavItem, Page, Settings } from "@/lib/content/types";
 import { publicPath } from "@/lib/content/paths";
 
 import { useConsent } from "./consent";
+import { PaletteSwitch } from "./palette-switch";
 
 export function Footer({
   locale,
@@ -70,6 +71,7 @@ export function Footer({
               {text.cookieSettings}
             </button>
           ) : null}
+          <PaletteSwitch locale={locale} />
         </div>
       </div>
       {settings.partners.length > 0 ? (

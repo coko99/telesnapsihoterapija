@@ -30,6 +30,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="sr" className={`${outfit.variable} ${fraunces.variable} h-full antialiased`}>
       <body className="min-h-full font-sans text-foreground">
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{if(localStorage.getItem("tp-palette")==="lavanda")document.documentElement.dataset.palette="lavanda"}catch(e){}`,
+          }}
+        />
         <Preloader />
         {children}
       </body>

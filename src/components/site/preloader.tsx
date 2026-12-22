@@ -24,7 +24,7 @@ export function Preloader() {
       role="status"
       aria-live="polite"
       data-leave={phase === "leave" ? "true" : "false"}
-      className="fixed inset-0 z-[90] grid place-items-center bg-[#f6f1e8] transition-opacity duration-300 data-[leave=true]:pointer-events-none data-[leave=true]:opacity-0"
+      className="fixed inset-0 z-[90] grid place-items-center bg-[var(--paper)] transition-opacity duration-300 data-[leave=true]:pointer-events-none data-[leave=true]:opacity-0"
     >
       <p className="sr-only">Učitavanje</p>
       <div className="flex flex-col items-center gap-5">

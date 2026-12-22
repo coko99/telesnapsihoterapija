@@ -78,6 +78,9 @@ export const ui = {
     group: "Grupna terapija",
     online: "Online",
     inPerson: "Uživo",
+    palette: "Paleta",
+    paletteCream: "Krem",
+    paletteLavender: "Lavanda",
   },
   en: {
     skip: "Skip to content",
@@ -156,6 +159,9 @@ export const ui = {
     group: "Group therapy",
     online: "Online",
     inPerson: "In person",
+    palette: "Palette",
+    paletteCream: "Cream",
+    paletteLavender: "Lavender",
   },
 } as const;
 

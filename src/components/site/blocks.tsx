@@ -20,7 +20,7 @@ export function Blocks({ blocks, locale }: { blocks: Block[]; locale: Locale }) 
           return (
             <figure key={block.id} className="motion-frame relative my-10 aspect-[2/1] w-screen max-w-[100vw] ml-[calc(50%-50vw)] sm:aspect-[21/9]">
               <img src={block.src} alt={block.alt} className="motion-photo" />
-              {block.caption ? <figcaption className="absolute inset-x-0 bottom-0 bg-[#f6f1e8]/80 px-4 py-2 text-sm text-[#5c564f]">{block.caption}</figcaption> : null}
+              {block.caption ? <figcaption className="absolute inset-x-0 bottom-0 bg-[var(--paper)]/80 px-4 py-2 text-sm text-[#5c564f]">{block.caption}</figcaption> : null}
             </figure>
           );
         }
