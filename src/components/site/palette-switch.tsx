@@ -1,6 +1,6 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
+import { useEffect, useSyncExternalStore } from "react";
 
 import { copy } from "@/lib/i18n";
 import type { Locale } from "@/lib/content/types";
@@ -15,6 +15,9 @@ const swatch: Record<Palette, string> = {
   "lavanda-svetla": "linear-gradient(135deg, #f4eefb, #8a76a6)",
   lavanda: "linear-gradient(135deg, #e4d8f2, #655484)",
   "lavanda-jaka": "linear-gradient(135deg, #d9cceb, #4e3f6c)",
+  "bela-zelena": "linear-gradient(135deg, #ffffff, #2f4a38)",
+  "bela-lavanda": "linear-gradient(135deg, #ffffff, #655484)",
+  "bela-lavanda-jaka": "linear-gradient(135deg, #ffffff, #4e3f6c)",
 };
 
 function currentPalette(): Palette {
@@ -33,9 +36,21 @@ function applyPalette(palette: Palette) {
   listeners.forEach((listener) => listener());
 }
 
+function restorePalette() {
+  const stored = localStorage.getItem("tp-palette");
+  const palette = isPalette(stored) ? stored : defaultPalette;
+  if (document.documentElement.dataset.palette !== palette) {
+    document.documentElement.dataset.palette = palette;
+    listeners.forEach((listener) => listener());
+  }
+}
+
 export function PaletteSwitch({ locale }: { locale: Locale }) {
   const text = copy(locale);
   const palette = useSyncExternalStore(subscribe, currentPalette, () => defaultPalette);
+  useEffect(() => {
+    restorePalette();
+  }, []);
   const labels: Record<Palette, string> = {
     krem: text.paletteCream,
     "zelena-svetla": text.paletteGreenSoft,
@@ -43,6 +58,9 @@ export function PaletteSwitch({ locale }: { locale: Locale }) {
     "lavanda-svetla": text.paletteLavenderSoft,
     lavanda: text.paletteLavender,
     "lavanda-jaka": text.paletteLavenderStrong,
+    "bela-zelena": text.paletteWhiteGreen,
+    "bela-lavanda": text.paletteWhiteLavender,
+    "bela-lavanda-jaka": text.paletteWhiteLavenderStrong,
   };
 
   return (

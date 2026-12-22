@@ -141,6 +141,16 @@ body {
   color: #241f1c;
 }
 
+body.cookie-banner-open {
+  padding-bottom: 11.5rem;
+}
+
+@media (min-width: 640px) {
+  body.cookie-banner-open {
+    padding-bottom: 7.5rem;
+  }
+}
+
 html[data-palette="krem"] {
   --paper: #f6f1e8;
 }
@@ -255,77 +265,37 @@ html[data-palette="lavanda-jaka"] {
   --glass-solid: rgba(228, 218, 242, 0.82);
 }
 
-html[data-palette="zelena-svetla"] .bg-\[\#2f4a38\],
-html[data-palette="zelena-svetla"] .bg-primary,
-html[data-palette="zelena-jaka"] .bg-\[\#2f4a38\],
-html[data-palette="zelena-jaka"] .bg-primary,
-html[data-palette="lavanda-svetla"] .bg-\[\#2f4a38\],
-html[data-palette="lavanda-svetla"] .bg-primary,
-html[data-palette="lavanda"] .bg-\[\#2f4a38\],
-html[data-palette="lavanda"] .bg-primary,
-html[data-palette="lavanda-jaka"] .bg-\[\#2f4a38\],
-html[data-palette="lavanda-jaka"] .bg-primary {
+html:not([data-palette="krem"]) .bg-\[\#2f4a38\],
+html:not([data-palette="krem"]) .bg-primary {
   background-color: var(--btn-mid);
   background-image: linear-gradient(135deg, var(--btn-from) 0%, var(--btn-mid) 48%, var(--btn-to) 100%);
   color: #fff;
 }
 
-html[data-palette="zelena-svetla"] .hover\:bg-\[\#243c2d\]:hover,
-html[data-palette="zelena-svetla"] .hover\:bg-primary\/80:hover,
-html[data-palette="zelena-jaka"] .hover\:bg-\[\#243c2d\]:hover,
-html[data-palette="zelena-jaka"] .hover\:bg-primary\/80:hover,
-html[data-palette="lavanda-svetla"] .hover\:bg-\[\#243c2d\]:hover,
-html[data-palette="lavanda-svetla"] .hover\:bg-primary\/80:hover,
-html[data-palette="lavanda"] .hover\:bg-\[\#243c2d\]:hover,
-html[data-palette="lavanda"] .hover\:bg-primary\/80:hover,
-html[data-palette="lavanda-jaka"] .hover\:bg-\[\#243c2d\]:hover,
-html[data-palette="lavanda-jaka"] .hover\:bg-primary\/80:hover {
+html:not([data-palette="krem"]) .hover\:bg-\[\#243c2d\]:hover,
+html:not([data-palette="krem"]) .hover\:bg-primary\/80:hover {
   background-color: var(--btn-hover-mid);
   background-image: linear-gradient(135deg, var(--btn-hover-from) 0%, var(--btn-hover-mid) 48%, var(--btn-hover-to) 100%);
 }
 
-html[data-palette="zelena-svetla"] .text-\[\#2f4a38\],
-html[data-palette="zelena-svetla"] .hover\:text-\[\#2f4a38\]:hover,
-html[data-palette="zelena-jaka"] .text-\[\#2f4a38\],
-html[data-palette="zelena-jaka"] .hover\:text-\[\#2f4a38\]:hover,
-html[data-palette="lavanda-svetla"] .text-\[\#2f4a38\],
-html[data-palette="lavanda-svetla"] .hover\:text-\[\#2f4a38\]:hover,
-html[data-palette="lavanda"] .text-\[\#2f4a38\],
-html[data-palette="lavanda"] .hover\:text-\[\#2f4a38\]:hover,
-html[data-palette="lavanda-jaka"] .text-\[\#2f4a38\],
-html[data-palette="lavanda-jaka"] .hover\:text-\[\#2f4a38\]:hover {
+html:not([data-palette="krem"]) .text-\[\#2f4a38\],
+html:not([data-palette="krem"]) .hover\:text-\[\#2f4a38\]:hover {
   color: var(--accent-text);
 }
 
-html[data-palette="zelena-svetla"] .border-\[\#2f4a38\],
-html[data-palette="zelena-jaka"] .border-\[\#2f4a38\],
-html[data-palette="lavanda-svetla"] .border-\[\#2f4a38\],
-html[data-palette="lavanda"] .border-\[\#2f4a38\],
-html[data-palette="lavanda-jaka"] .border-\[\#2f4a38\] {
+html:not([data-palette="krem"]) .border-\[\#2f4a38\] {
   border-color: var(--primary);
 }
 
-html[data-palette="zelena-svetla"] .contact-fab > button,
-html[data-palette="zelena-jaka"] .contact-fab > button,
-html[data-palette="lavanda-svetla"] .contact-fab > button,
-html[data-palette="lavanda"] .contact-fab > button,
-html[data-palette="lavanda-jaka"] .contact-fab > button {
+html:not([data-palette="krem"]) .contact-fab > button {
   box-shadow: 0 8px 24px var(--fab-shadow), inset 0 1px 0 rgba(255, 255, 255, 0.28);
 }
 
-html[data-palette="zelena-svetla"] :focus-visible,
-html[data-palette="zelena-jaka"] :focus-visible,
-html[data-palette="lavanda-svetla"] :focus-visible,
-html[data-palette="lavanda"] :focus-visible,
-html[data-palette="lavanda-jaka"] :focus-visible {
+html:not([data-palette="krem"]) :focus-visible {
   outline-color: var(--primary);
 }
 
-html[data-palette="zelena-svetla"] .prose-calm a,
-html[data-palette="zelena-jaka"] .prose-calm a,
-html[data-palette="lavanda-svetla"] .prose-calm a,
-html[data-palette="lavanda"] .prose-calm a,
-html[data-palette="lavanda-jaka"] .prose-calm a {
+html:not([data-palette="krem"]) .prose-calm a {
   color: var(--accent-text);
 }
 
@@ -347,10 +317,8 @@ html[data-palette="zelena-jaka"] body {
 
 html[data-palette="lavanda-svetla"] body {
   background:
-    radial-gradient(1100px 520px at 100% -8%, rgba(214, 200, 232, 0.48), transparent 62%),
-    radial-gradient(900px 480px at -10% 18%, rgba(248, 244, 252, 0.96), transparent 58%),
-    radial-gradient(760px 420px at 70% 78%, rgba(247, 241, 230, 0.72), transparent 60%),
-    linear-gradient(180deg, #fcfbfe 0%, #f6f1fb 48%, #f7f3ee 100%);
+    radial-gradient(900px 420px at 100% -8%, rgba(214, 200, 232, 0.28), transparent 62%),
+    linear-gradient(180deg, #fdfcff 0%, #f8f4fc 100%);
   color: #2c2733;
 }
 
@@ -365,18 +333,91 @@ html[data-palette="lavanda"] body {
 
 html[data-palette="lavanda-jaka"] body {
   background:
-    radial-gradient(1100px 520px at 100% -8%, rgba(141, 120, 176, 0.55), transparent 62%),
-    radial-gradient(900px 480px at -10% 18%, rgba(217, 204, 235, 0.92), transparent 58%),
-    radial-gradient(760px 420px at 70% 78%, rgba(246, 239, 228, 0.7), transparent 60%),
-    linear-gradient(180deg, #f3eef9 0%, #e4d8f2 48%, #f3ebe2 100%);
+    radial-gradient(1100px 520px at 100% -8%, rgba(109, 90, 144, 0.42), transparent 62%),
+    radial-gradient(900px 480px at -10% 18%, rgba(196, 178, 222, 0.7), transparent 58%),
+    linear-gradient(180deg, #ebe3f6 0%, #d9c8ee 52%, #efe6f4 100%);
   color: #241e2e;
 }
 
-html[data-palette="zelena-svetla"] .glass-surface,
-html[data-palette="zelena-jaka"] .glass-surface,
-html[data-palette="lavanda-svetla"] .glass-surface,
-html[data-palette="lavanda"] .glass-surface,
-html[data-palette="lavanda-jaka"] .glass-surface {
+html[data-palette="bela-zelena"] {
+  --paper: #ffffff;
+  --background: #ffffff;
+  --foreground: #243028;
+  --primary: #2f4a38;
+  --primary-foreground: #f7f4ee;
+  --ring: #2f4a38;
+  --btn-from: #4d6b52;
+  --btn-mid: #2f4a38;
+  --btn-to: #243c2d;
+  --btn-hover-from: #3f5a44;
+  --btn-hover-mid: #243c2d;
+  --btn-hover-to: #1b2e22;
+  --accent-text: #2f4a38;
+  --fab-shadow: rgba(47, 74, 56, 0.28);
+  --glass-wash: rgba(255, 255, 255, 0.72);
+  --glass-solid: rgba(255, 255, 255, 0.88);
+}
+
+html[data-palette="bela-lavanda"] {
+  --paper: #ffffff;
+  --background: #ffffff;
+  --foreground: #2a2433;
+  --primary: #655484;
+  --primary-foreground: #f7f4fb;
+  --ring: #655484;
+  --btn-from: #a894c6;
+  --btn-mid: #8570a8;
+  --btn-to: #655484;
+  --btn-hover-from: #9b86ba;
+  --btn-hover-mid: #76639a;
+  --btn-hover-to: #564672;
+  --accent-text: #5c4b78;
+  --fab-shadow: rgba(101, 84, 132, 0.28);
+  --glass-wash: rgba(255, 255, 255, 0.74);
+  --glass-solid: rgba(255, 255, 255, 0.9);
+}
+
+html[data-palette="bela-lavanda-jaka"] {
+  --paper: #ffffff;
+  --background: #ffffff;
+  --foreground: #241e2e;
+  --primary: #4e3f6c;
+  --primary-foreground: #f7f4fb;
+  --ring: #4e3f6c;
+  --btn-from: #8d78b0;
+  --btn-mid: #6d5a90;
+  --btn-to: #4a3c66;
+  --btn-hover-from: #7c689e;
+  --btn-hover-mid: #5c4b7c;
+  --btn-hover-to: #3d3156;
+  --accent-text: #4a3c66;
+  --fab-shadow: rgba(74, 60, 102, 0.32);
+  --glass-wash: rgba(255, 255, 255, 0.7);
+  --glass-solid: rgba(255, 255, 255, 0.9);
+}
+
+html[data-palette="bela-zelena"] body {
+  background:
+    radial-gradient(820px 380px at 100% -8%, rgba(109, 134, 104, 0.16), transparent 60%),
+    #ffffff;
+  color: #243028;
+}
+
+html[data-palette="bela-lavanda"] body {
+  background:
+    radial-gradient(820px 380px at 100% -8%, rgba(168, 148, 198, 0.18), transparent 60%),
+    #ffffff;
+  color: #2a2433;
+}
+
+html[data-palette="bela-lavanda-jaka"] body {
+  background:
+    radial-gradient(860px 400px at 100% -8%, rgba(109, 90, 144, 0.22), transparent 60%),
+    #ffffff;
+  color: #241e2e;
+}
+
+html:not([data-palette="krem"]) .glass-surface {
   background: linear-gradient(165deg, rgba(255, 255, 255, 0.72), var(--glass-wash) 48%, rgba(247, 241, 230, 0.62));
   border-color: rgba(255, 255, 255, 0.72);
   box-shadow:
@@ -385,41 +426,21 @@ html[data-palette="lavanda-jaka"] .glass-surface {
 }
 
 @supports ((backdrop-filter: blur(20px)) or (-webkit-backdrop-filter: blur(20px))) {
-  html[data-palette="zelena-svetla"] .glass-surface,
-  html[data-palette="zelena-jaka"] .glass-surface,
-  html[data-palette="lavanda-svetla"] .glass-surface,
-  html[data-palette="lavanda"] .glass-surface,
-  html[data-palette="lavanda-jaka"] .glass-surface {
+  html:not([data-palette="krem"]) .glass-surface {
     background: linear-gradient(165deg, rgba(255, 255, 255, 0.42), var(--glass-wash) 50%, rgba(247, 241, 230, 0.4));
     -webkit-backdrop-filter: blur(22px) saturate(150%);
     backdrop-filter: blur(22px) saturate(150%);
   }
 }
 
-html[data-palette="zelena-svetla"] .glass-on-photo,
-html[data-palette="zelena-svetla"] .glass-solid,
-html[data-palette="zelena-svetla"] .glass-panel,
-html[data-palette="zelena-jaka"] .glass-on-photo,
-html[data-palette="zelena-jaka"] .glass-solid,
-html[data-palette="zelena-jaka"] .glass-panel,
-html[data-palette="lavanda-svetla"] .glass-on-photo,
-html[data-palette="lavanda-svetla"] .glass-solid,
-html[data-palette="lavanda-svetla"] .glass-panel,
-html[data-palette="lavanda"] .glass-on-photo,
-html[data-palette="lavanda"] .glass-solid,
-html[data-palette="lavanda"] .glass-panel,
-html[data-palette="lavanda-jaka"] .glass-on-photo,
-html[data-palette="lavanda-jaka"] .glass-solid,
-html[data-palette="lavanda-jaka"] .glass-panel {
+html:not([data-palette="krem"]) .glass-on-photo,
+html:not([data-palette="krem"]) .glass-solid,
+html:not([data-palette="krem"]) .glass-panel {
   background: linear-gradient(180deg, rgba(255, 252, 248, 0.82), var(--glass-solid));
   border-color: rgba(255, 255, 255, 0.7);
 }
 
-html[data-palette="zelena-svetla"] .hero-curve,
-html[data-palette="zelena-jaka"] .hero-curve,
-html[data-palette="lavanda-svetla"] .hero-curve,
-html[data-palette="lavanda"] .hero-curve,
-html[data-palette="lavanda-jaka"] .hero-curve {
+html:not([data-palette="krem"]) .hero-curve {
   background: var(--paper);
 }
 

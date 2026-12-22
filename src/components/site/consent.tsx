@@ -77,6 +77,12 @@ export function ConsentProvider({
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
+    const bannerOpen = needed && choice === null;
+    document.body.classList.toggle("cookie-banner-open", bannerOpen);
+    return () => document.body.classList.remove("cookie-banner-open");
+  }, [choice, needed]);
+
+  useEffect(() => {
     if (choice !== "accepted" || analyticsProvider !== "plausible" || !analyticsDomain) return;
     const script = document.createElement("script");
     script.defer = true;
