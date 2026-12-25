@@ -14,7 +14,7 @@
   {
     "id": "prostor-razgovor",
     "filename": "prostor-razgovor.jpg",
-    "alt": "Dnevna soba u večernjem svetlu, sa narandžastom foteljom i sivom garniturom.",
+    "alt": "Svetla soba sa narandžastom foteljom, sivom garniturom i dnevnim svetlom.",
     "uploadedAt": "2026-12-07T16:45:00.000Z"
   },
   {
@@ -22,5 +22,59 @@
     "filename": "izdanak.jpg",
     "alt": "Izdanak koji probija pukotinu u betonu.",
     "uploadedAt": "2026-12-07T16:45:00.000Z"
+  },
+  {
+    "id": "pogled-brda",
+    "filename": "pogled-brda.jpg",
+    "alt": "Žena sedi leđima okrenuta, gleda maglovita brda ispod masline.",
+    "uploadedAt": "2026-12-25T14:27:00.000Z"
+  },
+  {
+    "id": "beleska-caj",
+    "filename": "beleska-caj.jpg",
+    "alt": "Otvorena sveska, olovka i šolja čaja na lanenom platnu.",
+    "uploadedAt": "2026-12-25T14:27:00.000Z"
+  },
+  {
+    "id": "dah-ruke",
+    "filename": "dah-ruke.jpg",
+    "alt": "Sedeća osoba drži jednu šaku na grudima i drugu na stomaku.",
+    "uploadedAt": "2026-12-25T14:27:00.000Z"
+  },
+  {
+    "id": "beli-cvet",
+    "filename": "beli-cvet.jpg",
+    "alt": "Beli cvet i njegova senka na svetlom zidu.",
+    "uploadedAt": "2026-12-25T14:27:00.000Z"
+  },
+  {
+    "id": "ruke-drzanje",
+    "filename": "ruke-drzanje.jpg",
+    "alt": "Dve osobe drže jedna drugoj ruke.",
+    "uploadedAt": "2026-12-25T14:27:00.000Z"
+  },
+  {
+    "id": "dve-fotelje",
+    "filename": "dve-fotelje.jpg",
+    "alt": "Dve svetle fotelje okrenute jedna ka drugoj, pored prozora.",
+    "uploadedAt": "2026-12-25T14:27:00.000Z"
+  },
+  {
+    "id": "staza-masline",
+    "filename": "staza-masline.jpg",
+    "alt": "Staza kroz travu i masline, u jutarnjoj magli.",
+    "uploadedAt": "2026-12-25T14:27:00.000Z"
+  },
+  {
+    "id": "akvarel-ruke",
+    "filename": "akvarel-ruke.jpg",
+    "alt": "Akvarel žene raširenih ruku, pored mora i masline.",
+    "uploadedAt": "2026-12-25T14:27:00.000Z"
+  },
+  {
+    "id": "izdanak-kamen",
+    "filename": "izdanak-kamen.jpg",
+    "alt": "Mali izdanak raste iz pukotine u kamenu.",
+    "uploadedAt": "2026-12-25T14:27:00.000Z"
   }
 ]

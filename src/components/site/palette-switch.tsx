@@ -18,6 +18,7 @@ const swatch: Record<Palette, string> = {
   "bela-zelena": "linear-gradient(135deg, #ffffff, #2f4a38)",
   "bela-lavanda": "linear-gradient(135deg, #ffffff, #655484)",
   "bela-lavanda-jaka": "linear-gradient(135deg, #ffffff, #4e3f6c)",
+  cigla: "linear-gradient(135deg, #f6ebe6, #c16550)",
 };
 
 function currentPalette(): Palette {
@@ -61,6 +62,7 @@ export function PaletteSwitch({ locale }: { locale: Locale }) {
     "bela-zelena": text.paletteWhiteGreen,
     "bela-lavanda": text.paletteWhiteLavender,
     "bela-lavanda-jaka": text.paletteWhiteLavenderStrong,
+    cigla: text.paletteBrick,
   };
 
   return (

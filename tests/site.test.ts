@@ -28,7 +28,8 @@ test("public navigation hides drafts and missing pages", () => {
   const navigation = navigationSchema.parse(JSON.parse(readFileSync("content/navigation.json", "utf8")));
   const visible = publicNavigation(navigation.sr, pages);
   const therapy = visible.find((item) => item.pageId === "sr-therapy");
-  assert.equal(therapy?.children.length, 7);
+  assert.equal(therapy?.children.length, 0);
+  assert.equal(visible.some((item) => item.pageId === "sr-history"), false);
   assert.equal(findPublished(pages, "sr", ["politika-privatnosti"]), null);
   const withDraft: NavItem[] = [
     { id: "nav-a", label: "Skriveno", pageId: "sr-privacy", href: null, children: [] },
@@ -38,14 +39,14 @@ test("public navigation hides drafts and missing pages", () => {
 });
 
 test("contact validation keeps field errors and accepts a valid inquiry", () => {
-  const invalid = validateContact({ name: "A", email: "ne", phone: "12", topic: "drugo", message: "" }, "sr");
+  const invalid = validateContact({ name: "A", email: "ne", phone: "12", message: "" }, "sr");
   assert.equal(invalid.ok, false);
   if (!invalid.ok) {
     assert.match(invalid.fields.name, /ime/i);
     assert.match(invalid.fields.email, /e-poštu/i);
   }
   const valid = validateContact(
-    { name: "Ana Anić", email: "ana@example.com", phone: "", topic: "termin", message: "Molim termin sledeće nedelje." },
+    { name: "Ana Anić", email: "ana@example.com", phone: "", message: "Molim termin sledeće nedelje." },
     "sr",
   );
   assert.equal(valid.ok, true);
@@ -83,7 +84,7 @@ test("mail mock does not log the inquiry and failure stays an error", async () =
   process.env.EMAIL_DELIVERY = "mock";
   delete process.env.RESEND_API_KEY;
   const sent = await sendInquiry(
-    { name: "Ana", email: "ana@example.com", phone: "", topic: "konsultacije", message: "tajna poruka" },
+    { name: "Ana", email: "ana@example.com", phone: "", message: "tajna poruka" },
     "sr",
   );
   console.log = original;
@@ -92,7 +93,7 @@ test("mail mock does not log the inquiry and failure stays an error", async () =
 
   process.env.EMAIL_DELIVERY = "fail";
   const failed = await sendInquiry(
-    { name: "Ana", email: "ana@example.com", phone: "", topic: "termin", message: "tajna poruka" },
+    { name: "Ana", email: "ana@example.com", phone: "", message: "tajna poruka" },
     "sr",
   );
   assert.equal(failed.ok, false);

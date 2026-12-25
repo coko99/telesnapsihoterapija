@@ -1,14 +1,171 @@
 {
   "status": "published",
+  "ogImage": "/media/prostor-razgovor.jpg",
+  "updatedAt": "2026-12-25T14:30:00.000Z",
   "seoTitle": "About therapy",
-  "seoDescription": "Body psychotherapy as a path toward a deeper understanding of yourself: patterns, the body, the way of working and where it can help.",
-  "ogImage": "/media/tiana-znak.jpg",
-  "updatedAt": "2026-12-07T16:45:00.000Z",
+  "seoDescription": "Body psychotherapy – a path toward a deeper understanding of yourself.",
   "blocks": [
     {
-      "id": "b-en-therapy-intro",
+      "id": "b-en-ty-h1",
+      "type": "heading",
+      "level": 2,
+      "text": "Body psychotherapy – a path toward a deeper understanding of yourself",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-1",
       "type": "text",
-      "markdown": "Body psychotherapy connects what we think, what we feel and what we experience in the body. These pages cover the meaning of the approach, where it can help, the way of working, and how change takes shape.",
+      "markdown": "Sometimes we understand why we act in a certain way, and still find it hard to change. The same fears return, we repeat similar patterns in relationships, we find it hard to set boundaries, or we feel a tension we cannot explain. We can understand a great deal on a rational level and still feel stuck in old reactions.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-2",
+      "type": "text",
+      "markdown": "**Body psychotherapy helps us connect what we think, what we feel and what we experience in the body, so that we can understand ourselves better and gradually change patterns that no longer serve us.**",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-3",
+      "type": "text",
+      "markdown": "Unlike approaches that rely mainly on conversation, body psychotherapy also includes careful attention to bodily sensations, breathing, posture, movement and muscle tension. We regard the body as an important part of our emotional experience, not as something separate from the psyche.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-h2",
+      "type": "heading",
+      "level": 2,
+      "text": "How do the patterns that limit us arise?",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-4",
+      "type": "text",
+      "markdown": "The way we react today often has roots in earlier experience, especially in the relationships and circumstances in which we grew up. In order to be accepted, to keep closeness or to protect ourselves from unpleasant experience, we may have learned to suppress certain feelings, to control our reactions too tightly, to please others, or to withdraw when we need closeness.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-5",
+      "type": "text",
+      "markdown": "What once served as a way of adapting can, over time, become an automatic pattern that repeats even when it is no longer needed. Those patterns affect not only our thoughts and relationships, but can also show in how we breathe, hold the body, experience tension or react to stress.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-6",
+      "type": "text",
+      "markdown": "Body psychotherapy helps us recognise these patterns, understand where they come from and explore new ways of reacting. The aim is not to remove every defence or every form of control, but to develop greater freedom of choice – so that we can protect ourselves when that is needed, and also be spontaneous, open and connected with ourselves when we feel safe.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-h3",
+      "type": "heading",
+      "level": 2,
+      "text": "In-depth work with the psyche and the body",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-7",
+      "type": "text",
+      "markdown": "Body psychotherapy connects several levels of psychotherapeutic work.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-8",
+      "type": "text",
+      "markdown": "**The psychodynamic and psychoanalytic approach** helps us explore unconscious patterns, inner conflicts, early experience and the ways these show in our present relationships and sense of self.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-9",
+      "type": "text",
+      "markdown": "**Cognitive work** allows us to recognise beliefs, thoughts and interpretations that affect our emotions and behaviour, and to develop more realistic and flexible ways of thinking.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-10",
+      "type": "text",
+      "markdown": "**Body work** turns attention to what often stays outside words: changes in breathing, muscle tension, bodily sensations, an impulse to move or a need to withdraw. Through gradual and careful exploration of these experiences we can better recognise our reactions, needs and boundaries.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-11",
+      "type": "text",
+      "markdown": "**When these levels come together, we do not stay only with understanding the problem. We have a chance to gradually connect the new understanding with our emotional and bodily experience.**",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-h4",
+      "type": "heading",
+      "level": 2,
+      "text": "Way of working - Individual and group psychotherapy - online or in person",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-12",
+      "type": "text",
+      "markdown": "The therapeutic process begins with conversation, getting to know one another and understanding why the person comes to therapy. Together we explore their experience, relationships, current difficulties and the aims they want to reach.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-13",
+      "type": "text",
+      "markdown": "According to the person’s needs, the work may include exercises of bodily awareness, attention to breathing, exploration of bodily sensations, movement, voice and other suitable techniques. These are not an end in themselves, but a way to understand better what is happening in us and how we react in certain situations.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-14",
+      "type": "text",
+      "markdown": "It matters that everything unfolds gradually, with respect for personal boundaries and a sense of safety. There is no need to know in advance what we feel, and we are not obliged to express something we are not yet ready for. The aim is not to force emotion, but to develop the capacity to recognise, understand and bear feelings without automatically suppressing them or being overwhelmed by them.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-15",
+      "type": "text",
+      "markdown": "The therapeutic relationship is an important part of the process: a space in which a person can explore themselves, develop trust, recognise their needs and gradually try different ways of connecting with themselves and with others.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-h5",
+      "type": "heading",
+      "level": 2,
+      "text": "Where it can help – when can body psychotherapy help?",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-16",
+      "type": "text",
+      "markdown": "Body psychotherapy can be useful in work with various psychological and emotional difficulties, and also as support for personal development. By connecting thoughts, emotions and bodily experience, it offers a chance to understand our reactions better, recognise patterns that limit us and develop new ways of meeting life’s challenges.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-h6",
+      "type": "heading",
+      "level": 3,
+      "text": "Fields of work:",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-list",
+      "type": "text",
+      "markdown": "- Anxiety, fears and panic attacks\n- Chronic stress, tension and emotional exhaustion\n- Traumatic experience and post-traumatic stress (PTSD)\n- Depression, sadness and a sense of emptiness\n- Emotional blocks and difficulty recognising and expressing emotion\n- Psychosomatic complaints and chronic bodily tension\n- Problems with self-confidence and self-acceptance\n- Personal boundaries, standing up for oneself and over-adapting to others\n- Difficulties in close relationships and in connecting with others\n- Repeating patterns in partner and family relationships\n- Early experience and its effect on present life\n- Life crises, losses and major life changes\n- Inner conflicts, dissatisfaction and a sense of losing contact with oneself\n- Personal growth, knowing oneself better and emotional maturing",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-h7",
+      "type": "heading",
+      "level": 2,
+      "text": "What does change look like?",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-17",
+      "type": "text",
+      "markdown": "The aim of the therapeutic process is not to remove every unpleasant feeling, but to learn to understand, bear and express them in a way that suits us better. By connecting personal history, thoughts, emotions and bodily reactions, we can gradually develop greater inner stability, freedom of choice and the ability to meet life’s challenges without relying only on old, automatic patterns.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-18",
+      "type": "text",
+      "markdown": "**Every therapeutic process is individual.** The direction of the work, the pace and the choice of techniques are adapted to the person’s needs, capacities and boundaries. When bodily complaints are present, psychotherapeutic work does not replace medical assessment and treatment, but can complement them when that is appropriate.",
       "slot": "body"
     }
   ],
@@ -16,6 +173,6 @@
   "locale": "en",
   "slug": "about-therapy",
   "title": "About therapy",
-  "template": "index",
+  "template": "article",
   "translationKey": "therapy"
 }

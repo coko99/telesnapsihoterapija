@@ -1,14 +1,171 @@
 {
   "status": "published",
+  "ogImage": "/media/prostor-razgovor.jpg",
+  "updatedAt": "2026-12-25T14:30:00.000Z",
   "seoTitle": "O terapiji",
-  "seoDescription": "Telesna psihoterapija kao put ka dubljem razumevanju sebe: obrasci, telo, način rada i oblast primene.",
-  "ogImage": "/media/tiana-znak.jpg",
-  "updatedAt": "2026-12-07T16:45:00.000Z",
+  "seoDescription": "Telesna psihoterapija – put ka dubljem razumevanju sebe.",
   "blocks": [
     {
-      "id": "b-sr-therapy-intro",
+      "id": "b-sr-ty-h1",
+      "type": "heading",
+      "level": 2,
+      "text": "Telesna psihoterapija – put ka dubljem razumevanju sebe",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-1",
       "type": "text",
-      "markdown": "Telesna psihoterapija povezuje ono što mislimo, osećamo i doživljavamo u telu. Na ovim stranicama su značenje pravca, oblast primene, način rada i tekst o tome kako izgleda promena.",
+      "markdown": "Ponekad razumemo zašto se ponašamo na određeni način, a ipak nam je teško da nešto promenimo. Isti strahovi se vraćaju, u odnosima ponavljamo slične obrasce, teško postavljamo granice ili osećamo napetost koju ne umemo da objasnimo. Možemo mnogo toga da razumemo na racionalnom nivou, a da se i dalje osećamo kao da smo zaglavljeni u starim reakcijama.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-2",
+      "type": "text",
+      "markdown": "**Telesna psihoterapija pomaže nam da povežemo ono što mislimo, osećamo i doživljavamo u telu, kako bismo bolje razumeli sebe i postepeno menjali obrasce koji nam više ne služe.**",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-3",
+      "type": "text",
+      "markdown": "Za razliku od pristupa koji se pretežno oslanjaju na razgovor, telesna psihoterapija uključuje i pažljivo praćenje telesnih senzacija, disanja, držanja, pokreta i mišićne napetosti. Telo posmatramo kao važan deo našeg emocionalnog iskustva, a ne kao nešto odvojeno od psihe.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-h2",
+      "type": "heading",
+      "level": 2,
+      "text": "Kako nastaju obrasci koji nas ograničavaju?",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-4",
+      "type": "text",
+      "markdown": "Način na koji danas reagujemo često ima korene u našim ranijim iskustvima, posebno u odnosima i okolnostima u kojima smo odrastali. Da bismo bili prihvaćeni, sačuvali bliskost ili se zaštitili od neprijatnih iskustava, možda smo naučili da potiskujemo određena osećanja, preterano kontrolišemo svoje reakcije, ugađamo drugima ili se povlačimo kada nam je potrebna bliskost.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-5",
+      "type": "text",
+      "markdown": "Ono što je nekada predstavljalo način prilagođavanja vremenom može postati automatski obrazac koji se ponavlja i onda kada više nije potreban. Ti obrasci ne utiču samo na naše misli i odnose, već se mogu odražavati i u načinu na koji dišemo, držimo telo, doživljavamo napetost ili reagujemo na stres.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-6",
+      "type": "text",
+      "markdown": "Telesna psihoterapija pomaže da ove obrasce prepoznamo, razumemo njihovo poreklo i istražimo nove načine reagovanja. Cilj nije da uklonimo svaku odbranu ili kontrolu, već da razvijemo veću slobodu izbora – da možemo da se zaštitimo kada je to potrebno, ali i da budemo spontani, otvoreni i povezani sa sobom kada se osećamo sigurno.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-h3",
+      "type": "heading",
+      "level": 2,
+      "text": "Dubinski rad na psihi i telu",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-7",
+      "type": "text",
+      "markdown": "Telesna psihoterapija povezuje više nivoa psihoterapijskog rada.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-8",
+      "type": "text",
+      "markdown": "**Psihodinamski i psihoanalitički pristup** pomaže nam da istražimo nesvesne obrasce, unutrašnje konflikte, rana iskustva i načine na koje se oni odražavaju na naše sadašnje odnose i doživljaj sebe.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-9",
+      "type": "text",
+      "markdown": "**Kognitivni rad** omogućava nam da prepoznamo uverenja, misli i tumačenja koja utiču na naše emocije i ponašanje, kao i da razvijamo realističnije i fleksibilnije načine razmišljanja.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-10",
+      "type": "text",
+      "markdown": "**Telesni rad** usmerava pažnju na ono što često ostaje izvan reči: promene u disanju, mišićnu napetost, telesne senzacije, impuls za pokretom ili potrebu za povlačenjem. Kroz postepeno i pažljivo istraživanje ovih iskustava možemo bolje prepoznati svoje reakcije, potrebe i granice.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-11",
+      "type": "text",
+      "markdown": "**Kada se ovi nivoi povežu, ne ostajemo samo na razumevanju problema već dobijamo priliku da novo razumevanje postepeno povežemo sa svojim emocionalnim i telesnim iskustvom.**",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-h4",
+      "type": "heading",
+      "level": 2,
+      "text": "Način rada - Individualna i grupna psihoterapija - online ili uživo",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-12",
+      "type": "text",
+      "markdown": "Terapijski proces počinje razgovorom, upoznavanjem i razumevanjem razloga zbog kojih osoba dolazi na terapiju. Zajedno istražujemo njena iskustva, odnose, trenutne teškoće i ciljeve koje želi da ostvari.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-13",
+      "type": "text",
+      "markdown": "U skladu sa potrebama osobe, u rad se mogu uključiti vežbe telesne svesnosti, praćenje disanja, istraživanje telesnih senzacija, pokret, glas i druge odgovarajuće tehnike. One nisu same sebi cilj, već način da bolje razumemo šta se u nama događa i kako reagujemo u određenim situacijama.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-14",
+      "type": "text",
+      "markdown": "Važno je da se sve odvija postepeno, uz poštovanje ličnih granica i osećaja sigurnosti. Nije potrebno unapred znati šta osećamo, niti smo dužni da izrazimo nešto za šta još nismo spremni. Cilj nije forsiranje emocija, već razvijanje kapaciteta da ih prepoznamo, razumemo i podnesemo bez potrebe da ih automatski potiskujemo ili da nas preplave.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-15",
+      "type": "text",
+      "markdown": "Terapijski odnos predstavlja važan deo procesa: prostor u kome osoba može da istražuje sebe, razvija poverenje, prepoznaje svoje potrebe i postepeno isprobava drugačije načine povezivanja sa sobom i drugima.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-h5",
+      "type": "heading",
+      "level": 2,
+      "text": "Oblast primene – kada telesna psihoterapija može da pomogne?",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-16",
+      "type": "text",
+      "markdown": "Telesna psihoterapija može biti korisna u radu sa različitim psihološkim i emocionalnim teškoćama, ali i kao podrška ličnom razvoju. Kroz povezivanje misli, emocija i telesnog iskustva, pruža mogućnost da bolje razumemo svoje reakcije, prepoznamo obrasce koji nas ograničavaju i razvijemo nove načine suočavanja sa životnim izazovima.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-h6",
+      "type": "heading",
+      "level": 3,
+      "text": "Polja rada:",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-list",
+      "type": "text",
+      "markdown": "- Anksioznost, strahovi i panični napadi\n- Hronični stres, napetost i emocionalna iscrpljenost\n- Traumatska iskustva i posttraumatski stres (PTSP)\n- Depresivnost, tuga i osećaj praznine\n- Emocionalne blokade i teškoće u prepoznavanju i izražavanju emocija\n- Psihosomatske tegobe i hronična telesna napetost\n- Problemi sa samopouzdanjem i prihvatanjem sebe\n- Lične granice, zauzimanje za sebe i preterano prilagođavanje drugima\n- Teškoće u bliskim odnosima i povezivanju sa drugima\n- Ponavljajući obrasci u partnerskim i porodičnim odnosima\n- Rana iskustva i njihov uticaj na sadašnji život\n- Životne krize, gubici i velike životne promene\n- Unutrašnji konflikti, nezadovoljstvo i osećaj gubitka kontakta sa sobom\n- Lični rast, bolje upoznavanje sebe i emocionalno sazrevanje",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-h7",
+      "type": "heading",
+      "level": 2,
+      "text": "Kako izgleda promena?",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-17",
+      "type": "text",
+      "markdown": "Cilj terapijskog procesa nije da uklonimo sva neprijatna osećanja, već da naučimo da ih bolje razumemo, podnesemo i izrazimo na način koji nam više odgovara. Kroz povezivanje lične istorije, misli, emocija i telesnih reakcija, postepeno možemo razvijati veću unutrašnju stabilnost, slobodu izbora i sposobnost da odgovorimo na životne izazove bez oslanjanja isključivo na stare, automatske obrasce.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-18",
+      "type": "text",
+      "markdown": "**Svaki terapijski proces je individualan.** Pravac rada, tempo i izbor tehnika prilagođavaju se potrebama, mogućnostima i granicama osobe. Kada su prisutne telesne tegobe, psihoterapijski rad ne zamenjuje medicinsku procenu i lečenje, već može biti njihova dopuna kada je to primereno.",
       "slot": "body"
     }
   ],
@@ -16,6 +173,6 @@
   "locale": "sr",
   "slug": "o-terapiji",
   "title": "O terapiji",
-  "template": "index",
+  "template": "article",
   "translationKey": "therapy"
 }

@@ -13,11 +13,10 @@ type Fields = {
   name: string;
   email: string;
   phone: string;
-  topic: "" | "konsultacije" | "termin";
   message: string;
 };
 
-const empty: Fields = { name: "", email: "", phone: "", topic: "", message: "" };
+const empty: Fields = { name: "", email: "", phone: "", message: "" };
 
 export function ContactForm({
   locale,
@@ -102,22 +101,8 @@ export function ContactForm({
       <Field label={`${text.phone} (${text.optional})`} error={errors.phone} htmlFor="telefon">
         <Input id="telefon" className="h-11 bg-white/80" type="tel" autoComplete="tel" value={fields.phone} onChange={(event) => update("phone", event.target.value)} />
       </Field>
-      <Field label={text.topic} error={errors.topic} htmlFor="vrsta">
-        <select
-          id="vrsta"
-          className="h-11 w-full rounded-lg border border-input bg-white/80 px-3 text-base"
-          value={fields.topic}
-          onChange={(event) => update("topic", event.target.value as Fields["topic"])}
-          required
-        >
-          <option value="">{text.choose}</option>
-          <option value="konsultacije">{text.consultation}</option>
-          <option value="termin">{text.appointment}</option>
-        </select>
-      </Field>
       <Field label={`${text.message} (${text.optional})`} error={errors.message} htmlFor="poruka">
         <Textarea id="poruka" className="min-h-32 bg-white/80" value={fields.message} onChange={(event) => update("message", event.target.value)} />
-        <p className="text-sm leading-6 text-[#5c564f]">{text.sensitive}</p>
       </Field>
       {notice ? <p className="text-sm leading-6 text-[#4e4842]">{notice}</p> : null}
       {formError ? (
@@ -128,7 +113,6 @@ export function ContactForm({
       <Button className="h-11 rounded-full px-5" type="submit" disabled={status === "sending" || !token}>
         {status === "sending" ? text.sending : text.send}
       </Button>
-      <p className="text-sm text-[#5c564f]">{text.formNote}</p>
     </form>
   );
 }

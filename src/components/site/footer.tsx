@@ -42,9 +42,6 @@ export function Footer({
         <div className="text-sm leading-7">
           <p>{settings.locationLabel}</p>
           {settings.landmarkLabel ? <p className="text-[#5c564f]">{settings.landmarkLabel}</p> : null}
-          <a className="text-[#2f4a38] underline underline-offset-4" href={`mailto:${settings.email}`}>
-            {settings.email}
-          </a>
           {settings.phone && tel ? (
             <p>
               <a href={`tel:${tel}`}>{settings.phone}</a>

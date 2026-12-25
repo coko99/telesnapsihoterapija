@@ -44,7 +44,6 @@ export async function POST(request: NextRequest) {
       name: body.name,
       email: body.email,
       phone: body.phone ?? "",
-      topic: body.topic,
       message: body.message ?? "",
     },
     locale,

@@ -9,11 +9,6 @@ export function mailStatus(): MailStatus {
   return "unconfigured";
 }
 
-const topicLabel = {
-  sr: { konsultacije: "Konsultacije", termin: "Termin" },
-  en: { konsultacije: "Consultation", termin: "Appointment" },
-} as const;
-
 export async function sendInquiry(
   value: ContactInput,
   locale: "sr" | "en",
@@ -26,16 +21,14 @@ export async function sendInquiry(
       ok: false,
       error:
         locale === "sr"
-          ? "Slanje trenutno nije dostupno. Pišite direktno na kontakt@telesna-psihoterapija.rs."
-          : "Sending is not available right now. Please write directly to kontakt@telesna-psihoterapija.rs.",
+          ? "Slanje trenutno nije dostupno. Pozovite 0600116900."
+          : "Sending is not available right now. Please call 0600116900.",
     };
   }
 
   const to = process.env.CONTACT_TO || "kontakt@telesna-psihoterapija.rs";
   const from = process.env.EMAIL_FROM || "Telesna psihoterapija <kontakt@telesna-psihoterapija.rs>";
-  const label = topicLabel[locale][value.topic];
   const text = [
-    `Vrsta: ${label}`,
     `Ime: ${value.name}`,
     `E-pošta: ${value.email}`,
     `Telefon: ${value.phone || "—"}`,
@@ -53,7 +46,7 @@ export async function sendInquiry(
       from,
       to: [to],
       reply_to: value.email,
-      subject: `Upit: ${label}`,
+      subject: locale === "sr" ? "Upit za termin" : "Appointment inquiry",
       text,
     }),
   });

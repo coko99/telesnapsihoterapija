@@ -8,6 +8,7 @@ export const palettes = [
   "bela-zelena",
   "bela-lavanda",
   "bela-lavanda-jaka",
+  "cigla",
 ] as const;
 
 export type Palette = (typeof palettes)[number];

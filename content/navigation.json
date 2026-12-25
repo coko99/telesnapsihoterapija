@@ -12,69 +12,12 @@
       "label": "O terapiji",
       "pageId": "sr-therapy",
       "href": null,
-      "children": [
-        {
-          "id": "nav-sr-what",
-          "label": "Šta je telesna psihoterapija",
-          "pageId": "sr-what",
-          "href": null,
-          "children": []
-        },
-        {
-          "id": "nav-sr-use",
-          "label": "Oblast primene",
-          "pageId": "sr-use",
-          "href": null,
-          "children": []
-        },
-        {
-          "id": "nav-sr-benefits",
-          "label": "Kako izgleda promena",
-          "pageId": "sr-benefits",
-          "href": null,
-          "children": []
-        },
-        {
-          "id": "nav-sr-approach",
-          "label": "Dubinski rad",
-          "pageId": "sr-approach",
-          "href": null,
-          "children": []
-        },
-        {
-          "id": "nav-sr-method",
-          "label": "Način rada",
-          "pageId": "sr-method",
-          "href": null,
-          "children": []
-        },
-        {
-          "id": "nav-sr-history",
-          "label": "Istorijat telesne psihoterapije",
-          "pageId": "sr-history",
-          "href": null,
-          "children": []
-        },
-        {
-          "id": "nav-sr-efficacy",
-          "label": "Efikasnost primene telesne psihoterapije",
-          "pageId": "sr-efficacy",
-          "href": null,
-          "children": []
-        }
-      ]
+      "children": []
     },
     {
       "id": "nav-sr-therapist",
       "label": "O terapeutu",
       "pageId": "sr-therapist",
-      "href": null,
-      "children": []
-    },
-    {
-      "id": "nav-sr-work",
-      "label": "Oblast i način rada",
-      "pageId": "sr-work",
       "href": null,
       "children": []
     },
@@ -99,69 +42,12 @@
       "label": "About therapy",
       "pageId": "en-therapy",
       "href": null,
-      "children": [
-        {
-          "id": "nav-en-what",
-          "label": "What is body psychotherapy",
-          "pageId": "en-what",
-          "href": null,
-          "children": []
-        },
-        {
-          "id": "nav-en-use",
-          "label": "Where it can help",
-          "pageId": "en-use",
-          "href": null,
-          "children": []
-        },
-        {
-          "id": "nav-en-benefits",
-          "label": "How change takes shape",
-          "pageId": "en-benefits",
-          "href": null,
-          "children": []
-        },
-        {
-          "id": "nav-en-approach",
-          "label": "In-depth work",
-          "pageId": "en-approach",
-          "href": null,
-          "children": []
-        },
-        {
-          "id": "nav-en-method",
-          "label": "How the work unfolds",
-          "pageId": "en-method",
-          "href": null,
-          "children": []
-        },
-        {
-          "id": "nav-en-history",
-          "label": "History",
-          "pageId": "en-history",
-          "href": null,
-          "children": []
-        },
-        {
-          "id": "nav-en-efficacy",
-          "label": "Effectiveness",
-          "pageId": "en-efficacy",
-          "href": null,
-          "children": []
-        }
-      ]
+      "children": []
     },
     {
       "id": "nav-en-therapist",
       "label": "The therapist",
       "pageId": "en-therapist",
-      "href": null,
-      "children": []
-    },
-    {
-      "id": "nav-en-work",
-      "label": "How we work",
-      "pageId": "en-work",
       "href": null,
       "children": []
     },

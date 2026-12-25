@@ -417,6 +417,33 @@ html[data-palette="bela-lavanda-jaka"] body {
   color: #241e2e;
 }
 
+html[data-palette="cigla"] {
+  --paper: #f7f1ec;
+  --background: #f7f1ec;
+  --foreground: #2a221f;
+  --primary: #8d4334;
+  --primary-foreground: #fff8f5;
+  --ring: #8d4334;
+  --btn-from: #a34e3d;
+  --btn-mid: #8d4334;
+  --btn-to: #7a3a2e;
+  --btn-hover-from: #934636;
+  --btn-hover-mid: #7a3a2e;
+  --btn-hover-to: #6b3228;
+  --accent-text: #8d4334;
+  --fab-shadow: rgba(141, 67, 52, 0.32);
+  --glass-wash: rgba(246, 232, 226, 0.58);
+  --glass-solid: rgba(250, 242, 238, 0.84);
+}
+
+html[data-palette="cigla"] body {
+  background:
+    radial-gradient(980px 460px at 100% -6%, rgba(193, 101, 80, 0.28), transparent 60%),
+    radial-gradient(820px 420px at -8% 16%, rgba(247, 241, 236, 0.95), transparent 58%),
+    linear-gradient(180deg, #fbf7f4 0%, #f3e6e0 52%, #f7f1ec 100%);
+  color: #2a221f;
+}
+
 html:not([data-palette="krem"]) .glass-surface {
   background: linear-gradient(165deg, rgba(255, 255, 255, 0.72), var(--glass-wash) 48%, rgba(247, 241, 230, 0.62));
   border-color: rgba(255, 255, 255, 0.72);
@@ -528,9 +555,15 @@ body:has(#mobilni-meni) .contact-fab {
 }
 
 .hero-title {
-  font-size: clamp(1.7rem, 1.15rem + 2.4vw, 3.15rem);
-  line-height: 1.12;
+  font-size: clamp(1.2rem, 0.35rem + 1.45vw, 1.82rem);
+  line-height: 1.2;
   hyphens: manual;
+}
+
+@media (min-width: 1100px) {
+  html[lang="sr"] .hero-title span {
+    white-space: nowrap;
+  }
 }
 
 .topic-track {
@@ -778,7 +811,8 @@ body:has(#mobilni-meni) .contact-fab {
 }
 
 .prose-calm strong {
-  font-weight: 600;
+  font-weight: 700;
+  color: var(--accent-text, #2f4a38);
 }
 
 :focus-visible {

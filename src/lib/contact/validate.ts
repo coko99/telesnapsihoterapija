@@ -1,12 +1,9 @@
 import { z } from "zod";
 
-const topics = ["konsultacije", "termin"] as const;
-
 export type ContactInput = {
   name: string;
   email: string;
   phone: string;
-  topic: (typeof topics)[number];
   message: string;
 };
 
@@ -18,7 +15,6 @@ const schema = z.object({
     .trim()
     .max(30, "phone")
     .refine((value) => value === "" || /^[+0-9][0-9\s()-]{5,28}$/.test(value), "phone"),
-  topic: z.enum(topics, "topic"),
   message: z.string().trim().max(2000, "message"),
 });
 
@@ -27,14 +23,12 @@ const copy = {
     name: "Unesite ime i prezime.",
     email: "Unesite ispravnu e-poštu.",
     phone: "Telefon nije u očekivanom obliku.",
-    topic: "Izaberite konsultacije ili termin.",
     message: "Poruka je predugačka.",
   },
   en: {
     name: "Enter your name.",
     email: "Enter a valid email address.",
     phone: "The phone number does not look right.",
-    topic: "Choose a consultation or an appointment.",
     message: "The message is too long.",
   },
 } as const;

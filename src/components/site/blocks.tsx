@@ -18,18 +18,18 @@ export function Blocks({ blocks, locale }: { blocks: Block[]; locale: Locale }) 
         if (block.type === "text") return <Markdown key={block.id}>{block.markdown}</Markdown>;
         if (block.type === "image") {
           return (
-            <figure key={block.id} className="motion-frame relative my-10 aspect-[2/1] w-screen max-w-[100vw] ml-[calc(50%-50vw)] sm:aspect-[21/9]">
-              <img src={block.src} alt={block.alt} className="motion-photo" />
-              {block.caption ? <figcaption className="absolute inset-x-0 bottom-0 bg-[var(--paper)]/80 px-4 py-2 text-sm text-[#5c564f]">{block.caption}</figcaption> : null}
+            <figure key={block.id} className="my-6">
+              <img src={block.src} alt={block.alt} className="aspect-[4/3] w-full rounded-[24px] object-cover" />
+              {block.caption ? <figcaption className="mt-2 text-sm text-[#5c564f]">{block.caption}</figcaption> : null}
             </figure>
           );
         }
         if (block.type === "gallery") {
           return (
-            <ul key={block.id} className="grid items-start gap-4 sm:grid-cols-12">
-              {block.images.map((image, index) => (
-                <li key={image.src} className={index % 2 === 0 ? "motion-frame aspect-[16/10] sm:col-span-7" : "motion-frame aspect-[3/4] sm:col-span-5 sm:mt-16"}>
-                  <img src={image.src} alt={image.alt} className="motion-photo" />
+            <ul key={block.id} className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {block.images.map((image) => (
+                <li key={image.src}>
+                  <img src={image.src} alt={image.alt} className="aspect-[4/3] w-full rounded-[20px] object-cover" />
                 </li>
               ))}
             </ul>

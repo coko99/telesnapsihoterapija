@@ -1,14 +1,14 @@
 {
   "status": "published",
+  "ogImage": "/media/prostor-razgovor.jpg",
+  "updatedAt": "2026-12-25T14:30:00.000Z",
   "seoTitle": "Contact",
-  "seoDescription": "An inquiry for a consultation or an appointment. Belgrade, Zvezdara. Phone 060 011 6900. The landmark is Đeram market.",
-  "ogImage": "/media/tiana-znak.jpg",
-  "updatedAt": "2026-12-07T16:45:00.000Z",
+  "seoDescription": "Phone 0600116900. BELGRADE-ZVEZDARA. Đeram market, landmark.",
   "blocks": [
     {
       "id": "b-en-contact-1",
       "type": "text",
-      "markdown": "For a consultation or an appointment, send an inquiry. We will contact you to arrange it. Do not put health information in the message.",
+      "markdown": "For appointments, send an inquiry.",
       "slot": "body"
     }
   ],

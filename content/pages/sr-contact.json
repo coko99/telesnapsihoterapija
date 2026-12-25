@@ -1,14 +1,14 @@
 {
   "status": "published",
+  "ogImage": "/media/prostor-razgovor.jpg",
+  "updatedAt": "2026-12-25T14:30:00.000Z",
   "seoTitle": "Kontakt",
-  "seoDescription": "Upit za konsultacije ili termin. Beograd, Zvezdara. Telefon 060 011 6900. Orijentir je Đeram pijaca.",
-  "ogImage": "/media/tiana-znak.jpg",
-  "updatedAt": "2026-12-07T16:45:00.000Z",
+  "seoDescription": "Telefon 0600116900. BEOGRAD-ZVEZDARA. Đeram pijaca, orijentir.",
   "blocks": [
     {
       "id": "b-sr-contact-1",
       "type": "text",
-      "markdown": "Za konsultacije ili termin pošaljite upit. Javićemo vam se radi dogovora. U poruku ne unosite zdravstvene podatke.",
+      "markdown": "Za termine pošaljite upit.",
       "slot": "body"
     }
   ],

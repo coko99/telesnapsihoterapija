@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: "%s · Telesna psihoterapija",
   },
   description:
-    "Praksa telesne psihoterapije u Beogradu, na Zvezdari. Upit za konsultacije ili termin.",
+    "Telesna psihoterapija. BEOGRAD-ZVEZDARA. Za termine pošaljite upit.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
