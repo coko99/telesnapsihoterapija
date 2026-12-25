@@ -10,6 +10,13 @@
       "type": "text",
       "markdown": "For appointments, send an inquiry.",
       "slot": "body"
+    },
+    {
+      "id": "b-en-contact-photo",
+      "type": "image",
+      "src": "/media/prostor-razgovor.jpg",
+      "alt": "A bright room with an orange armchair, a grey sofa and daylight.",
+      "slot": "body"
     }
   ],
   "id": "en-contact",

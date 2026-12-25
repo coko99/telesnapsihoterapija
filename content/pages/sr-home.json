@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "ogImage": "/media/prostor-razgovor.jpg",
+  "ogImage": "/media/dve-fotelje.jpg",
   "updatedAt": "2026-12-25T14:30:00.000Z",
   "seoTitle": "Telesna psihoterapija",
   "seoDescription": "Psihoterapija nema čarobna rešenja, ali u sigurnom ljudskom odnosu i povezanosti rađa se čarolija lične promene.",
@@ -43,46 +43,45 @@
       "slot": "body"
     },
     {
-      "id": "b-sr-home-gallery",
-      "type": "gallery",
-      "images": [
-        {
-          "src": "/media/pogled-brda.jpg",
-          "alt": "Žena sedi leđima okrenuta, gleda maglovita brda ispod masline."
-        },
-        {
-          "src": "/media/beleska-caj.jpg",
-          "alt": "Otvorena sveska, olovka i šolja čaja na lanenom platnu."
-        },
-        {
-          "src": "/media/dah-ruke.jpg",
-          "alt": "Sedeća osoba drži jednu šaku na grudima i drugu na stomaku."
-        },
-        {
-          "src": "/media/beli-cvet.jpg",
-          "alt": "Beli cvet i njegova senka na svetlom zidu."
-        },
-        {
-          "src": "/media/ruke-drzanje.jpg",
-          "alt": "Dve osobe drže jedna drugoj ruke."
-        },
-        {
-          "src": "/media/dve-fotelje.jpg",
-          "alt": "Dve svetle fotelje okrenute jedna ka drugoj, pored prozora."
-        },
-        {
-          "src": "/media/staza-masline.jpg",
-          "alt": "Staza kroz travu i masline, u jutarnjoj magli."
-        },
-        {
-          "src": "/media/akvarel-ruke.jpg",
-          "alt": "Akvarel žene raširenih ruku, pored mora i masline."
-        },
-        {
-          "src": "/media/izdanak-kamen.jpg",
-          "alt": "Mali izdanak raste iz pukotine u kamenu."
-        }
-      ],
+      "id": "b-sr-home-photo-1",
+      "type": "image",
+      "src": "/media/dve-fotelje.jpg",
+      "alt": "Dve svetle fotelje okrenute jedna ka drugoj, pored prozora.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-home-photo-2",
+      "type": "image",
+      "src": "/media/pogled-brda.jpg",
+      "alt": "Žena sedi leđima okrenuta, gleda maglovita brda ispod masline.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-home-photo-3",
+      "type": "image",
+      "src": "/media/ruke-drzanje.jpg",
+      "alt": "Dve osobe drže jedna drugoj ruke.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-home-photo-4",
+      "type": "image",
+      "src": "/media/staza-masline.jpg",
+      "alt": "Staza kroz travu i masline, u jutarnjoj magli.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-home-photo-5",
+      "type": "image",
+      "src": "/media/beli-cvet.jpg",
+      "alt": "Beli cvet i njegova senka na svetlom zidu.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-home-photo-6",
+      "type": "image",
+      "src": "/media/beleska-caj.jpg",
+      "alt": "Otvorena sveska, olovka i šolja čaja na lanenom platnu.",
       "slot": "body"
     }
   ],

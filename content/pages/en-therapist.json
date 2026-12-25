@@ -8,7 +8,7 @@
     {
       "id": "b-en-th-1",
       "type": "text",
-      "markdown": "I am Tiana Mladenović, **a body psychotherapist under supervision**",
+      "markdown": "I am Tiana Mladenović, **a body psychotherapist under supervision**.",
       "slot": "body"
     },
     {
@@ -38,13 +38,34 @@
     {
       "id": "b-en-th-6",
       "type": "text",
-      "markdown": "I am a member of and .",
+      "markdown": "I am a member of the Association of Body Psychotherapists of Serbia and the World Council for Body Psychotherapy (WCBP).",
       "slot": "body"
     },
     {
       "id": "b-en-th-7",
       "type": "text",
       "markdown": "My further professional interests include: Gestalt psychotherapy, Somatic Experiencing — a somatic approach to working with trauma, Energy psychology, TRE (Trauma Release Exercises), Yoga, breathwork and a holistic view of the person. I am also a kundalini yoga teacher. These areas deepen my interest in the connection between psychological processes, bodily experience and personal development.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-th-photo-1",
+      "type": "image",
+      "src": "/media/beli-cvet.jpg",
+      "alt": "A white flower and its shadow on a pale wall.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-th-photo-2",
+      "type": "image",
+      "src": "/media/ruke-drzanje.jpg",
+      "alt": "Two people holding each other's hands.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-th-photo-3",
+      "type": "image",
+      "src": "/media/pogled-brda.jpg",
+      "alt": "A woman sits with her back turned, looking toward misty hills beneath an olive tree.",
       "slot": "body"
     }
   ],

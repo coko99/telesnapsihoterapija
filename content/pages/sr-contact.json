@@ -10,6 +10,13 @@
       "type": "text",
       "markdown": "Za termine pošaljite upit.",
       "slot": "body"
+    },
+    {
+      "id": "b-sr-contact-photo",
+      "type": "image",
+      "src": "/media/prostor-razgovor.jpg",
+      "alt": "Svetla soba sa narandžastom foteljom, sivom garniturom i dnevnim svetlom.",
+      "slot": "body"
     }
   ],
   "id": "sr-contact",

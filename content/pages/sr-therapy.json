@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "ogImage": "/media/prostor-razgovor.jpg",
+  "ogImage": "/media/dah-ruke.jpg",
   "updatedAt": "2026-12-25T14:30:00.000Z",
   "seoTitle": "O terapiji",
   "seoDescription": "Telesna psihoterapija – put ka dubljem razumevanju sebe.",
@@ -166,6 +166,55 @@
       "id": "b-sr-ty-18",
       "type": "text",
       "markdown": "**Svaki terapijski proces je individualan.** Pravac rada, tempo i izbor tehnika prilagođavaju se potrebama, mogućnostima i granicama osobe. Kada su prisutne telesne tegobe, psihoterapijski rad ne zamenjuje medicinsku procenu i lečenje, već može biti njihova dopuna kada je to primereno.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-photo-1",
+      "type": "image",
+      "src": "/media/dah-ruke.jpg",
+      "alt": "Sedeća osoba drži jednu šaku na grudima i drugu na stomaku.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-photo-2",
+      "type": "image",
+      "src": "/media/prostor-razgovor.jpg",
+      "alt": "Svetla soba sa narandžastom foteljom, sivom garniturom i dnevnim svetlom.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-photo-3",
+      "type": "image",
+      "src": "/media/staza-masline.jpg",
+      "alt": "Staza kroz travu i masline, u jutarnjoj magli.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-photo-4",
+      "type": "image",
+      "src": "/media/akvarel-ruke.jpg",
+      "alt": "Akvarel žene raširenih ruku, pored mora i masline.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-photo-5",
+      "type": "image",
+      "src": "/media/beleska-caj.jpg",
+      "alt": "Otvorena sveska, olovka i šolja čaja na lanenom platnu.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-photo-6",
+      "type": "image",
+      "src": "/media/beli-cvet.jpg",
+      "alt": "Beli cvet i njegova senka na svetlom zidu.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-ty-photo-7",
+      "type": "image",
+      "src": "/media/izdanak-kamen.jpg",
+      "alt": "Mali izdanak raste iz pukotine u kamenu.",
       "slot": "body"
     }
   ],

@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "ogImage": "/media/prostor-razgovor.jpg",
+  "ogImage": "/media/dah-ruke.jpg",
   "updatedAt": "2026-12-25T14:30:00.000Z",
   "seoTitle": "About therapy",
   "seoDescription": "Body psychotherapy – a path toward a deeper understanding of yourself.",
@@ -166,6 +166,55 @@
       "id": "b-en-ty-18",
       "type": "text",
       "markdown": "**Every therapeutic process is individual.** The direction of the work, the pace and the choice of techniques are adapted to the person’s needs, capacities and boundaries. When bodily complaints are present, psychotherapeutic work does not replace medical assessment and treatment, but can complement them when that is appropriate.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-photo-1",
+      "type": "image",
+      "src": "/media/dah-ruke.jpg",
+      "alt": "A seated person rests one hand on the chest and the other on the belly.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-photo-2",
+      "type": "image",
+      "src": "/media/prostor-razgovor.jpg",
+      "alt": "A bright room with an orange armchair, a grey sofa and daylight.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-photo-3",
+      "type": "image",
+      "src": "/media/staza-masline.jpg",
+      "alt": "A path through grass and olive trees in morning mist.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-photo-4",
+      "type": "image",
+      "src": "/media/akvarel-ruke.jpg",
+      "alt": "A watercolor of a woman with open arms, beside the sea and an olive tree.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-photo-5",
+      "type": "image",
+      "src": "/media/beleska-caj.jpg",
+      "alt": "An open notebook, a pencil and a cup of tea on linen.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-photo-6",
+      "type": "image",
+      "src": "/media/beli-cvet.jpg",
+      "alt": "A white flower and its shadow on a pale wall.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-ty-photo-7",
+      "type": "image",
+      "src": "/media/izdanak-kamen.jpg",
+      "alt": "A small sprout growing from a crack in stone.",
       "slot": "body"
     }
   ],

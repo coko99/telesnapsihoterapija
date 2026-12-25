@@ -852,7 +852,113 @@ body:has(#mobilni-meni) .contact-fab {
   }
 }
 
+.hero-stage {
+  position: relative;
+  isolation: isolate;
+  min-height: 100svh;
+  overflow: hidden;
+  background: #d9cfc3;
+}
+
+.hero-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: hero-photo-in 1.4s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+.hero-shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(36, 31, 28, 0.18) 0%, rgba(36, 31, 28, 0.08) 28%, rgba(36, 31, 28, 0.28) 100%),
+    linear-gradient(90deg, rgba(246, 241, 232, 0.28) 0%, rgba(246, 241, 232, 0.04) 46%, transparent 70%);
+}
+
+.hero-panel {
+  animation: rise 0.9s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+.hero-quote {
+  font-size: clamp(1.28rem, 0.7rem + 2.1vw, 2.15rem);
+  line-height: 1.22;
+  text-wrap: pretty;
+}
+
+.bleed-photo {
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-chairs {
+  object-position: center 58%;
+}
+
+.reveal-ready {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.8s cubic-bezier(0.22, 0.61, 0.36, 1),
+    transform 0.8s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.reveal-ready.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+body.cookie-banner-open .hero-stage,
+body.cookie-banner-open .hero-inner {
+  min-height: calc(100svh - 11.5rem);
+}
+
+@keyframes hero-photo-in {
+  from {
+    transform: scale(1.06);
+    filter: saturate(0.92);
+  }
+  to {
+    transform: scale(1);
+    filter: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero-quote {
+    font-size: clamp(1.22rem, 5.4vw, 1.55rem);
+    line-height: 1.28;
+  }
+
+  .hero-chairs {
+    object-position: 14% 64%;
+  }
+
+  .hero-stage .hero-panel {
+    margin-bottom: 4.75rem;
+  }
+
+  body.cookie-banner-open .hero-stage,
+  body.cookie-banner-open .hero-inner {
+    min-height: calc(100svh - 12.5rem);
+  }
+
+  .hero-shade {
+    background:
+      linear-gradient(180deg, rgba(36, 31, 28, 0.22) 0%, rgba(36, 31, 28, 0.08) 34%, rgba(36, 31, 28, 0.42) 100%);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .hero-photo,
+  .hero-panel,
+  .reveal-ready {
+    animation: none;
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
   .marquee-track {
     animation: none;
     transform: none;

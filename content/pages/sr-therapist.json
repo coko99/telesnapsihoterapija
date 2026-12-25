@@ -8,7 +8,7 @@
     {
       "id": "b-sr-th-1",
       "type": "text",
-      "markdown": "Ja sam Tiana Mladenović, **telesna psihoterapeutkinja pod supervizijom**",
+      "markdown": "Ja sam Tiana Mladenović, **telesna psihoterapeutkinja pod supervizijom**.",
       "slot": "body"
     },
     {
@@ -38,13 +38,34 @@
     {
       "id": "b-sr-th-6",
       "type": "text",
-      "markdown": "Članica sam i .",
+      "markdown": "Članica sam Udruženja telesnih psihoterapeuta Srbije i Svetskog saveta za telesnu psihoterapiju (World Council for Body Psychotherapy – WCBP).",
       "slot": "body"
     },
     {
       "id": "b-sr-th-7",
       "type": "text",
       "markdown": "Moja dodatna profesionalna interesovanja obuhvataju: Geštalt psihoterapiju, Somatic Experiencing — somatski pristup radu sa traumom, Energetsku psihologiju, TRE (Trauma Release Exercises), Jogu, tehnike disanja (breathwork) i holistički pristup čoveku. Takođe sam učiteljica kundalini joge. Ove oblasti produbljuju moje interesovanje za povezanost psihičkih procesa, telesnog iskustva i ličnog razvoja.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-th-photo-1",
+      "type": "image",
+      "src": "/media/beli-cvet.jpg",
+      "alt": "Beli cvet i njegova senka na svetlom zidu.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-th-photo-2",
+      "type": "image",
+      "src": "/media/ruke-drzanje.jpg",
+      "alt": "Dve osobe drže jedna drugoj ruke.",
+      "slot": "body"
+    },
+    {
+      "id": "b-sr-th-photo-3",
+      "type": "image",
+      "src": "/media/pogled-brda.jpg",
+      "alt": "Žena sedi leđima okrenuta, gleda maglovita brda ispod masline.",
       "slot": "body"
     }
   ],

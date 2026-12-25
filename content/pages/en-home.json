@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "ogImage": "/media/prostor-razgovor.jpg",
+  "ogImage": "/media/dve-fotelje.jpg",
   "updatedAt": "2026-12-25T14:30:00.000Z",
   "seoTitle": "Body psychotherapy",
   "seoDescription": "Psychotherapy has no magic solutions, but in a safe human relationship and in connection, the magic of personal change is born.",
@@ -43,46 +43,45 @@
       "slot": "body"
     },
     {
-      "id": "b-en-home-gallery",
-      "type": "gallery",
-      "images": [
-        {
-          "src": "/media/pogled-brda.jpg",
-          "alt": "A woman sits with her back turned, looking toward misty hills beneath an olive tree."
-        },
-        {
-          "src": "/media/beleska-caj.jpg",
-          "alt": "An open notebook, a pencil and a cup of tea on linen."
-        },
-        {
-          "src": "/media/dah-ruke.jpg",
-          "alt": "A seated person rests one hand on the chest and the other on the belly."
-        },
-        {
-          "src": "/media/beli-cvet.jpg",
-          "alt": "A white flower and its shadow on a pale wall."
-        },
-        {
-          "src": "/media/ruke-drzanje.jpg",
-          "alt": "Two people holding each other's hands."
-        },
-        {
-          "src": "/media/dve-fotelje.jpg",
-          "alt": "Two pale armchairs facing each other beside a window."
-        },
-        {
-          "src": "/media/staza-masline.jpg",
-          "alt": "A path through grass and olive trees in morning mist."
-        },
-        {
-          "src": "/media/akvarel-ruke.jpg",
-          "alt": "A watercolor of a woman with open arms, beside the sea and an olive tree."
-        },
-        {
-          "src": "/media/izdanak-kamen.jpg",
-          "alt": "A small sprout growing from a crack in stone."
-        }
-      ],
+      "id": "b-en-home-photo-1",
+      "type": "image",
+      "src": "/media/dve-fotelje.jpg",
+      "alt": "Two pale armchairs facing each other beside a window.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-home-photo-2",
+      "type": "image",
+      "src": "/media/pogled-brda.jpg",
+      "alt": "A woman sits with her back turned, looking toward misty hills beneath an olive tree.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-home-photo-3",
+      "type": "image",
+      "src": "/media/ruke-drzanje.jpg",
+      "alt": "Two people holding each other's hands.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-home-photo-4",
+      "type": "image",
+      "src": "/media/staza-masline.jpg",
+      "alt": "A path through grass and olive trees in morning mist.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-home-photo-5",
+      "type": "image",
+      "src": "/media/beli-cvet.jpg",
+      "alt": "A white flower and its shadow on a pale wall.",
+      "slot": "body"
+    },
+    {
+      "id": "b-en-home-photo-6",
+      "type": "image",
+      "src": "/media/beleska-caj.jpg",
+      "alt": "An open notebook, a pencil and a cup of tea on linen.",
       "slot": "body"
     }
   ],

@@ -56,7 +56,7 @@ export function PublicShell({
           }}
         />
       </Suspense>
-      <main id="sadrzaj" lang={locale} className="pb-8">
+      <main id="sadrzaj" lang={locale} className="pb-24 lg:pb-8">
         {children}
       </main>
       <Footer locale={locale} settings={site.settings} pages={site.pages.filter((item) => item.status === "published")} nav={nav} />
